@@ -1,0 +1,240 @@
+[
+ {
+  "id": "LP",
+  "stato": "Programma presentato per tappe, nessun testo completo",
+  "statoClass": "warn",
+  "bio": "Deputata, capogruppo RN all'Assemblea; quarta candidatura. Condannata in appello il 7 luglio 2026 (ineleggibilità ridotta, quindi eleggibile); ricorso in Cassazione pendente.",
+  "interna": "Referendum costituzionale sull'immigrazione appena eletta; «preferenza nazionale» in Costituzione per prestazioni sociali e casa popolare; forte riduzione dell'immigrazione legale, restrizione del droit du sol. «Tolleranza zero» sulla sicurezza. Divieto progressivo del velo; esclusione da scuola degli over 16 autori di danneggiamenti.",
+  "estera": "Dissuasione nucleare strettamente nazionale. Aiuto finanziario all'Ucraina ridotto, sostegno militare mantenuto; disponibile a incontrare Zelensky. Contributo netto della Francia al bilancio UE limitato a 5 miliardi l'anno; Europa «à la carte» senza uscita da UE ed euro. Uscita a termine dal comando integrato NATO (secondo France-Vote).",
+  "economia": "Abrogare la riforma 2023: pensione a 62 anni con 42 annualità, 60 per chi ha iniziato prima dei 20; un pilastro a capitalizzazione «volontaria» (dettagli il 17 novembre). 140 miliardi di risparmi dichiarati, calo delle imposte sulla produzione, regola d'oro di bilancio via referendum. Pensioni minime a 1.000 €.",
+  "fonti": [
+   [
+    "AA (Europe 1/CNews, ott. 2026)",
+    "https://www.aa.com.tr/fr/france/pr%C3%A9sidentielle-2027-voile-retraites-ukraine-exclusions-d-%C3%A9l%C3%A8ves-les-principales-annonces-de-marine-le-pen/4090843"
+   ],
+   [
+    "Repère 2027",
+    "https://repere2027.fr/programmes/marine-le-pen/"
+   ],
+   [
+    "France-Vote",
+    "https://www.france-vote.fr/candidats/marine-le-pen"
+   ]
+  ]
+ },
+ {
+  "id": "JLM",
+  "stato": "Programma completo: L'Avenir en commun 2027 (1.069 misure)",
+  "statoClass": "ok",
+  "bio": "Fondatore di LFI; quarta candidatura, annunciata il 3 maggio 2026 su TF1. Ha rifiutato ogni primaria.",
+  "interna": "Assemblea costituente per una VI Repubblica. Abrogazione della legge France Travail (15 ore di attività obbligatorie). Servizio civile-ecologico obbligatorio di nove mesi pagato al SMIC, al posto del servizio militare volontario. «100% Sécu»: le mutue complementari integrate nella Sicurezza sociale.",
+  "estera": "Uscita «immediata» dal comando integrato della NATO e, per tappe, dall'organizzazione. Disobbedienza alle regole UE incompatibili con il programma. Politica estera non allineata.",
+  "economia": "SMIC a 1.700 € netti per decreto; salari indicizzati all'inflazione; punto d'indice dei dipendenti pubblici +10%. Pensione a 60 anni con 40 annualità. «Garanzia d'autonomia» al livello della soglia di povertà (1.337 €). ISF climatico e tassa Zucman sui grandi patrimoni. Il costo netto non è stimato in modo verificabile.",
+  "fonti": [
+   [
+    "L'Avenir en commun (testo ufficiale)",
+    "https://www.lavenirencommun.org/"
+   ],
+   [
+    "LCP, 6 nov. 2026",
+    "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841"
+   ],
+   [
+    "Ouest-France",
+    "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-le-programme-de-jean-luc-melenchon-lavenir-en-commun-promet-beaucoup-sans-financement-precis-0abf0f40-d9ec-11f1-81f5-8e32b0872d76"
+   ]
+  ]
+ },
+ {
+  "id": "EP",
+  "stato": "Primo tomo del programma pubblicato il 18 novembre (142 misure); secondo tomo atteso a gennaio",
+  "statoClass": "warn",
+  "bio": "Ex primo ministro (2017–2020), sindaco di Le Havre, fondatore di Horizons; candidato dal settembre 2024. Unico tra i candidati di destra e centro contrario a una primaria.",
+  "interna": "Primo tomo (18 nov.): 250.000 posti pubblici in meno nel quinquennio (un pensionamento su tre non sostituito negli uffici); permessi di soggiorno dimezzati, quote e moratoria sul ricongiungimento familiare; riconoscimento facciale mirato; pene minime; 30.000 posti in carcere. Scuola: autonomia degli istituti, stipendi docenti +20%, selezione all'università. Ripristino dell'autorità della giustizia; secondo raccolte di terzi, 250.000 riservisti.",
+  "estera": "Difesa al 3% del PIL entro il 2030 e «armamento convenzionale di massa»; sostegno all'Ucraina «finché necessario»; base industriale di difesa europea. Unione dei mercati dei capitali e protezione dalla concorrenza sleale cinese.",
+  "economia": "Pensione a 65 anni e 45 annualità, con una quota di capitalizzazione e gestione affidata alle parti sociali. Doppia «regola d'oro» di bilancio; imposte di produzione ridotte di 50 miliardi, finanziate da 50 miliardi in meno di aiuti alle imprese; sussidio di disoccupazione limitato a 12 mesi (salvo senior), beneficiari RSA -30%, tre giorni di carenza per malattia per tutti; revisione delle 35 ore e straordinari detassati; 8 reattori oltre i 6 annunciati. Famiglia: 350 euro al mese dal primo figlio, decrescenti col reddito.",
+  "fonti": [
+   [
+    "Public Sénat – programma (18/11/2026)",
+    "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et"
+   ],
+   [
+    "Sito di campagna (cattura PRISME 15/10/2026)",
+    "https://prisme.vote/programmes/presidentielles_2027/edouard-philippe/"
+   ],
+   [
+    "Le Nouveau Président (29 set.)",
+    "https://www.lenouveaupresident.com/journal/article/edouard-philippe-reforme-retraites-2027"
+   ],
+   [
+    "MonVote2027",
+    "https://monvote2027.fr/candidat/philippe"
+   ]
+  ]
+ },
+ {
+  "id": "RG",
+  "stato": "Proposte da campagna europea 2024 e primaria; programma presidenziale in costruzione",
+  "statoClass": "warn",
+  "bio": "Eurodeputato, fondatore di Place publique. Vince la primaria socialdemocratica l'11 ottobre 2026 con il 66,17%.",
+  "interna": "«100 giorni della rivoluzione ecologica» (presentati con Jadot il 9 novembre). Lotta al narcotraffico: servizio nazionale d'intelligence criminale, ufficio nazionale antiriciclaggio, TRACFIN rafforzato.",
+  "estera": "Fondo europeo di difesa da 500 miliardi con debito comune, riservato a produzioni europee; smettere di comprare armi americane. Aumento «drastico» dell'aiuto militare all'Ucraina, confisca dei circa 210 miliardi di beni pubblici russi congelati. Dimensione europea della dissuasione francese, con decisione d'impiego che resta francese. UE più integrata: fine del veto, bilancio comune più ampio.",
+  "economia": "SMIC a 1.600 € netti entro due anni; abrogazione della riforma delle pensioni 2023. «Grande cantiere fiscale» per riequilibrare il prelievo tra lavoro, capitale, eredità e pensioni; tassazione europea dei grandissimi patrimoni. Promessa di «traiettoria fiscale stabile».",
+  "fonti": [
+   [
+    "Votons-2027 (misure con fonte ufficiale)",
+    "https://votons-2027.fr/candidats/glucksmann/programme"
+   ],
+   [
+    "France-Vote",
+    "https://www.france-vote.fr/candidats/raphael-glucksmann"
+   ],
+   [
+    "Objectif 2027 (citazioni verificabili)",
+    "https://objectif2027.fr/candidats/raphael-glucksmann/"
+   ]
+  ]
+ },
+ {
+  "id": "DL",
+  "stato": "Programma sul sito di Nouvelle Énergie; poche fonti indipendenti",
+  "statoClass": "warn",
+  "bio": "Sindaco di Cannes dal 2014, presidente dell'Associazione dei sindaci di Francia. Lascia LR il 31 marzo 2026 e si candida. In crescita nei sondaggi da ottobre.",
+  "interna": "Primaria aperta di destra e centro (la chiede dalla primavera). Scuola, autorità, semplificazione amministrativa.",
+  "estera": "Non documentato da fonte affidabile.",
+  "economia": "Linea liberale: riduzione del perimetro dello Stato e del numero di dipendenti pubblici, concentrazione sulle funzioni regaliane. Una fonte riporta circa 200 miliardi di risparmi e 120 miliardi destinati ad aumentare i salari netti: dato da verificare sul programma ufficiale.",
+  "fonti": [
+   [
+    "Nouvelle Énergie (programma)",
+    "https://www.unenouvelleenergie.fr/notre-programme/"
+   ],
+   [
+    "Votons-2027",
+    "https://votons-2027.fr/candidats/lisnard/programme"
+   ]
+  ]
+ },
+ {
+  "id": "BR",
+  "stato": "Asse istituzionale definito; economia ed estera poco documentate",
+  "statoClass": "warn",
+  "bio": "Senatore della Vandea, presidente di LR, ex ministro dell'Interno. Designato dagli iscritti LR il 19 aprile 2026 con il 73,8%.",
+  "interna": "«Patto costituzionale»: referendum dell'art. 11 esteso a tutto il campo della legge, referendum su immigrazione e giustizia già nell'autunno 2027; fine del droit du sol per referendum; primato del diritto nazionale; moratoria sulle leggi «societali».",
+  "estera": "Non documentato da fonte affidabile.",
+  "economia": "Non dettagliato. Ha attaccato le proposte economiche del RN come irrealistiche.",
+  "fonti": [
+   [
+    "Public Sénat",
+    "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-renverser-la-table-avec-une-profonde-reforme-constitutionnelle"
+   ],
+   [
+    "Le Club des juristes",
+    "https://www.leclubdesjuristes.com/en-bref/presidentielle-2027-bruno-retailleau-veut-supprimer-le-droit-du-sol-par-referendum-17273/"
+   ]
+  ]
+ },
+ {
+  "id": "GA",
+  "stato": "Dati insufficienti: nessun programma pubblicato",
+  "statoClass": "warn",
+  "bio": "Ex primo ministro (2024), segretario generale di Renaissance; candidatura ufficializzata il 22 maggio 2026. Sotto il 6% nei sondaggi recenti.",
+  "interna": "Propone una «coalizione dei democratici»; favorevole a una primaria di destra e centro. Ha attaccato Le Pen per la «pressione» sulla Cassazione.",
+  "estera": "Non documentato da fonte affidabile.",
+  "economia": "Non documentato da fonte affidabile.",
+  "fonti": [
+   [
+    "AFP (via Bourse Direct)",
+    "https://www.boursedirect.fr/fr/actualites/categorie/politique/primaire-a-droite-et-au-centre-retailleau-remet-la-pression-sur-philippe-afp-34663c6ae0888128aa14047d87b9b208e86cd51c"
+   ],
+   [
+    "Europe 1",
+    "https://www.europe1.fr/node/968340"
+   ]
+  ]
+ },
+ {
+  "id": "MT",
+  "stato": "Accordo di coalizione con LFI a sostegno di Mélenchon annunciato il 30 novembre; candidatura ancora formalmente in piedi fino al voto degli iscritti del 10–13 dicembre",
+  "statoClass": "warn",
+  "bio": "Segretaria nazionale degli Ecologisti dal dicembre 2022, consigliera municipale a Hénin-Beaumont. Designata dal partito con l'86% per una primaria unitaria della sinistra che poi non si è fatta. Il 30 novembre 2026 ha annunciato un accordo di coalizione di governo, programmatica e legislativa con LFI a sostegno di Mélenchon (95 circoscrizioni legislative agli Ecologisti); se gli iscritti lo approvano nel voto del 10–13 dicembre, rinuncia alla candidatura. Una parte del partito, con Jadot, guardava a Glucksmann.",
+  "interna": "Pianificazione ecologica con obiettivi vincolanti; piano nazionale di adattamento al cambiamento climatico da 7 miliardi l'anno fino al 2032; «ticket climat» per rendere accessibili i trasporti pubblici; fondo per l'adattamento del litorale. Il partito chiede un'Assemblea costituente per superare le istituzioni della V Repubblica.",
+  "estera": "Sostegno politico, militare ed economico all'Ucraina, con stop immediato alle importazioni di gas, uranio e fertilizzanti russi e bielorussi; integrità territoriale nei confini del 1991. Europa federale e difesa comune europea, secondo il testo d'orientamento del partito (aprile 2025).",
+  "economia": "Salario minimo a 2.000 € lordi al mese dal 2027. ISF climatico e tassa Zucman sui grandi patrimoni; prelievo aggiuntivo del 10% sulle eredità oltre i 4 milioni. Uscita progressiva dal nucleare verso le rinnovabili. Pensione a 62 anni (secondo France-Vote).",
+  "fonti": [
+   [
+    "Votons-2027 (misure dal programma ufficiale)",
+    "https://votons-2027.fr/candidats/tondelier/programme"
+   ],
+   [
+    "France-Vote",
+    "https://www.france-vote.fr/actualites/programme-marine-tondelier-2027"
+   ],
+   [
+    "Public Sénat – voto di dicembre",
+    "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-les-ecologistes-reportent-lheure-du-choix-a-decembre-marine-tondelier-toujours-en-lice"
+   ],
+   [
+    "RFI, accordo Ecologisti–LFI (30 nov. 2026)",
+    "https://www.shango.media/rfi-presidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi-12103661"
+   ]
+  ]
+ },
+ {
+  "id": "DdV",
+  "stato": "Candidatura ufficializzata il 20 novembre con un programma di 258 proposte",
+  "statoClass": "warn",
+  "bio": "Primo ministro dal 2005 al 2007 con Chirac, ministro degli Esteri all'epoca del no francese alla guerra in Iraq (2003). Nel giugno 2025 fonda La France humaniste, all'insegna di un «gaullismo umanista» che rifiuta le «radicalità» di LFI e RN. Ha ufficializzato la candidatura il 20 novembre 2026, definendosi «gollista di sinistra». Dice di avere già «diverse centinaia» di firme di eletti.",
+  "interna": "Fermezza repubblicana sull'immigrazione ma rifiuto della stigmatizzazione degli immigrati e dell'allineamento della destra sul RN. Referendum di iniziativa cittadina e democrazia partecipativa; un Consiglio di sovranità permanente presso il presidente; pluralismo dei media; comuni con competenze dirette su lavoro, ambiente e sicurezza. Nel programma del 20 novembre: referendum regolari preceduti da un anno di dibattito, voto a 16 anni, voto obbligatorio senza sanzioni con conteggio della scheda bianca, «libro bianco» sull'immigrazione e legge di programmazione pluriennale.",
+  "estera": "Un Consiglio di sicurezza europeo formato da Germania, Spagna, Francia, Italia e Polonia, come alternativa a un esercito comune; più decisioni a maggioranza qualificata; base industriale di difesa europea con una «DARPA europea»; un pilastro europeo «nella NATO ma capace di reggersi senza». Linea di indipendenza diplomatica.",
+  "economia": "Abrogare la pensione a 64 anni e passare a un sistema a punti basato su annualità e lavori usuranti. Progetto economico in 20 proposte contro le «rendite» e perché «il lavoro paghi». Tassazione forte dei grandissimi patrimoni (secondo France-Vote). Sei e poi otto nuovi reattori EPR2. Programma del 20 novembre: legge organica per riportare il deficit sotto il 3% nel 2031; sulle pensioni dibattito parlamentare fino ad aprile 2028 e poi referendum; apertura delle «scatole nere» delle nicchie fiscali.",
+  "fonti": [
+   [
+    "LCP – 258 proposte (20/11/2026)",
+    "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de"
+   ],
+   [
+    "La France humaniste – Projet France 2027",
+    "https://lafrancehumaniste.fr/france2027.html"
+   ],
+   [
+    "Prési2027",
+    "https://presi2027.fr/candidat/devillepin"
+   ],
+   [
+    "France-Vote",
+    "https://www.france-vote.fr/candidats/dominique-de-villepin"
+   ],
+   [
+    "MonVote2027",
+    "https://monvote2027.fr/candidat/devillepin"
+   ]
+  ]
+ },
+ {
+  "id": "EZ",
+  "stato": "Candidato dal 10 novembre 2026 (annuncio su TF1)",
+  "statoClass": "warn",
+  "bio": "Ex giornalista e commentatore televisivo, fondatore di Reconquête (estrema destra). Candidato nel 2022, quarto al primo turno con il 7,07%. Aveva dichiarato su BFMTV il 17 settembre 2026 di voler correre e ha ufficializzato la candidatura su TF1 il 10 novembre; condannato più volte per provocazione alla discriminazione o all'odio e per ingiuria razziale. Dice che farà campagna insieme a Sarah Knafo.",
+  "interna": "Immigrazione come asse centrale: «remigrazione», cioè allontanamento anche di stranieri già presenti; obiettivo di due milioni di immigrati in meno a fine mandato; espulsione di detenuti e condannati stranieri, irregolari, beneficiari esclusivi di aiuti sociali e stranieri regolari dopo un periodo di disoccupazione (sei mesi secondo Euronews e AFP, un anno secondo Public Sénat). Riforme istituzionali non documentate da fonte affidabile.",
+  "estera": "Non documentato da fonte affidabile.",
+  "economia": "Propone di sostituire con l'automazione la manodopera immigrata, citando Cina e Giappone come modelli. Ha pubblicato un libro sulle finanze pubbliche («Le Casse du siècle», Fayard). Pensioni e fisco non documentati da fonte affidabile.",
+  "fonti": [
+   [
+    "Public Sénat",
+    "https://www.publicsenat.fr/actualites/politique/eric-zemmour-officialise-sa-candidature-a-la-presidentielle-2027"
+   ],
+   [
+    "LCP",
+    "https://lcp.fr/actualites/presidentielle-2027-eric-zemmour-officialise-sa-candidature-441871"
+   ],
+   [
+    "Euronews",
+    "https://fr.euronews.com/2026/11/10/eric-zemmour-annonce-sa-candidature-a-la-presidentielle"
+   ],
+   [
+    "Al Jazeera / AFP",
+    "https://www.aljazeera.com/news/2026/11/10/french-far-right-author-zemmour-launches-second-presidential-bid"
+   ]
+  ]
+ }
+]

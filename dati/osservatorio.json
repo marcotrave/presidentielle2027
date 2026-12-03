@@ -1,0 +1,1876 @@
+{
+ "aggiornato": "2026-12-03",
+ "aggiornato_ora": "06:55",
+ "metodo": {
+  "finestra_giorni": 45,
+  "emivita_giorni": 14,
+  "esclusi_istituti": []
+ },
+ "candidati": {
+  "LP": {
+   "nome": "Marine Le Pen",
+   "partito": "RN",
+   "colore": "#34489a",
+   "coloreScuro": "#7d90e6",
+   "sigla": "MLP",
+   "breve": "Le Pen"
+  },
+  "JLM": {
+   "nome": "Jean-Luc Mélenchon",
+   "partito": "LFI",
+   "colore": "#cc2936",
+   "coloreScuro": "#ef5a63",
+   "sigla": "JLM",
+   "breve": "Mélenchon"
+  },
+  "EP": {
+   "nome": "Édouard Philippe",
+   "partito": "Horizons",
+   "colore": "#0e9aa7",
+   "coloreScuro": "#2ec4cf",
+   "sigla": "EP",
+   "breve": "Philippe"
+  },
+  "RG": {
+   "nome": "Raphaël Glucksmann",
+   "partito": "Place publique / PS",
+   "colore": "#c64a9a",
+   "coloreScuro": "#e57bbf",
+   "sigla": "RG",
+   "breve": "Glucksmann"
+  },
+  "DL": {
+   "nome": "David Lisnard",
+   "partito": "Nouvelle Énergie",
+   "colore": "#8a5cc9",
+   "coloreScuro": "#ac87e8",
+   "sigla": "DL",
+   "breve": "Lisnard"
+  },
+  "BR": {
+   "nome": "Bruno Retailleau",
+   "partito": "LR",
+   "colore": "#5a9be6",
+   "coloreScuro": "#7fb6f0",
+   "sigla": "BR",
+   "breve": "Retailleau"
+  },
+  "GA": {
+   "nome": "Gabriel Attal",
+   "partito": "Renaissance",
+   "colore": "#d99a1c",
+   "coloreScuro": "#f0b84a",
+   "sigla": "GA",
+   "breve": "Attal"
+  },
+  "EZ": {
+   "nome": "Éric Zemmour",
+   "partito": "Reconquête",
+   "colore": "#5b4636",
+   "coloreScuro": "#b39a84",
+   "sigla": "EZ",
+   "breve": "Zemmour"
+  },
+  "MT": {
+   "nome": "Marine Tondelier",
+   "partito": "Les Écologistes",
+   "colore": "#2f9e44",
+   "coloreScuro": "#5cc46e",
+   "sigla": "MT",
+   "breve": "Tondelier"
+  },
+  "FR": {
+   "nome": "Fabien Roussel",
+   "partito": "PCF",
+   "colore": "#8b1a1a",
+   "coloreScuro": "#d96a6a",
+   "sigla": "FR",
+   "breve": "Roussel"
+  },
+  "NDA": {
+   "nome": "Nicolas Dupont-Aignan",
+   "partito": "Debout la France",
+   "colore": "#6b7280",
+   "coloreScuro": "#9aa3b2",
+   "sigla": "NDA",
+   "breve": "Dupont-Aignan"
+  },
+  "DdV": {
+   "nome": "Dominique de Villepin",
+   "partito": "La France humaniste",
+   "colore": "#9ca3af",
+   "coloreScuro": "#b8bec8",
+   "sigla": "DV",
+   "breve": "Villepin"
+  },
+  "NA": {
+   "nome": "Nathalie Arthaud",
+   "partito": "LO",
+   "colore": "#7f1d1d",
+   "coloreScuro": "#c97070",
+   "sigla": "NA",
+   "breve": "Arthaud"
+  }
+ },
+ "sondaggi": [
+  {
+   "istituto": "Ifop-Fiducial",
+   "committente": "LCI / Le Figaro / Sud Radio",
+   "inizio": "2026-11-27",
+   "fine": "2026-11-30",
+   "n": 1694,
+   "scenario": "Ipotesi 1 di 7 (principale secondo Sondax e Votons-2027), con Riner e Polony",
+   "completo": true,
+   "valori": {
+    "LP": 34,
+    "JLM": 17,
+    "DL": 15,
+    "RG": 8,
+    "EP": 8,
+    "GA": 3,
+    "BR": 3,
+    "MT": 2,
+    "DdV": 2,
+    "EZ": 2,
+    "FR": 1.5,
+    "NDA": 1.5,
+    "NA": 0.5
+   },
+   "fonte": "Sondax · Votons-2027 · Entrevue",
+   "url": "https://sondax.fr/sondages.html",
+   "nota": "Altri: Riner 1,5, Polony 1, Bouamrane 0. Ottava ondata del barometro; campione 1.694 iscritti su 1.820. Nell'ipotesi con Lisnard candidato unico di destra e centro: Le Pen 34, Lisnard 22, Mélenchon 20, Glucksmann 14 (Entrevue). Notice non letta."
+  },
+  {
+   "istituto": "Cluster17",
+   "committente": "Politico",
+   "inizio": "2026-11-24",
+   "fine": "2026-11-26",
+   "n": 1534,
+   "scenario": "Ipotesi 1 (configurazione principale secondo Sondax e Votons-2027)",
+   "completo": true,
+   "valori": {
+    "LP": 28.5,
+    "JLM": 20,
+    "DL": 10,
+    "RG": 9,
+    "EP": 8,
+    "BR": 5,
+    "DdV": 3,
+    "GA": 2.5,
+    "FR": 2,
+    "MT": 2,
+    "NDA": 2,
+    "EZ": 2,
+    "NA": 0.5
+   },
+   "fonte": "Sondax · Votons-2027",
+   "url": "https://sondax.fr/sondages.html",
+   "nota": "Altri: Riner 2, Polony 2, Asselineau 1,5. Campione: 1.640 secondo Sondax, 1.534 secondo Votons-2027 (qui il valore più prudente); committente Politico indicato solo da Votons-2027; notice non letta. Secondo turno non riportato."
+  },
+  {
+   "istituto": "OpinionWay",
+   "committente": "CNews (gruppo Bolloré)",
+   "inizio": "2026-11-25",
+   "fine": "2026-11-26",
+   "n": 912,
+   "scenario": "Configurazione principale secondo Sondax (con Riner)",
+   "completo": true,
+   "valori": {
+    "LP": 33,
+    "JLM": 16,
+    "DL": 12,
+    "RG": 10,
+    "EP": 8,
+    "GA": 4,
+    "BR": 4,
+    "EZ": 3,
+    "FR": 2,
+    "NDA": 2,
+    "DdV": 2,
+    "NA": 1,
+    "MT": 1
+   },
+   "fonte": "Sondax · CNews",
+   "url": "https://sondax.fr/sondages.html",
+   "nota": "Altri: Riner 2. Committente CNews confermato da Votons-2027; notice non letta. Secondo turno non riportato. Sondage-presidentielle.fr indica un campione di 1.020 intervistati (596 con intenzione espressa), Sondax e Votons 912: da verificare sulla notice."
+  },
+  {
+   "istituto": "Harris Interactive",
+   "committente": "M6 / RTL / L'Express",
+   "inizio": "2026-11-18",
+   "fine": "2026-11-19",
+   "n": 2088,
+   "scenario": "Configurazione riportata da Sondax (con Riner)",
+   "completo": true,
+   "valori": {
+    "LP": 31,
+    "JLM": 18,
+    "RG": 11,
+    "DL": 11,
+    "EP": 9,
+    "GA": 4,
+    "BR": 4,
+    "EZ": 3,
+    "NA": 1,
+    "FR": 1,
+    "MT": 1,
+    "DdV": 1,
+    "NDA": 1
+   },
+   "fonte": "Sondax",
+   "url": "https://sondax.fr/sondages.html",
+   "nota": "Altri: Riner 4. Notice non letta; Villepin testato dopo l'annuncio informale. Secondo turno non riportato."
+  },
+  {
+   "istituto": "YouGov",
+   "committente": "HuffPost",
+   "inizio": "2026-11-12",
+   "fine": "2026-11-17",
+   "n": 952,
+   "scenario": "Scenario riportato da Sondax",
+   "completo": true,
+   "valori": {
+    "LP": 32,
+    "JLM": 19,
+    "RG": 9,
+    "DL": 9,
+    "EP": 8,
+    "BR": 6,
+    "GA": 5,
+    "MT": 4,
+    "EZ": 3,
+    "FR": 2,
+    "NDA": 2,
+    "NA": 1
+   },
+   "fonte": "Sondax",
+   "url": "https://sondax.fr/sondages.html",
+   "nota": "Votons-2027 attribuisce a YouGov Le Pen 36 nel confronto tra istituti, probabilmente il dato di ottobre: da verificare sulla notice. Committente non indicato. Committente HuffPost secondo il PDF YouGov; sondage-presidentielle.fr riporta Mélenchon 17 (qui 19 da Sondax): da verificare sulla notice."
+  },
+  {
+   "istituto": "Ifop-Fiducial",
+   "committente": "TF1 / LCI / Le Figaro / Sud Radio",
+   "inizio": "2026-11-13",
+   "fine": "2026-11-16",
+   "n": 1690,
+   "scenario": "Ipotesi 1 (principale secondo Sondax), con Riner, Ruffin e Polony",
+   "completo": true,
+   "valori": {
+    "LP": 32,
+    "JLM": 17,
+    "EP": 10,
+    "RG": 8,
+    "DL": 8,
+    "GA": 4.5,
+    "BR": 4,
+    "EZ": 3,
+    "MT": 2,
+    "FR": 1.5,
+    "DdV": 1.5,
+    "NDA": 1.5,
+    "NA": 0
+   },
+   "fonte": "Sondax",
+   "url": "https://sondax.fr/sondages/ifop-2026-11-16.html",
+   "nota": "Altri: Riner 4, Ruffin 2, Polony 1. Sei ipotesi; senza Lisnard: Le Pen 36, Mélenchon 19, Philippe 15, Glucksmann 11,5. Committenti e campione (1.690 iscritti su 1.823) confermati da Sud Radio; notice non letta."
+  },
+  {
+   "istituto": "Elabe",
+   "committente": "BFMTV / La Tribune Dimanche",
+   "inizio": "2026-11-12",
+   "fine": "2026-11-13",
+   "n": 1500,
+   "scenario": "Con Philippe unico candidato del centro (versione Votons-2027)",
+   "completo": false,
+   "valori": {
+    "LP": 33,
+    "JLM": 17,
+    "EP": 15,
+    "RG": 13.5,
+    "BR": 6,
+    "EZ": 4.5,
+    "MT": 3,
+    "NDA": 3,
+    "FR": 2,
+    "NA": 0.5
+   },
+   "fonte": "Votons-2027 · Elabe",
+   "url": "https://elabe.fr/presidentielle-2027-novembre/",
+   "nota": "Sondax presenta come «principale» un'altra ipotesi con Riner 4,5 e Lisnard 8 (Le Pen 31, Mélenchon 17, Glucksmann 10,5, Philippe 9,5, Attal 4, Retailleau 4): Glucksmann 10,5 è fuori dalla forchetta 13–14 indicata da Elabe, da verificare sulla notice. Date di rilevazione e campione da Sondax; Lisnard assente in questa versione."
+  },
+  {
+   "istituto": "OpinionWay",
+   "committente": "—",
+   "inizio": null,
+   "fine": "2026-11-12",
+   "n": 964,
+   "scenario": "Scenario riportato da Votons-2027",
+   "completo": true,
+   "valori": {
+    "LP": 31,
+    "JLM": 16,
+    "EP": 12,
+    "RG": 10,
+    "DL": 9,
+    "BR": 4,
+    "GA": 3,
+    "EZ": 3,
+    "MT": 3,
+    "FR": 2,
+    "NDA": 2,
+    "NA": 1
+   },
+   "fonte": "Votons-2027",
+   "url": "https://votons-2027.fr/sondages",
+   "nota": "Data di pubblicazione; campione 964 secondo Sondax; date di rilevazione non indicate, notice non letta."
+  },
+  {
+   "istituto": "OpinionWay",
+   "committente": "Présitrack",
+   "inizio": "2026-11-08",
+   "fine": "2026-11-12",
+   "n": 2019,
+   "scenario": "Barometro Présitrack, 4ª ondata (scenario riportato da Votons-2027)",
+   "completo": true,
+   "valori": {
+    "LP": 34,
+    "JLM": 17,
+    "EP": 11,
+    "RG": 11,
+    "DL": 10,
+    "BR": 4,
+    "GA": 4,
+    "EZ": 3,
+    "MT": 3,
+    "FR": 1,
+    "NDA": 1,
+    "NA": 1
+   },
+   "fonte": "Votons-2027 · Economie Matin",
+   "url": "https://www.economiematin.fr/?p=241184",
+   "nota": "Date e campione (2.019 iscritti, online) da Economie Matin, che indica forchette compatibili (Le Pen 34, Mélenchon 16–17, Lisnard 10–12, Philippe 11–12, Glucksmann 11–13). Valori puntuali da Votons-2027; notice non letta. Possibile sovrapposizione con l'OpinionWay del 12 nov. (n=964), da verificare."
+  },
+  {
+   "istituto": "Cluster17",
+   "committente": "Politico",
+   "inizio": "2026-11-09",
+   "fine": "2026-11-10",
+   "n": 1164,
+   "scenario": "Ipotesi 1 (notice della Commission des sondages)",
+   "completo": true,
+   "valori": {
+    "LP": 30.5,
+    "JLM": 20,
+    "EP": 13.5,
+    "RG": 11,
+    "DL": 10,
+    "BR": 5,
+    "NDA": 3,
+    "EZ": 3,
+    "FR": 2,
+    "MT": 1.5,
+    "NA": 0.5
+   },
+   "fonte": "Commission des sondages (notice)",
+   "url": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf",
+   "nota": "Valori verificati sulla notice (ipotesi 1, senza Attal; base utile 899). La versione precedente riportava l'ipotesi 4 di Sondax, con Lagarde 8 e Polony 2,5."
+  },
+  {
+   "istituto": "Harris Interactive",
+   "committente": "M6 / RTL",
+   "inizio": "2026-11-03",
+   "fine": "2026-11-05",
+   "n": 2101,
+   "scenario": "Configurazione principale (senza Attal)",
+   "completo": true,
+   "valori": {
+    "LP": 34,
+    "JLM": 19,
+    "EP": 12,
+    "RG": 11,
+    "DL": 9,
+    "BR": 5,
+    "EZ": 3,
+    "MT": 2,
+    "DdV": 2,
+    "NA": 1,
+    "FR": 1,
+    "NDA": 1
+   },
+   "fonte": "Sondax",
+   "url": "https://sondax.fr/sondages.html"
+  },
+  {
+   "istituto": "Ifop-Fiducial",
+   "committente": "LCI",
+   "inizio": "2026-10-27",
+   "fine": "2026-10-29",
+   "n": 1501,
+   "scenario": "Con Philippe e Attal",
+   "completo": true,
+   "valori": {
+    "LP": 35,
+    "JLM": 18,
+    "RG": 10,
+    "EP": 9.5,
+    "DL": 7,
+    "GA": 5,
+    "EZ": 4.5,
+    "BR": 4,
+    "MT": 3,
+    "FR": 2,
+    "NDA": 1.5
+   },
+   "fonte": "JDD (dati Ifop)",
+   "url": "https://www.lejdd.fr/politique/presidentielle-le-pen-domine-glucksmann-perd-du-terrain-lisnard-progresse-encore-les-enseignements-dun-nouveau-sondage-187734",
+   "nota": "24matins indica un campione di 1.650 intervistati (qui 1.501): da verificare sulla notice"
+  },
+  {
+   "istituto": "OpinionWay",
+   "committente": "—",
+   "inizio": null,
+   "fine": "2026-10-22",
+   "n": 973,
+   "scenario": "Scenario riportato da Votons-2027",
+   "completo": false,
+   "nota": "Data di pubblicazione; date di rilevazione da verificare sulla notice",
+   "valori": {
+    "LP": 36,
+    "JLM": 16,
+    "RG": 13,
+    "EP": 12,
+    "DL": 6,
+    "GA": 4
+   },
+   "fonte": "Votons-2027",
+   "url": "https://votons-2027.fr/sondages"
+  },
+  {
+   "istituto": "Cluster17",
+   "committente": "Politico",
+   "inizio": "2026-10-19",
+   "fine": "2026-10-22",
+   "n": 2817,
+   "scenario": "Scenario riportato da Votons-2027",
+   "completo": false,
+   "valori": {
+    "LP": 33,
+    "JLM": 18.5,
+    "EP": 16,
+    "RG": 13,
+    "BR": 8
+   },
+   "fonte": "Votons-2027",
+   "url": "https://votons-2027.fr/sondages"
+  },
+  {
+   "istituto": "Ipsos BVA",
+   "committente": "—",
+   "inizio": "2026-10-21",
+   "fine": "2026-10-22",
+   "n": 1500,
+   "scenario": "Con Philippe e Attal",
+   "completo": true,
+   "valori": {
+    "LP": 33.5,
+    "JLM": 17,
+    "RG": 13,
+    "EP": 13,
+    "BR": 7.5,
+    "EZ": 4.5,
+    "GA": 4,
+    "MT": 3.5,
+    "FR": 2,
+    "NDA": 1.5,
+    "NA": 0.5
+   },
+   "fonte": "Wikipedia (EN)",
+   "url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_2027_French_presidential_election",
+   "nota": "Reintegrato: valori completi trovati; Votons-2027 ometteva Philippe"
+  },
+  {
+   "istituto": "Harris Interactive",
+   "committente": "M6 / RTL",
+   "inizio": "2026-10-19",
+   "fine": "2026-10-21",
+   "n": 2094,
+   "scenario": "Scenario riportato da Votons-2027",
+   "completo": false,
+   "valori": {
+    "LP": 33,
+    "JLM": 17,
+    "EP": 15,
+    "RG": 12,
+    "DL": 7,
+    "BR": 4
+   },
+   "fonte": "Votons-2027",
+   "url": "https://votons-2027.fr/sondages"
+  },
+  {
+   "istituto": "Ifop-Fiducial",
+   "committente": "LCI / Le Figaro / Sud Radio",
+   "inizio": "2026-10-17",
+   "fine": "2026-10-19",
+   "n": 1928,
+   "scenario": "Configurazione con tutti i principali",
+   "completo": false,
+   "nota": "Rilevazione iniziata la sera dei disordini del 17 ottobre",
+   "valori": {
+    "LP": 36,
+    "JLM": 16.5,
+    "RG": 13.5,
+    "EP": 12,
+    "GA": 5
+   },
+   "fonte": "Sud Radio / Votons-2027",
+   "url": "https://www.sudradio.fr/politique/exclu-presidentielle-2027-apres-les-violences-du-17-octobre-marine-le-pen-senvole"
+  },
+  {
+   "istituto": "Elabe",
+   "committente": "BFMTV / La Tribune Dimanche",
+   "inizio": "2026-10-14",
+   "fine": "2026-10-16",
+   "n": 1701,
+   "scenario": "Con Philippe unico candidato del centro",
+   "completo": true,
+   "valori": {
+    "LP": 32.5,
+    "EP": 16.5,
+    "RG": 15.5,
+    "JLM": 15,
+    "BR": 7,
+    "EZ": 3.5,
+    "MT": 3,
+    "NDA": 2.5,
+    "DdV": 2,
+    "FR": 1.5,
+    "NA": 1
+   },
+   "fonte": "Wikipedia (EN)",
+   "url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_2027_French_presidential_election"
+  },
+  {
+   "istituto": "YouGov",
+   "committente": "—",
+   "inizio": "2026-10-12",
+   "fine": "2026-10-15",
+   "n": 1094,
+   "scenario": "Con Philippe, senza Attal",
+   "completo": true,
+   "nota": "Votons-2027 riporta Philippe 10 e Glucksmann 12: valori discordanti",
+   "valori": {
+    "LP": 36,
+    "JLM": 15,
+    "RG": 13,
+    "EP": 13,
+    "BR": 7,
+    "MT": 6,
+    "FR": 3,
+    "NDA": 3,
+    "EZ": 3,
+    "NA": 0
+   },
+   "fonte": "Wikipedia (EN)",
+   "url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_2027_French_presidential_election"
+  },
+  {
+   "istituto": "Cluster17",
+   "committente": "—",
+   "inizio": null,
+   "fine": "2026-10-15",
+   "n": 1263,
+   "scenario": "Scenario riportato da Votons-2027",
+   "completo": false,
+   "valori": {
+    "LP": 31,
+    "JLM": 18,
+    "EP": 17,
+    "RG": 11,
+    "BR": 7
+   },
+   "fonte": "Votons-2027",
+   "url": "https://votons-2027.fr/sondages"
+  },
+  {
+   "istituto": "Ifop-Fiducial",
+   "committente": "—",
+   "inizio": "2026-10-12",
+   "fine": "2026-10-14",
+   "n": 1525,
+   "scenario": "Primo sondaggio dopo le primarie",
+   "completo": false,
+   "valori": {
+    "LP": 32,
+    "JLM": 16,
+    "EP": 13,
+    "RG": 11.5,
+    "DL": 6,
+    "GA": 5
+   },
+   "fonte": "JDD / Votons-2027",
+   "url": "https://www.lejdd.fr/politique/presidentielle-2027-les-enseignements-du-premier-sondage-post-primaire-de-la-gauche-186066"
+  },
+  {
+   "istituto": "OpinionWay",
+   "committente": "Les Échos / Radio Classique",
+   "inizio": "2026-10-13",
+   "fine": "2026-10-14",
+   "n": 1043,
+   "scenario": "Scenario riportato da Votons-2027",
+   "completo": false,
+   "valori": {
+    "LP": 35,
+    "JLM": 14,
+    "RG": 13,
+    "EP": 12,
+    "GA": 7
+   },
+   "fonte": "Votons-2027",
+   "url": "https://votons-2027.fr/sondages"
+  }
+ ],
+ "duelli": [
+  {
+   "a": "LP",
+   "b": "JLM",
+   "rilevazioni": [
+    {
+     "istituto": "Ifop",
+     "fine": "2026-11-30",
+     "a": 68,
+     "b": 32
+    },
+    {
+     "istituto": "Harris",
+     "fine": "2026-11-19",
+     "a": 65,
+     "b": 35
+    },
+    {
+     "istituto": "Elabe",
+     "fine": "2026-11-13",
+     "a": 68.5,
+     "b": 31.5
+    },
+    {
+     "istituto": "OpinionWay",
+     "fine": "2026-10-24",
+     "a": 69,
+     "b": 31
+    }
+   ]
+  },
+  {
+   "a": "LP",
+   "b": "RG",
+   "rilevazioni": [
+    {
+     "istituto": "Ifop",
+     "fine": "2026-11-30",
+     "a": 59,
+     "b": 41
+    },
+    {
+     "istituto": "Elabe",
+     "fine": "2026-11-13",
+     "a": 55,
+     "b": 45
+    },
+    {
+     "istituto": "Harris",
+     "fine": "2026-11-05",
+     "a": 60,
+     "b": 40
+    },
+    {
+     "istituto": "OpinionWay",
+     "fine": "2026-10-24",
+     "a": 56,
+     "b": 44
+    },
+    {
+     "istituto": "YouGov",
+     "fine": "2026-10-15",
+     "a": 55,
+     "b": 45
+    }
+   ]
+  },
+  {
+   "a": "LP",
+   "b": "EP",
+   "rilevazioni": [
+    {
+     "istituto": "Ifop",
+     "fine": "2026-11-30",
+     "a": 57,
+     "b": 43
+    },
+    {
+     "istituto": "Elabe",
+     "fine": "2026-11-13",
+     "a": 55,
+     "b": 45
+    },
+    {
+     "istituto": "Harris",
+     "fine": "2026-11-05",
+     "a": 58,
+     "b": 42
+    },
+    {
+     "istituto": "OpinionWay",
+     "fine": "2026-10-24",
+     "a": 56,
+     "b": 44
+    }
+   ]
+  },
+  {
+   "a": "LP",
+   "b": "DL",
+   "rilevazioni": [
+    {
+     "istituto": "Ifop",
+     "fine": "2026-11-30",
+     "a": 53,
+     "b": 47
+    }
+   ]
+  }
+ ],
+ "notizie": [
+  {
+   "data": "2026-12-03",
+   "tema": "Sondaggi",
+   "testo": "Media Votons-2027 al 2 dicembre, con l'Ifop: Le Pen 32,5, Mélenchon 17,8, Philippe 10,7, Lisnard e Glucksmann 10,3, Attal 5,2, Retailleau 5,1. Sondax, su dodici sondaggi, dà Lisnard terzo con 12,2.",
+   "fonte": "Votons-2027 · Sondax",
+   "url": "https://votons-2027.fr/sondages"
+  },
+  {
+   "data": "2026-12-02",
+   "tema": "Sondaggi",
+   "testo": "Nuovo Ifop-Fiducial per LCI, Le Figaro e Sud Radio (27–30 novembre, 1.694 iscritti): nell'ipotesi principale Le Pen 34, Mélenchon 17, Lisnard 15, Glucksmann e Philippe 8, Attal e Retailleau 3. È il valore più alto di Lisnard nella serie raccolta in questa pagina.",
+   "fonte": "Sondax · Entrevue",
+   "url": "https://entrevue.fr/politique/presidentielle-2027-pour-la-premiere-fois-un-sondage-le-donne-david-lisnard/"
+  },
+  {
+   "data": "2026-12-02",
+   "tema": "Sondaggi",
+   "testo": "Nello stesso Ifop, con Lisnard candidato unico di destra e centro, Le Pen 34, Lisnard 22, Mélenchon 20; al secondo turno Le Pen 53–47 su Lisnard, 57–43 su Philippe, 68–32 su Mélenchon. È il margine più stretto finora misurato contro Le Pen in un duello Ifop.",
+   "fonte": "Entrevue (dati Ifop)",
+   "url": "https://entrevue.fr/politique/presidentielle-2027-pour-la-premiere-fois-un-sondage-le-donne-david-lisnard/",
+   "verifica": true
+  },
+  {
+   "data": "2026-12-02",
+   "tema": "Sondaggi",
+   "testo": "Nuovo Cluster17 (24–26 novembre, attribuito a Politico da Votons-2027): Le Pen 28,5, Mélenchon 20, Lisnard 10, Glucksmann 9, Philippe 8, Retailleau 5, Villepin 3, Attal 2,5. È il valore più basso di Le Pen nella serie raccolta in questa pagina; campione discordante tra le fonti (1.640 o 1.534).",
+   "fonte": "Sondax · Votons-2027",
+   "url": "https://sondax.fr/sondages.html",
+   "verifica": true
+  },
+  {
+   "data": "2026-12-02",
+   "tema": "Sondaggi",
+   "testo": "Media Votons-2027 al 1° dicembre, con il Cluster17: Le Pen 32,3, Mélenchon 18,0, Philippe 11,1, Glucksmann 10,6, Lisnard 9,7, Attal 5,6, Retailleau 5,4.",
+   "fonte": "Votons-2027",
+   "url": "https://votons-2027.fr/sondages"
+  },
+  {
+   "data": "2026-12-01",
+   "tema": "Candidature",
+   "testo": "Secondo lesfrancais.press, la campagna di Teddy Riner perde collaboratori e disporrebbe di circa cento promesse di firma sulle 500 necessarie; la sua media è intorno al 3%. Lisnard annuncia un comizio a Lione il 13 dicembre.",
+   "fonte": "lesfrancais.press",
+   "url": "https://lesfrancais.press/sondages-presidentielle-2027-moyenne-lisnard-riner-francais-etranger/",
+   "verifica": true
+  },
+  {
+   "data": "2026-12-01",
+   "tema": "Programmi",
+   "testo": "Il testo dell'accordo Ecologisti–LFI, di tredici pagine, assegna agli Ecologisti 95 circoscrizioni alle prossime legislative, prevede un loro possibile ingresso nel governo e ribadisce l'intangibilità dei confini ucraini, attribuendo la destabilizzazione all'aggressione russa. Resta aperta la distanza sull'Europa, federalista per i Verdi.",
+   "fonte": "RFI · 20 Minutes/AFP (via Yahoo)",
+   "url": "https://fr.news.yahoo.com/sport/pr%C3%A9sidentielle-2027-l%C3%A9gislatives-ukraine-qu-024844079.html"
+  },
+  {
+   "data": "2026-12-01",
+   "tema": "Sondaggi",
+   "testo": "Nessun nuovo sondaggio di intenzioni di voto dopo l'OpinionWay per CNews (gruppo Bolloré) del 25–26 novembre. Media Votons-2027 al 30 novembre: Le Pen 32,8, Mélenchon 17,7, Philippe 11,6, Glucksmann 10,9, Lisnard 9,5, Attal 6,1, Retailleau 5,5.",
+   "fonte": "Votons-2027",
+   "url": "https://votons-2027.fr/sondages"
+  },
+  {
+   "data": "2026-11-30",
+   "tema": "Sinistra",
+   "testo": "Al telegiornale di France 2 Tondelier annuncia un accordo di coalizione di governo, programmatica e legislativa tra Ecologisti e LFI a sostegno di Mélenchon. L'accordo va approvato dagli iscritti il 10–13 dicembre; dopo il voto Tondelier non sarà più candidata. Mélenchon parla di «une très bonne nouvelle».",
+   "fonte": "RFI (ripreso da Shango) · 20 Minutes/AFP",
+   "url": "https://www.shango.media/rfi-presidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi-12103661"
+  },
+  {
+   "data": "2026-11-30",
+   "tema": "Destra e centro",
+   "testo": "Cena al Senato tra Attal, Philippe, Retailleau e Lisnard convocata da Larcher: nessun accordo né sul metodo di scelta del candidato unico né sui dibattiti. Larcher constata che le divergenze restano e si dice disponibile a un nuovo incontro, senza data.",
+   "fonte": "BFMTV · franceinfo (ripresi da Shango)",
+   "url": "https://www.shango.media/bfm-tv-les-divergences-entre-les-participants-demeurent-gerard-larcher-sexprime-apres-la-reunion-des-candidats-de-la-droite-et-du-centre-12103414"
+  },
+  {
+   "data": "2026-11-30",
+   "tema": "Destra e centro",
+   "testo": "Prima della cena Philippe pone tre condizioni a qualunque sistema di scelta (nessun compromesso con l'estrema destra, progetto e maggioranza comuni, esito accettato da tutti) e critica Lisnard, che non dice chi sosterrebbe in un ballottaggio Philippe–Le Pen. Fonti anonime riferiscono che propone di rinviare a febbraio.",
+   "fonte": "BFMTV (ripreso da Shango) · LCP",
+   "url": "https://www.shango.media/bfm-tv-les-divergences-entre-les-participants-demeurent-gerard-larcher-sexprime-apres-la-reunion-des-candidats-de-la-droite-et-du-centre-12103414",
+   "verifica": true
+  },
+  {
+   "data": "2026-11-30",
+   "tema": "Sondaggi",
+   "testo": "La notice Cluster17 per Politico (9–10 novembre, 1.164 iscritti) dà nell'ipotesi principale, senza Attal: Le Pen 30,5, Mélenchon 20, Philippe 13,5, Glucksmann 11, Lisnard 10, Retailleau 5. Lagarde e Polony compaiono solo nelle ipotesi 3 e 4; il sondaggio rientra nella media di questa pagina.",
+   "fonte": "Commission des sondages",
+   "url": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
+  },
+  {
+   "data": "2026-11-30",
+   "tema": "Sondaggi",
+   "testo": "Nessun nuovo sondaggio di intenzioni di voto dopo l'OpinionWay per CNews (gruppo Bolloré) del 25–26 novembre. Media Votons-2027 al 29 novembre: Le Pen 32,8, Mélenchon 17,7, Philippe 11,6, Glucksmann 10,9, Lisnard 9,4.",
+   "fonte": "Votons-2027",
+   "url": "https://votons-2027.fr/sondages"
+  },
+  {
+   "data": "2026-11-29",
+   "tema": "Destra e centro",
+   "testo": "Ouest-France dedica un'inchiesta ai sostenitori di Lisnard, presentato come il candidato in ascesa a destra. Letto solo il titolo.",
+   "fonte": "Ouest-France",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-cest-un-personnage-nouveau-qui-sont-les-soutiens-de-david-lisnard-le-candidat-qui-monte-a-droite-bd046404-ea48-11f1-bb2d-c71dc7920c2a",
+   "verifica": true
+  },
+  {
+   "data": "2026-11-28",
+   "tema": "Sondaggi",
+   "testo": "Nessun nuovo sondaggio di intenzioni di voto dopo l'OpinionWay per CNews del 25–26 novembre. Media Votons-2027 al 28 novembre: Le Pen 32,8, Mélenchon 17,6, Philippe 11,7, Glucksmann 11,0, Lisnard 9,3, Attal 6,2, Retailleau 5,5.",
+   "fonte": "Votons-2027 · Sondax",
+   "url": "https://votons-2027.fr/sondages"
+  },
+  {
+   "data": "2026-11-28",
+   "tema": "Sinistra",
+   "testo": "Dai titoli della diretta di franceinfo: Glucksmann sosterrebbe Hollande se questi si candidasse come soluzione di riserva; Le Pen invita i giovani del RN a non presentarsi mai come «victimes». Letti solo i titoli, data della diretta non accertata.",
+   "fonte": "franceinfo",
+   "url": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html",
+   "verifica": true
+  },
+  {
+   "data": "2026-11-27",
+   "tema": "Destra e centro",
+   "testo": "Secondo BFMTV, la direzione LR ha deciso di non sanzionare gli otto deputati firmatari della tribuna pro-Lisnard su Paris Match; l'entourage di Retailleau esclude espulsioni per un semplice sostegno. Notizia letta solo tramite un blog che riprende BFMTV.",
+   "fonte": "BFMTV (ripreso da stephanelarue.com)",
+   "url": "https://stephanelarue.com/david-lisnard-lr-epargnerait-les-huit-deputes-qui-lont-rallie-dans-paris-match/",
+   "verifica": true
+  },
+  {
+   "data": "2026-11-27",
+   "tema": "Sondaggi",
+   "testo": "Media Votons-2027 al 27 novembre, con l'OpinionWay del 25–26: Le Pen 32,8, Mélenchon 17,6, Philippe 11,8, Glucksmann 11,0, Lisnard 9,3, Attal 6,2, Retailleau 5,5. Nessun nuovo sondaggio di intenzioni di voto dopo OpinionWay.",
+   "fonte": "Votons-2027 · Sondax",
+   "url": "https://votons-2027.fr/sondages"
+  },
+  {
+   "data": "2026-11-27",
+   "tema": "Destra e centro",
+   "testo": "Il deputato LR Corentin Le Fur, sostenitore di Retailleau, riconosce su BFMTV la forte dinamica di Lisnard sul territorio. La riunione dei quattro pretendenti con Larcher è indicata per il 30 novembre; Philippe vi parteciperà restando contrario alle primarie.",
+   "fonte": "L'Express / 6Médias",
+   "url": "https://actu.orange.fr/politique/presidentielle-2027-huit-deputes-lr-choisissent-david-lisnard-plutot-que-bruno-retailleau-l-express-via-6medias-CNT000002u4eg5.html"
+  },
+  {
+   "data": "2026-11-26",
+   "tema": "Destra e centro",
+   "testo": "Otto deputati del gruppo Droite républicaine, tra cui i vicepresidenti Ian Boucard e Justine Gruet, sostengono Lisnard in una tribuna su Paris Match che non nomina Retailleau. Motivano la scelta con il rischio di dispersione al primo turno; Gruet nega che sia un gesto contro Retailleau.",
+   "fonte": "L'Express / 6Médias (tribuna su Paris Match)",
+   "url": "https://actu.orange.fr/politique/presidentielle-2027-huit-deputes-lr-choisissent-david-lisnard-plutot-que-bruno-retailleau-l-express-via-6medias-CNT000002u4eg5.html"
+  },
+  {
+   "data": "2026-11-26",
+   "tema": "Sondaggi",
+   "testo": "Nuovo OpinionWay (25–26 novembre, n=912), presentato da CNews (gruppo Bolloré) come proprio sondaggio: Le Pen 33, Mélenchon 16, Lisnard 12, Glucksmann 10, Philippe 8, Attal e Retailleau 4. Lisnard terzo da solo, Philippe al minimo della serie OpinionWay.",
+   "fonte": "Sondax · CNews (gruppo Bolloré)",
+   "url": "https://sondax.fr/sondages.html",
+   "verifica": true
+  },
+  {
+   "data": "2026-11-26",
+   "tema": "Sondaggi",
+   "testo": "Media Votons-2027 al 26 novembre, che ora integra le rilevazioni di metà mese: Le Pen 32,8, Mélenchon 17,7, Philippe 12,0, Glucksmann 11,1, Lisnard 9,1, Attal 6,4, Retailleau 5,7. In un mese Lisnard guadagna 3,2 punti, Philippe ne perde 3,0.",
+   "fonte": "Votons-2027",
+   "url": "https://votons-2027.fr/sondages"
+  },
+  {
+   "data": "2026-11-26",
+   "tema": "Programmi",
+   "testo": "In Mayenne Glucksmann presenta il progetto di un «Conseil des territoires» per dare più potere agli eletti locali, riunendo i propri sostenitori. Letti solo titolo e sommario.",
+   "fonte": "franceinfo · Ouest-France",
+   "url": "https://ouest-france.fr/politique/raphael-glucksmann/presidentielle-2027-le-candidat-raphael-glucksmann-va-reunir-ses-soutiens-pour-presenter-son-conseil-des-territoires-f8c804a8-e7de-11f1-9b33-2f81462d3339",
+   "verifica": true
+  },
+  {
+   "data": "2026-11-25",
+   "tema": "Destra e centro",
+   "testo": "Lisnard è rieletto alla presidenza dell'AMF con circa il 72% dei voti contro Philippe Laurent (UDI), che nel 2021 aveva superato il 40%; ha votato circa il 40% dei sindaci. Dal congresso Lisnard rilancia primarie di destra e centro aperte anche a elettori del RN.",
+   "fonte": "AFP via Boursorama · LCP",
+   "url": "https://www.boursorama.com/actualite-economique/actualites-amp/amf-les-maires-attribuent-un-premier-role-a-david-lisnard-pour-la-presidentielle-1d79841b05295438f9a66e8176f5ac6b"
+  },
+  {
+   "data": "2026-11-25",
+   "tema": "Destra e centro",
+   "testo": "Philippe, che dichiara di aver votato Lisnard all'AMF, contrappone una destra «étanche» a una «poreuse» verso l'estrema destra e gli propone un dibattito; Darmanin parla di «rupture fondamentale» con la destra per la disponibilità di Lisnard verso Zemmour, Knafo e Dupont-Aignan.",
+   "fonte": "AFP via Boursorama",
+   "url": "https://www.boursorama.com/actualite-economique/actualites-amp/amf-les-maires-attribuent-un-premier-role-a-david-lisnard-pour-la-presidentielle-1d79841b05295438f9a66e8176f5ac6b"
+  },
+  {
+   "data": "2026-11-25",
+   "tema": "Destra e centro",
+   "testo": "La seconda riunione degli staff di Attal, Retailleau e Lisnard sulle primarie, prevista il 26 novembre, è rinviata: si attende l'incontro dei quattro pretendenti, Philippe compreso, che Larcher intende convocare all'inizio della settimana prossima. Restano i contrasti sulla partecipazione di Zemmour.",
+   "fonte": "Le Figaro · Europe 1 (gruppo Bolloré), ripresi da Fdesouche",
+   "url": "https://www.fdesouche.com/2026/11/25/presidentielle-2027-la-reunion-attal-retailleau-lisnard-sur-la-primaire/",
+   "verifica": true
+  },
+  {
+   "data": "2026-11-25",
+   "tema": "Ingerenze",
+   "testo": "Viginum, con CNIL e Arcom, ha diffuso alle squadre di campagna una guida sulle ingerenze digitali straniere: quattro criteri cumulativi per qualificarle e tecniche ricorrenti, come l'usurpazione di media e partiti. Si tratta di prevenzione, non dell'attribuzione di un caso specifico.",
+   "fonte": "Next",
+   "url": "https://next.ink/brief-article/presidentielle-viginum-publie-un-guide-a-destination-des-equipes-de-campagne/"
+  },
+  {
+   "data": "2026-11-25",
+   "tema": "Sondaggi",
+   "testo": "Nessun nuovo sondaggio di intenzioni di voto dopo l'Harris del 18–19 novembre. Media Votons-2027 al 25 novembre: Le Pen 32,8, Mélenchon 17,5, Philippe 12,5, Glucksmann 11,5, Lisnard 8,2, Retailleau 5,4, Attal 3,8; Votons non integra ancora Harris, Ifop e YouGov di metà novembre.",
+   "fonte": "Votons-2027 · Sondax",
+   "url": "https://votons-2027.fr/sondages"
+  },
+  {
+   "data": "2026-11-25",
+   "tema": "Destra e centro",
+   "testo": "Si chiude alle 13 il voto per la presidenza dell'AMF, risultato atteso verso le 14. Philippe dichiara di aver votato per Lisnard, criticandone però le aperture verso l'estrema destra; il PS aveva già escluso di sostenerlo.",
+   "fonte": "AFP via Boursorama",
+   "url": "https://www.boursorama.com/actualite-economique/actualites/lisnard-cherche-a-crever-l-ecran-chez-les-maires-avant-la-presidentielle-1d79841b05295438f9a66e8176f5ac6b"
+  },
+  {
+   "data": "2026-11-24",
+   "tema": "Giustizia",
+   "testo": "La procura di Le Havre apre un'inchiesta per presunto peculato nella comunità urbana presieduta da Philippe: oltre 28.000 euro di parcelle legali per procedimenti che lo riguardano. La segnalazione viene da un'ex dirigente riconosciuta whistleblower; Philippe parla di «vendetta judiciaire». Nessuna accusa formulata.",
+   "fonte": "AFP via Boursorama · franceinfo",
+   "url": "https://www.boursorama.com/actualite-economique/actualites/enquete-ouverte-pour-detournement-de-fonds-publics-a-l-agglomeration-du-havre-presidee-par-edouard-philippe-5e73a2c6a63a76c9b927d32de88d9d77"
+  }
+ ],
+ "calendario": [
+  {
+   "data": "2026-11-16",
+   "testo": "Dibattito TF1/LCI con i Restos du Cœur (Attal, Glucksmann, Le Pen, Mélenchon, Retailleau)"
+  },
+  {
+   "data": "2026-11-17",
+   "testo": "Riunione dei direttori di campagna di Retailleau, Lisnard e Attal sulle primarie"
+  },
+  {
+   "data": "2026-11-17",
+   "testo": "Le Pen presenta la sua riforma delle pensioni, con un pilastro a capitalizzazione"
+  },
+  {
+   "data": "2026-11-25",
+   "label": "23–26 nov",
+   "testo": "Congresso dei sindaci (108°, 24–26 nov): Lisnard rieletto presidente dell'AMF con circa il 72% contro Philippe Laurent"
+  },
+  {
+   "data": "2026-11-30",
+   "testo": "Cena al Senato dei quattro pretendenti di destra e centro (Attal, Retailleau, Lisnard, Philippe) convocata da Larcher: nessun accordo sul metodo né sui dibattiti; nuovo incontro possibile, senza data"
+  },
+  {
+   "data": "2026-12-13",
+   "label": "10–13 dic",
+   "testo": "Voto degli iscritti Ecologisti sull'accordo di coalizione con LFI a sostegno di Mélenchon, annunciato da Tondelier il 30 novembre; in caso di approvazione Tondelier non sarà più candidata. Hollande ha annunciato una decisione tra dicembre e gennaio"
+  },
+  {
+   "data": "2026-12-13",
+   "testo": "Comizio di Lisnard a Lione"
+  },
+  {
+   "data": "2026-12-15",
+   "label": "12–15 dic",
+   "testo": "L'Après (Autain) decide sul sostegno a Mélenchon: Parlamento del movimento il 12–13, voto dei militanti fino al 15"
+  },
+  {
+   "data": "2026-12-16",
+   "testo": "La Corte di cassazione esamina le questioni di costituzionalità (QPC) nel ricorso di Le Pen"
+  },
+  {
+   "data": "2027-01-15",
+   "label": "inizio 2027",
+   "testo": "LFI presenta il costo del programma di Mélenchon, dopo l'approvazione della legge di bilancio 2027"
+  },
+  {
+   "data": "2027-01-24",
+   "label": "gennaio 2027",
+   "testo": "Possibili primarie aperte di destra e centro (Attal, Retailleau, Lisnard; Philippe non partecipa): ipotesi 17–24 o 24–31 gennaio"
+  },
+  {
+   "data": "2027-01-31",
+   "label": "gennaio 2027",
+   "testo": "Philippe pubblica il secondo tomo del programma (cultura, sport, sanità, istituzioni)"
+  },
+  {
+   "data": "2027-03-12",
+   "label": "12 mar 2027, 18:00",
+   "testo": "Termine per depositare al Consiglio costituzionale le 500 firme di eletti (almeno 30 dipartimenti)"
+  },
+  {
+   "data": "2027-03-16",
+   "testo": "Arcom: obbligo di equità di trattamento tra i candidati, esteso ai grandi creatori di contenuti"
+  },
+  {
+   "data": "2027-03-31",
+   "label": "entro inizio apr 2027",
+   "testo": "Decisione attesa della Cassazione sul ricorso Le Pen; un rigetto renderebbe definitiva la condanna"
+  },
+  {
+   "data": "2027-03-31",
+   "label": "T1 2027",
+   "testo": "Institut Montaigne: valutazione dei costi dei programmi dei candidati"
+  },
+  {
+   "data": "2027-04-05",
+   "testo": "Inizio della campagna ufficiale: parità dei tempi di parola tra i candidati (Arcom)"
+  },
+  {
+   "data": "2027-04-18",
+   "label": "18 apr 2027",
+   "testo": "Primo turno"
+  },
+  {
+   "data": "2027-05-02",
+   "label": "2 mag 2027",
+   "testo": "Secondo turno"
+  }
+ ],
+ "registro": [
+  {
+   "data": "2026-12-03",
+   "testo": "Aggiunto l'Ifop-Fiducial del 27–30 nov. (ipotesi 1; Lisnard 15), che sostituisce in media quello del 13–16 nov.; duelli Ifop aggiornati e nuovo duello Le Pen–Lisnard (53–47); 4 notizie, comizio Lisnard a Lione in calendario; ricerche su analisi (Jean-Jaurès, Montaigne) e ingerenze (Viginum) senza novità datate; primi 9 invariati; editoriale non dovuto (ultimo del 1° dic.)."
+  },
+  {
+   "data": "2026-12-02",
+   "testo": "Aggiunto il Cluster17 del 24–26 nov. (campione discordante tra Sondax e Votons, notice non letta), che sostituisce in media quello del 9–10 nov.; 2 notizie; ricerche su analisi (Jean-Jaurès, Montaigne, Terra Nova) e ingerenze (Viginum) senza novità datate; primi 9 invariati; editoriale non dovuto (ultimo del 1° dic.)."
+  },
+  {
+   "data": "2026-12-01",
+   "testo": "5 notizie (accordo Ecologisti–LFI per Mélenchon e suo contenuto, cena Larcher senza intesa, condizioni di Philippe, media Votons al 30 nov.); scheda Tondelier e calendario aggiornati; nessun nuovo sondaggio; ricerche su analisi e ingerenze senza novità datate; primi 9 invariati (Tondelier nona, ritiro atteso dopo il 13 dic.); nuovo editoriale."
+  },
+  {
+   "data": "2026-11-30",
+   "testo": "Cluster17 per Politico (9–10 nov.) corretto con i valori dell'ipotesi 1 letti sulla notice (prima: ipotesi con Lagarde, escluso) e reintegrato nella media; annotata discordanza sul campione OpinionWay 25–26 nov.; 3 notizie; nessun nuovo sondaggio; ricerche su analisi e ingerenze senza novità datate; primi 9 invariati; editoriale non dovuto (ultimo del 28 nov.)."
+  },
+  {
+   "data": "2026-11-29",
+   "testo": "3 notizie (media Votons al 28 nov., nessuna sanzione LR agli otto deputati pro-Lisnard, titoli franceinfo su Glucksmann–Hollande e Le Pen, da verificare); committente OpinionWay 25–26 nov. (CNews) confermato; nessun nuovo sondaggio; ricerche su analisi e ingerenze senza novità datate; primi 9 invariati; editoriale non dovuto (ultimo del 28 nov.)."
+  },
+  {
+   "data": "2026-11-28",
+   "testo": "3 notizie (otto deputati LR con Lisnard, Le Fur su BFMTV, media Votons al 27 nov.); calendario: riunione Larcher fissata al 30 nov.; nessun nuovo sondaggio; ricerche su analisi e ingerenze senza novità datate; primi 9 invariati (Glucksmann, Philippe e Lisnard entro mezzo punto); nuovo editoriale."
+  },
+  {
+   "data": "2026-11-27",
+   "testo": "Aggiunto OpinionWay 25–26 nov. (Lisnard 12, Philippe 8; committente CNews da verificare); 3 notizie (sondaggio, media Votons, «Conseil des territoires» di Glucksmann); ricerche su analisi e ingerenze senza novità datate; primi 9 invariati; editoriale non dovuto (ultimo del 25 nov.)."
+  },
+  {
+   "data": "2026-11-26",
+   "testo": "5 notizie (rielezione di Lisnard all'AMF e reazioni, rinvio della riunione sulle primarie, guida Viginum, media Votons); committente YouGov 12–17 nov. (HuffPost) e discordanza su Mélenchon annotati; calendario: riunione Larcher a inizio dicembre; nessun nuovo sondaggio; editoriale non dovuto (ultimo del 25 nov.)."
+  },
+  {
+   "data": "2026-11-25",
+   "testo": "4 notizie (inchiesta di Le Havre su Philippe, Attal chiede un'alternativa alle primarie, voto AMF, nessun nuovo sondaggio); calendario: riunione Larcher; ricerche su analisi e ingerenze senza novità datate; primi 9 invariati; nuovo editoriale."
+  },
+  {
+   "data": "2026-11-23",
+   "testo": "Aggiunto Harris 18–19 nov. (Lisnard 11, Philippe 9); committenti Ifop 13–16 nov. confermati; notizie su Lisnard a BFMTV, Ruffin, Présitrack Ifop; nessun editoriale (ultimo del 22)."
+  },
+  {
+   "data": "2026-11-22",
+   "testo": "Ritiro di Ruffin, rinvio del costo del programma LFI; nessun nuovo sondaggio; calendario: costo programma LFI a inizio 2027; editoriale «La sinistra si restringe attorno a Mélenchon»."
+  },
+  {
+   "data": "2026-11-21",
+   "testo": "6 notizie (candidatura e programma Villepin, Autain per Mélenchon, regole Arcom, Lisnard su Zemmour, programma Philippe); schede EP e DdV aggiornate; calendario: L'Après, Arcom, AMF 23–26 nov.; nessun nuovo sondaggio; ricerche su analisi e ingerenze senza novità datate; editoriale non dovuto."
+  },
+  {
+   "data": "2026-11-20",
+   "testo": "4 notizie (Tondelier pronta a una coalizione con Mélenchon e reazioni, dettagli delle primarie a destra, media Votons); calendario: voto Ecologisti e riunione sulle primarie; nessun nuovo sondaggio; editoriale non dovuto (ultimo del 19 nov.)."
+  },
+  {
+   "data": "2026-11-20",
+   "testo": "Secondo passaggio: aggiunti Ifop 13–16 nov. e YouGov 12–17 nov. (da Sondax); 4 notizie (Ifop Sud Radio candidature uniche, medie esterne, Fondation Jean-Jaurès); editoriale non dovuto."
+  },
+  {
+   "data": "2026-11-20",
+   "testo": "Esecuzione straordinaria serale: nessuna novità rilevante oltre il passaggio precedente (ricerche su ingerenze e destra-centro senza notizie datate di oggi)."
+  },
+  {
+   "data": "2026-11-19",
+   "testo": "8 notizie (primarie a destra senza Philippe, pensioni e Ucraina RN, dibattito LCI, Mélenchon e imprenditori, Lisnard all'AMF, media Votons); calendario: primarie a gennaio, congresso AMF; nessun nuovo sondaggio; nuovo editoriale."
+  },
+  {
+   "data": "2026-11-18",
+   "testo": "4 notizie (media Votons, Présitrack, dibattito TF1/LCI, Philippe e riunione Larcher); OpinionWay Présitrack corretto (8–12 nov., n=2.019); nessun nuovo sondaggio; editoriale non dovuto (ultimo del 16 nov.)."
+  },
+  {
+   "data": "2026-11-17",
+   "testo": "5 notizie (Philippe e primarie, riunione del 17 nov., pensioni Le Pen, Ucraina); campione OpinionWay 12 nov. corretto (964); nessun nuovo sondaggio; editoriale non dovuto (ultimo del 16 nov.)."
+  },
+  {
+   "data": "2026-11-16",
+   "testo": "Aggiunto Elabe 12–13 nov. (versione Votons-2027; discordanza con Sondax annotata); duelli, solidità e trasferimenti aggiornati da Elabe; 6 notizie; data del voto Ecologisti corretta (10–13 dic.); nuovo editoriale."
+  },
+  {
+   "data": "2026-11-15",
+   "testo": "Aggiunto OpinionWay 12 nov. (valori da Votons-2027, campione non indicato); 4 notizie (Larcher e spareggio a destra, media Votons); editoriale non dovuto (ultimo del 13 nov.)."
+  }
+ ],
+ "editoriali": [
+  {
+   "data": "2026-12-01",
+   "titolo": "Ecologisti con Mélenchon, al Senato nessuna intesa",
+   "testo": [
+    "Lunedì 30 novembre Marine Tondelier ha annunciato al telegiornale di France 2 un accordo di coalizione tra gli Ecologisti e La France insoumise a sostegno di Jean-Luc Mélenchon. La stessa sera, al Palazzo del Lussemburgo, Gérard Larcher riuniva a cena Gabriel Attal, Édouard Philippe, Bruno Retailleau e David Lisnard per individuare un metodo di scelta del candidato unico, e alla fine prendeva atto che le divergenze restavano intatte. Le due notizie, lette insieme, descrivono l'asimmetria che oggi organizza la corsa: a sinistra le forze che hanno rinunciato alle primarie si ricompongono attraverso intese bilaterali tra apparati, mentre la destra e il centro continuano a discutere della procedura senza riuscire a fissarla.",
+    "L'accordo annunciato da Tondelier è un documento di tredici pagine che lei stessa definisce una coalizione «gouvernementale, programmatique et législative». Agli Ecologisti vanno 95 circoscrizioni alle prossime legislative e la prospettiva di entrare nel governo in caso di vittoria; sull'Ucraina il testo ribadisce l'intangibilità dei confini riconosciuti dal diritto internazionale e attribuisce la destabilizzazione del paese all'aggressione russa, cioè la formula che gli Ecologisti chiedevano per non apparire subalterni. Resta invece aperta la distanza sull'integrazione europea, che i Verdi vogliono federale e La France insoumise guarda con diffidenza. Il patto deve passare dal voto degli iscritti tra il 10 e il 13 dicembre, che 20 Minutes e l'AFP considerano una formalità; se approvato, Tondelier ritirerà la candidatura.",
+    "Il guadagno elettorale immediato è modesto. Nella media di questa pagina Tondelier pesa circa il 2 per cento, Mélenchon il 17,6, e una parte del partito, a cominciare da Yannick Jadot, aveva già indicato Raphaël Glucksmann come riferimento: non tutti gli elettori ecologisti seguiranno la direzione. Il valore dell'accordo sta soprattutto nella struttura che costruisce, con candidature legislative concordate e un impegno di governo, e nella pressione che esercita sul Partito socialista e su Place publique, ora isolati alla sinistra del blocco centrale. Il ritiro annunciato di François Ruffin il 21 novembre e la decisione attesa dell'Après tra il 12 e il 15 dicembre vanno nella stessa direzione.",
+    "Al Senato, invece, la cena si è chiusa senza una data per il prossimo incontro. Philippe era arrivato ponendo tre condizioni a qualunque sistema di scelta: nessun compromesso con l'estrema destra, un progetto e una maggioranza costruiti insieme, l'esito accettato da tutti. Ha poi rimproverato a Lisnard di non voler dire chi sosterrebbe in un ballottaggio tra lui e Marine Le Pen. Lisnard, dal canto suo, continua a chiedere primarie aperte a Éric Zemmour e Nicolas Dupont-Aignan e rifiuta i dibattiti in assenza di primarie; Attal e Retailleau insistono per il voto di gennaio. Una fonte presente, citata da BFMTV, ha indicato in Philippe l'elemento di blocco e gli ha attribuito l'intenzione di rinviare ogni decisione a febbraio.",
+    "I sondaggi spiegano in parte perché nessuno ceda. Nella media di questa pagina Glucksmann, Philippe e Lisnard sono racchiusi tra 10,2 e 10,5 punti, uno scarto molto inferiore all'incertezza di ciascuna rilevazione, che per campioni di mille-duemila intervistati è dell'ordine di due o tre punti; Retailleau e Attal stanno sotto il 5. Philippe, che a metà ottobre superava il 15 in diverse rilevazioni, è sceso nell'ultimo OpinionWay all'8, mentre Lisnard è salito al 12. È plausibile che l'assenza di una gerarchia netta alimenti lo stallo: nessuno dei quattro dispone di un vantaggio sufficiente a imporre il ritiro agli altri, e chi è in calo ha interesse a rinviare, chi è in crescita a votare presto.",
+    "Il calendario ora corre su due binari diversi. A sinistra le date sono fissate: il voto degli iscritti ecologisti si chiude il 13 dicembre, quello dei militanti dell'Après il 15. A destra e al centro l'unica ipotesi in circolazione resta quella di primarie aperte nella seconda metà di gennaio, che presuppone un accordo sulle regole entro le feste. Il 16 dicembre, intanto, la Corte di cassazione esamina le questioni di costituzionalità sollevate nel ricorso di Marine Le Pen."
+   ],
+   "fonti": [
+    [
+     "RFI, accordo Ecologisti–LFI",
+     "https://www.shango.media/rfi-presidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi-12103661"
+    ],
+    [
+     "20 Minutes/AFP, contenuto dell'accordo",
+     "https://fr.news.yahoo.com/sport/pr%C3%A9sidentielle-2027-l%C3%A9gislatives-ukraine-qu-024844079.html"
+    ],
+    [
+     "BFMTV, dichiarazioni dopo la cena al Senato",
+     "https://www.shango.media/bfm-tv-les-divergences-entre-les-participants-demeurent-gerard-larcher-sexprime-apres-la-reunion-des-candidats-de-la-droite-et-du-centre-12103414"
+    ],
+    [
+     "LCP, anteprima della riunione Larcher",
+     "https://lcp.fr/actualites/presidentielle-2027-de-quoi-vont-parler-attal-philippe-retailleau-et-lisnard-autour-de"
+    ],
+    [
+     "Votons-2027, media",
+     "https://votons-2027.fr/sondages"
+    ]
+   ]
+  },
+  {
+   "data": "2026-11-28",
+   "titolo": "Lisnard trasforma i consensi in appoggi istituzionali",
+   "testo": [
+    "Il 26 novembre, ventiquattro ore dopo la rielezione alla presidenza dell'Association des maires de France, otto deputati del gruppo Droite républicaine hanno firmato su Paris Match una tribuna a sostegno di David Lisnard. Tra i firmatari figurano due vicepresidenti del gruppo, Ian Boucard e Justine Gruet, e il testo non nomina mai Bruno Retailleau, che pure presiede Les Républicains. La sequenza pesa sulla riunione che Gérard Larcher ha convocato per il 30 novembre con i quattro pretendenti della destra e del centro: il sindaco di Cannes vi arriva con un consenso che dai sondaggi è passato alle istituzioni, fino al gruppo parlamentare di uno dei suoi concorrenti.",
+    "Il voto dell'AMF fornisce la misura del primo passaggio. Lisnard ha ottenuto circa il 72% contro il centrista Philippe Laurent, che nel 2021 aveva superato il 40%, con una partecipazione di circa due sindaci su cinque. Nelle stesse ore OpinionWay, con una rilevazione del 25–26 novembre, lo collocava al 12%, quattro punti sopra Édouard Philippe. Il dato va però ricondotto alla media. In quella di questa pagina Glucksmann (10,6), Philippe (10,3) e Lisnard (10,2) stanno in mezzo punto, ben dentro un margine d'errore che per campioni di mille intervistati supera i due punti; la media di Votons-2027, costruita con pesi diversi, colloca ancora Philippe a 11,8 e Lisnard a 9,3. L'ordine fra i tre inseguitori di Le Pen e Mélenchon non è dunque stabilito, mentre la tendenza del mese, favorevole a Lisnard e sfavorevole a Philippe, è rilevata dalla maggior parte degli istituti.",
+    "Questa traiettoria si innesta su un negoziato che le squadre di Gabriel Attal, Retailleau e Lisnard conducono dal 17 novembre. L'accordo di massima riguarda un voto a gennaio, con la proposta di Retailleau di due turni il 31 gennaio e il 7 febbraio. Resta irrisolto il perimetro: Lisnard non esclude la partecipazione di Éric Zemmour, Attal la respinge e Retailleau ha dichiarato che la presenza del fondatore di Reconquête «flinguerait la primaire». Philippe, dal canto suo, parteciperà all'incontro di Larcher ma continua a giudicare le primarie inutili, mentre Gérald Darmanin ha parlato di «rupture fondamentale» con una destra disponibile verso Zemmour.",
+    "Gli appoggi parlamentari non incidono allo stesso modo sui calcoli dei pretendenti. È plausibile che per Retailleau il costo delle primarie sia aumentato: un voto aperto ai simpatizzanti lo esporrebbe ora al confronto con un candidato che una parte del suo gruppo considera già più competitivo. Il deputato Corentin Le Fur, suo sostenitore, ha riconosciuto il 27 novembre su BFMTV la forte dinamica di Lisnard sul territorio. Per Philippe l'effetto opera in senso contrario. Il suo rifiuto delle primarie poggiava sulla pretesa di essere il candidato naturale del blocco centrale, una posizione che l'arretramento nei sondaggi e l'inchiesta aperta a Le Havre sulle spese legali della comunità urbana, per la quale non è stata formulata alcuna accusa, rendono più difficile da sostenere.",
+    "Un elemento manca ancora al quadro. Nessuno dei secondi turni raccolti in questa pagina mette Lisnard di fronte a Marine Le Pen, mentre Philippe e Glucksmann vengono testati con regolarità e perdono entrambi con dieci punti di scarto nell'ultima rilevazione Elabe. Finché gli istituti non misureranno quel duello, l'argomento della competitività al ballottaggio, che ciascun pretendente rivendica, resterà affidato alle dichiarazioni.",
+    "Alla riunione di lunedì 30 novembre restano sul tavolo l'eventuale presenza di Zemmour e la disponibilità di Philippe ad accettare una procedura di scelta comune, senza la quale la data di gennaio perde gran parte del suo senso. Il primo sondaggio successivo all'incontro indicherà se la crescita di Lisnard prosegue anche dopo la fase congressuale."
+   ],
+   "fonti": [
+    [
+     "L'Express / 6Médias – otto deputati LR con Lisnard",
+     "https://actu.orange.fr/politique/presidentielle-2027-huit-deputes-lr-choisissent-david-lisnard-plutot-que-bruno-retailleau-l-express-via-6medias-CNT000002u4eg5.html"
+    ],
+    [
+     "AFP via Boursorama – rielezione all'AMF",
+     "https://www.boursorama.com/actualite-economique/actualites-amp/amf-les-maires-attribuent-un-premier-role-a-david-lisnard-pour-la-presidentielle-1d79841b05295438f9a66e8176f5ac6b"
+    ],
+    [
+     "Sud Radio – regole delle primarie",
+     "https://www.sudradio.fr/politique/primaire-a-droite-attal-retailleau-et-lisnard-avancent-sans-edouard-philippe-pour-tenter-de-fixer-les-regles"
+    ],
+    [
+     "Public Sénat – Retailleau su Zemmour",
+     "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-la-participation-deric-zemmour-flinguerait-la-primaire-estime-bruno-retailleau"
+    ],
+    [
+     "Votons-2027 – media",
+     "https://votons-2027.fr/sondages"
+    ],
+    [
+     "Sondax – OpinionWay 25–26 nov.",
+     "https://sondax.fr/sondages.html"
+    ]
+   ]
+  },
+  {
+   "data": "2026-11-25",
+   "titolo": "Il blocco centrale cerca ancora un arbitro",
+   "testo": [
+    "Ventottomila euro di parcelle legali: è la cifra al centro dell'inchiesta che la procura di Le Havre ha aperto il 24 novembre sulla comunità urbana presieduta da Édouard Philippe. Le spese avrebbero coperto la difesa in procedimenti che riguardano l'ex primo ministro, oltre alle trasferte a Parigi di funzionari ascoltati dal Parquet national financier. La segnalazione viene da un'ex dirigente riconosciuta whistleblower nel 2025; la comunità urbana replica che lo studio legale non ha mai difeso gli eletti, Philippe parla di vendetta giudiziaria. Nessuna accusa è stata formulata. Il fatto pesa meno per i suoi eventuali sviluppi penali che per il momento in cui arriva: il blocco centrale e la destra moderata non dispongono ancora di un meccanismo condiviso per scegliere un solo candidato, e ogni episodio che tocca uno dei quattro pretendenti diventa materia di quel negoziato.",
+    "Lo stesso giorno Gabriel Attal, in un'intervista a Le Parisien, ha chiesto a Philippe di indicare un'altra modalità di scelta, visto che rifiuta le primarie, e ha proposto una serie di dibattiti entro Natale. La richiesta prende atto di una situazione ormai stabile. Gli staff di Attal, Retailleau e Lisnard lavorano da una settimana a un voto aperto in due turni a fine gennaio, con un contributo di due euro; Philippe ha ribadito che non vi parteciperà, pur accettando la riunione dei quattro proposta da Gérard Larcher. Il presidente del Senato ha evocato come strumenti tanto le primarie quanto i sondaggi, ma l'incontro non ha ancora una data.",
+    "I sondaggi, appunto, non offrono un arbitraggio univoco. Nella media di questa pagina Philippe è a 11,1, Glucksmann a 10,6, Lisnard a 9,4, Retailleau a 5,1 e Attal a 4,2. Lo scarto tra il sindaco di Le Havre e quello di Cannes è di meno di due punti, inferiore alla dispersione tra istituti: Elabe dava Philippe al 15 a metà novembre, il barometro Harris del 18–19 novembre lo colloca al 9, due punti dietro Lisnard. Un criterio demoscopico, in queste condizioni, dipenderebbe in larga parte dalla scelta dell'istituto e della configurazione testata. L'Ifop per Sud Radio dei primi di novembre mostra invece l'ordine di grandezza della posta: con Philippe unico candidato del centro e della destra, 19 contro il 18 di Mélenchon; con Lisnard, Retailleau o Attal unici, una forbice tra 13 e 14 che lascia il secondo posto alla sinistra.",
+    "Le posizioni dei quattro rispecchiano questa asimmetria. Philippe, che guida il proprio campo nella media pur avendo perso il primato in due istituti su cinque, ha interesse a non sottoporsi a un voto il cui corpo elettorale sarebbe composto in prevalenza da militanti di destra. Lisnard, salito nelle ultime settimane, chiede primarie aperte fino a Zemmour, ipotesi che Larcher esclude e che l'entourage di Retailleau considera incompatibile con l'impianto. Attal, ultimo nella media fra i quattro, ha più da guadagnare da dibattiti televisivi che da un conteggio. È plausibile che il confronto sul metodo continui a sovrapporsi a quello sulle persone finché uno dei candidati non avrà un vantaggio stabile, superiore all'incertezza delle rilevazioni.",
+    "Il voto dei sindaci introduce un ulteriore elemento. La presidenza dell'Association des maires de France si decide oggi: lo scrutinio online si chiude alle 13 e il risultato è atteso verso le 14. Lisnard affronta il centrista Philippe Laurent; il Partito socialista ha dichiarato che non lo sosterrà, Philippe ha detto di aver votato per lui pur criticandone le aperture verso l'estrema destra. Una rielezione gli darebbe una tribuna istituzionale, che ha promesso di lasciare per alcune settimane a una direzione collegiale durante la campagna; una sconfitta indebolirebbe la sua posizione nella trattativa sulle primarie.",
+    "Gli staff di Attal, Retailleau e Lisnard si ritrovano tra il 26 e il 27 novembre per discutere la carta dei valori delle primarie. Da quella riunione dovrebbe emergere se il calendario di gennaio regge anche senza Philippe, e se la riunione promossa da Larcher otterrà una data prima di Natale."
+   ],
+   "fonti": [
+    [
+     "AFP via Boursorama, inchiesta di Le Havre",
+     "https://www.boursorama.com/actualite-economique/actualites/enquete-ouverte-pour-detournement-de-fonds-publics-a-l-agglomeration-du-havre-presidee-par-edouard-philippe-5e73a2c6a63a76c9b927d32de88d9d77"
+    ],
+    [
+     "Entrevue, su intervista di Attal a Le Parisien",
+     "https://entrevue.fr/presidentielle-2027/primaire-a-droite-et-au-centre-gabriel-attal-demande-une-alternative/"
+    ],
+    [
+     "AFP via Orange, Larcher",
+     "https://actu.orange.fr/politique/reunion-entre-les-candidats-du-centre-et-de-la-droite-quot-on-va-y-arriver-quot-assure-larcher-CNT000002tORC8.html"
+    ],
+    [
+     "AFP via Boursorama, elezione AMF",
+     "https://www.boursorama.com/actualite-economique/actualites/lisnard-cherche-a-crever-l-ecran-chez-les-maires-avant-la-presidentielle-1d79841b05295438f9a66e8176f5ac6b"
+    ],
+    [
+     "Sondax, sondaggi Harris e Ifop",
+     "https://sondax.fr/sondages.html"
+    ]
+   ]
+  },
+  {
+   "data": "2026-11-22",
+   "titolo": "La sinistra si restringe attorno a Mélenchon",
+   "testo": [
+    "Sabato sera François Ruffin ha rinunciato alla corsa per l'Eliseo. Lo ha fatto senza indicare un candidato da sostenere, dopo che i partiti di sinistra avevano respinto le grandi primarie comuni su cui aveva costruito la sua candidatura. In sé il ritiro pesa poco sui numeri: nell'ultima rilevazione Ifop che lo includeva valeva due punti, nella media di Votons-2027 tre decimi. Pesa di più per ciò che chiude. Nel giro di una settimana l'offerta a sinistra si è ridotta a due poli, Jean-Luc Mélenchon e Raphaël Glucksmann, e il primo ne ricava un vantaggio che deriva più dall'uscita di scena dei concorrenti che dalla conquista di nuovi elettori.",
+    "I passaggi sono stati rapidi. Il 19 novembre Marine Tondelier si è detta pronta a lavorare a una coalizione attorno al leader insoumis, a condizione di negoziare un accordo di governo, la ripartizione dei collegi per le legislative e un programma comune; gli iscritti ecologisti voteranno tra il 10 e il 13 dicembre. Il giorno successivo Clémentine Autain ha chiesto ai militanti di L'Après, il movimento fondato da fuoriusciti di LFI, di sostenere Mélenchon alle stesse condizioni, con una consultazione che si chiuderà il 15 dicembre. Nel PCF, invece, il deputato Stéphane Peu è stato allontanato dagli organi del partito proprio per aver appoggiato Mélenchon, e Fabien Roussel resta in campo.",
+    "Sul piano numerico l'effetto atteso è modesto. Nella media di questa pagina Mélenchon è al 17,6 per cento; Tondelier, Roussel e Ruffin insieme non superano i sei punti, e non tutti i loro elettori si sposterebbero su di lui. La distanza da Édouard Philippe, terzo intorno al 12, è però ormai di cinque o sei punti, un margine superiore all'errore che i sondaggi hanno commesso a questa distanza dal voto nel 2017 e nel 2022. È plausibile che la ricomposizione serva soprattutto a mettere al riparo il secondo posto, più che ad avvicinare la vittoria: nei duelli pubblicati finora Marine Le Pen supera Mélenchon con circa 68 punti contro 32, uno scarto molto più ampio di quello che la separa da Philippe o da Glucksmann.",
+    "Per Glucksmann la semplificazione ha un costo diverso. Sceso al 10,6 nella media, dopo aver toccato il 15 a metà ottobre, rimane l'unico candidato di sinistra estraneo all'orbita insoumise, e ha reagito all'apertura di Tondelier definendo Mélenchon «europhobe». Olivier Faure ha espresso rammarico per la scelta degli ecologisti, rivendicandone il posto accanto ai socialisti. Se il voto degli iscritti confermerà la linea della segretaria, il Partito socialista si troverà a sostenere un candidato che compete per lo stesso elettorato moderato al quale si rivolgono Philippe e, in parte, Gabriel Attal.",
+    "Resta aperta la questione programmatica. LFI non ha ancora reso pubblico il costo delle proprie proposte e intende farlo a inizio 2027, dopo l'approvazione della legge di bilancio; Mélenchon ha indicato in circa 20 miliardi la sola estensione dei servizi pubblici. Per gli ecologisti e per L'Après, che pongono come condizione un programma comune, quel documento diventa il terreno concreto del negoziato. Le prime verifiche cadono a metà dicembre: il voto degli iscritti ecologisti si chiude il 13, quello di L'Après il 15, e il giorno successivo la Corte di cassazione esaminerà le questioni di costituzionalità sollevate nel ricorso di Marine Le Pen."
+   ],
+   "fonti": [
+    [
+     "LCP · ritiro di Ruffin",
+     "https://lcp.fr/actualites/francois-ruffin-se-retire-de-la-presidentielle-2027-sans-soutenir-aucun-des-candidats-de"
+    ],
+    [
+     "LCP · Tondelier e la coalizione",
+     "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-prete-a-une-coalition-autour-de-jean-luc-melenchon"
+    ],
+    [
+     "LCP · Autain e L'Après",
+     "https://lcp.fr/actualites/presidentielle-clementine-autain-appelle-a-soutenir-la-candidature-de-jean-luc-melenchon"
+    ],
+    [
+     "LCP · Stéphane Peu e il PCF",
+     "https://lcp.fr/actualites/ecarte-des-instances-du-pcf-apres-son-soutien-a-jean-luc-melenchon-stephane-peu-veut"
+    ],
+    [
+     "LCP · il costo del programma LFI",
+     "https://lcp.fr/actualites/presidentielle-pourquoi-lfi-n-a-pas-encore-devoile-le-chiffrage-de-son-programme-445313"
+    ],
+    [
+     "Votons-2027 · media",
+     "https://votons-2027.fr/sondages"
+    ]
+   ]
+  },
+  {
+   "data": "2026-11-19",
+   "titolo": "Primarie costruite attorno all'assenza di Philippe",
+   "testo": [
+    "Alla riunione del 17 novembre una sedia è rimasta vuota. Gli staff di Gabriel Attal, Bruno Retailleau e David Lisnard, convocati sulla scia della proposta di Gérard Larcher, hanno definito le prime regole delle primarie della destra e del centro: due turni, partecipazione il più possibile aperta, un contributo di due euro e una finestra che, secondo LCP, cade tra il 17 e il 31 gennaio, in anticipo sulle date indicate da Retailleau a inizio mese. Quella sedia spettava a Édouard Philippe, che ha ribadito che non parteciperà; l'invito resta valido anche per la riunione della prossima settimana. Se ne può ricavare che le primarie stanno prendendo forma attorno alla sua assenza: quanto serviranno dipenderà dal peso che quell'assenza avrà nei prossimi mesi.",
+    "I numeri spiegano la scommessa dei tre. Nella media di questa pagina Philippe si colloca intorno al 13 per cento, Lisnard all'8,5, Retailleau al 5,6 e Attal sotto il 4. In testa c'è Le Pen, intorno al 33, seguita da Mélenchon al 17,4 e da Glucksmann all'11,8; Votons-2027 conferma il quadro entro mezzo punto. Sommati, i tre candidati alle primarie superano Philippe. Gli elettorati, tuttavia, non si sommano come le percentuali, e nessun istituto ha ancora misurato un vincitore delle primarie contro di lui. Un'avvertenza è qui necessaria: a cinque mesi dal voto, nel 2017 e nel 2022, i sondaggi hanno sbagliato di diversi punti proprio i candidati dell'area centrale. Le distanze tra Philippe, Glucksmann e Lisnard rientrano quasi interamente in quel margine.",
+    "Il dato più rivelatore riguarda la tenuta del voto. Secondo Elabe, il 45 per cento di chi indica un candidato potrebbe ancora cambiare scelta, quattro punti in più rispetto allo stesso momento del 2022; nell'elettorato di Philippe la quota sale al 72 per cento. Le Pen e Mélenchon poggiano invece su basi assai più stabili. Il vertice della classifica si muove dunque poco, mentre dal terzo al sesto posto conta la capacità di convincere elettori ancora indecisi. È plausibile che le primarie siano una scommessa proprio su questi elettori: chi ne uscisse vincitore potrebbe opporre a Philippe una legittimazione passata per il voto, per quanto limitato a un'area politica, di cui oggi nessuno dei tre dispone.",
+    "Il perimetro delle primarie è però già oggetto di contrasti. L'entourage di Retailleau considera esclusa Reconquête. Lisnard si dice invece aperto a Zemmour e a Dupont-Aignan, purché accettino le regole, giudica «indispensabile» la presenza di Philippe e ammette di non essere certo che le primarie si terranno. Sul versante opposto Gérald Darmanin, schierato con Philippe, chiede a Retailleau e ad Attal di ritirarsi. Per Lisnard c'è poi una scadenza più immediata: dal 23 al 25 novembre si elegge il presidente dell'Associazione dei sindaci di Francia, e il suo avversario, il centrista Philippe Laurent, può contare sui voti socialisti dopo le polemiche suscitate dalle sue dichiarazioni sul 17 ottobre 1961. Una sconfitta non sposterebbe le intenzioni di voto, ma gli sottrarrebbe una parte della rete di eletti da cui dipenderanno, a marzo, le firme di presentazione.",
+    "Nel frattempo gli altri candidati hanno precisato le proprie posizioni. Il Rassemblement national ha chiarito due punti. Sulle pensioni, il progetto presentato il 17 novembre introduce un pilastro a capitalizzazione obbligatoria, circa 500 euro l'anno per i salariati sotto i 52 anni a partire dal 2028, finanziato attingendo al Fondo di riserva per le pensioni. Sull'Ucraina Le Pen garantisce sostegno politico a Kiev ma esclude nuovi aiuti finanziari, fatti salvi gli impegni già assunti, una linea che l'entourage di Macron ha apertamente criticato. Al dibattito TF1/LCI del 16 novembre la priorità nazionale negli alloggi popolari si è confrontata con le proposte di Glucksmann e Mélenchon. Quest'ultimo ha inoltre incontrato a cena un gruppo di grandi imprenditori, su invito di Entreprise & Cité: un tentativo di accreditarsi presso il mondo economico, i cui effetti elettorali non sono per ora misurabili.",
+    "La prossima scadenza è la riunione degli staff di fine novembre. Se ne usciranno regole, calendario e soglie di firme, le primarie cesseranno di essere un'ipotesi e Philippe dovrà rispondere a qualcosa di più di un invito. Nel frattempo arriveranno i primi sondaggi successivi al 13 novembre, che diranno se il dibattito televisivo o la proposta del RN sulle pensioni hanno prodotto spostamenti. Infine dicembre, con il voto degli Ecologisti tra il 10 e il 13 e, il 16, l'udienza della Cassazione sulle questioni di costituzionalità nel ricorso di Le Pen: le due scadenze in grado di modificare la stessa lista dei candidati."
+   ],
+   "fonti": [
+    [
+     "LCP, primarie a destra",
+     "https://lcp.fr/actualites/presidentielle-2027-entre-gabriel-attal-bruno-retailleau-et-david-lisnard-une-primaire"
+    ],
+    [
+     "AFP via DH, Lisnard e AMF",
+     "https://www.dhnet.be/dernieres-depeches/2026/11/17/presidentielle-lisnard-a-lepreuve-de-ses-pairs-les-maires-D5WZTXUFKBC5XIDM2HYT6L2YHY/"
+    ],
+    [
+     "Elabe, novembre",
+     "https://elabe.fr/presidentielle-2027-novembre/"
+    ],
+    [
+     "LCP, pensioni RN",
+     "https://lcp.fr/actualites/reforme-des-retraites-c-est-quoi-la-capitalisation-obligatoire-que-marine-le-pen-veut"
+    ],
+    [
+     "LCP, Le Pen e Ucraina",
+     "https://lcp.fr/actualites/ukraine-marine-le-pen-revendique-un-soutien-sans-faille-mais-veut-fermer-le-robinet"
+    ],
+    [
+     "Votons-2027, media",
+     "https://votons-2027.fr/sondages"
+    ]
+   ]
+  },
+  {
+   "data": "2026-11-16",
+   "titolo": "Elabe ridisegna il centro, non la gerarchia",
+   "testo": [
+    "Il dato nuovo di questi tre giorni è il sondaggio Elabe di novembre, rilevato il 12 e 13 novembre su circa 1.500 iscritti alle liste, che si aggiunge a un OpinionWay del 12 novembre i cui valori restano noti solo attraverso gli aggregatori. La media ponderata di questa pagina si attesta su Marine Le Pen al 33,2%, Jean-Luc Mélenchon al 17,4%, Édouard Philippe al 13%, Raphaël Glucksmann all'11,8%, David Lisnard all'8,5% e Bruno Retailleau al 5,6%. Rispetto all'editoriale del 13 novembre Le Pen perde meno di un punto e Philippe ne guadagna qualche decimo: spostamenti interamente contenuti nell'errore tipico di una media a questa distanza dal voto, che i precedenti del 2017 e del 2022 suggeriscono di stimare nell'ordine di alcuni punti per i candidati principali. La media di Votons-2027, al 16 novembre, conferma la stessa gerarchia con scarti inferiori al punto.",
+    "Il fatto più istruttivo dell'Elabe non è un numero, ma l'ampiezza delle forchette. Philippe oscilla tra il 9,5 e il 15% a seconda che il centro sia rappresentato da lui solo o anche da Gabriel Attal, Lisnard e Retailleau; Attal va dal 4 al 10%. Le Pen, al contrario, resta tra il 31 e il 33% e Mélenchon tra il 17 e il 17,5%, salendo al 18,5% in assenza di Tondelier e Ruffin. È la conferma, con un istituto diverso, di quanto il Cluster17 lasciava intravedere: il voto ai due poli è poco sensibile all'offerta, quello del blocco centrale e della destra moderata si scompone secondo la configurazione. Le versioni della stessa rilevazione riportate da Sondax e da Votons-2027 non coincidono, e la pagina ha adottato quella con Philippe unico candidato del centro, coerente con le forchette pubblicate da Elabe; il valore di Glucksmann nella versione Sondax resta da verificare sulla notice.",
+    "Elabe aggiorna anche la solidità delle scelte. Il 45% di chi esprime un'intenzione di voto dice di poter cambiare idea, un punto in meno rispetto a ottobre ma più del 41% registrato allo stesso momento della campagna 2022. Oltre tre elettori su quattro di Le Pen e di Mélenchon si dicono sicuri; da Tondelier a Retailleau l'incertezza supera la metà, e nell'elettorato di Philippe tocca il 72%, dieci punti in più in un mese. L'interpretazione che i dati consentono è limitata ma netta: il segmento in cui si decide il secondo posto è anche quello meno ancorato, e la fragilità di Philippe riguarda la tenuta del suo voto più che il suo livello.",
+    "Al secondo turno l'istituto rileva Le Pen al 55% contro Philippe e contro Glucksmann, e al 68,5% contro Mélenchon. Per Philippe è un arretramento di due punti e mezzo rispetto al 47,5% di ottobre; per Glucksmann di un punto e mezzo. I trasferimenti spiegano la differenza tra i duelli: contro Philippe convergono circa sei elettori di Glucksmann su dieci ma solo un terzo di quelli di Mélenchon; contro Mélenchon gli elettori di Glucksmann e del centro scelgono in gran parte l'astensione, mentre sette elettori di Retailleau su dieci passano a Le Pen. È lo schema del «fronte repubblicano» asimmetrico già osservato nel 2022, accentuato.",
+    "Sul piano politico, la novità è l'iniziativa di Gérard Larcher, che secondo Le Monde e Libération ha invitato i candidati della destra e del centro a una riunione per fissare un metodo di spareggio. Si aggiunge alle primarie proposte da Retailleau, Lisnard e Attal, cui Philippe si è finora opposto. Sul fronte opposto, la candidatura di Teddy Riner entra nelle rilevazioni al 4,5% in un'ipotesi Elabe, un livello che per un esordiente senza partito andrà verificato nel tempo. A sinistra il calendario è fissato: gli iscritti Ecologisti voteranno dal 10 al 13 dicembre, dopo il resoconto delle trattative di fine novembre.",
+    "Da osservare nei prossimi giorni sono tre cose: la presentazione, prevista per il 17 novembre, della riforma delle pensioni di Le Pen con un pilastro a capitalizzazione, primo banco di prova della sua credibilità economica presso l'elettorato moderato; l'esito della convocazione di Larcher, che dirà se il blocco centrale e la destra intendono davvero ridurre l'offerta; e la pubblicazione delle notice Elabe e OpinionWay, senza le quali una parte dei numeri di questa settimana resta provvisoria."
+   ],
+   "fonti": [
+    [
+     "Elabe, novembre 2026",
+     "https://elabe.fr/presidentielle-2027-novembre/"
+    ],
+    [
+     "Votons-2027",
+     "https://votons-2027.fr/sondages"
+    ],
+    [
+     "Sondax",
+     "https://sondax.fr/sondages.html"
+    ],
+    [
+     "Le Monde, 14 novembre",
+     "https://www.lemonde.fr/politique/article/2026/11/14/presidentielle-2027-gerard-larcher-invite-les-candidats-de-la-droite-et-du-centre-a-une-reunion-pour-arreter-une-methode-de-departage_6810460_823448.html"
+    ],
+    [
+     "Public Sénat, Riner",
+     "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-judoka-teddy-riner-se-lance-dans-la-course-a-lelysee-au-milieu-dune-multitude-de-candidats"
+    ],
+    [
+     "Public Sénat, Tondelier",
+     "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-personne-ne-gagnera-seul-assure-marine-tondelier"
+    ]
+   ]
+  },
+  {
+   "data": "2026-11-13",
+   "titolo": "Un sondaggio anomalo, un quadro immobile",
+   "testo": [
+    "Tre giorni senza nuove rilevazioni di intenzione di voto dei grandi istituti lasciano la media di questa pagina sostanzialmente ferma: Marine Le Pen al 34%, Jean-Luc Mélenchon al 17,6%, Édouard Philippe al 12,9%, Raphaël Glucksmann al 12,2%, David Lisnard al 7,9%, Bruno Retailleau al 6,1%. Le medie esterne raccontano la stessa gerarchia con qualche decimale di differenza: Votons-2027 colloca Le Pen al 33,3% e Mélenchon al 17,5%, elections2027.com rispettivamente al 33,1% e al 17,8%, ma con Philippe sotto l'11%. Lo scarto tra le medie riguarda soprattutto il terzo posto, ed è dello stesso ordine dell'errore di un singolo sondaggio, che gli aggregatori stimano intorno ai tre punti. In altre parole, la distanza tra Philippe e Glucksmann non è oggi una misura, ma un'ipotesi.",
+    "L'unico dato nuovo è un Cluster17 rilevato il 9 e 10 novembre, che va letto con cautela. La configurazione che Sondax presenta come principale contiene venti nomi, tra cui Christine Lagarde, accreditata dell'8%, e Natacha Polony; in questo campo allargato Le Pen scende al 27%, sei o sette punti sotto tutti gli altri istituti, mentre Mélenchon resta al 19% e Philippe, Glucksmann e Lisnard si appiattiscono all'8%. Il fatto è il numero; l'interpretazione più prudente è che misuri soprattutto l'effetto di un'offerta ipotetica che oggi non esiste, perché Lagarde non è candidata. Per questo la pagina lo registra ma lo tiene fuori dalla media finché la notice non sarà leggibile. Diverso è il trattamento di elections2027.com, che lo include: ed è probabilmente la ragione principale per cui la sua media è più bassa per Le Pen e per Philippe.",
+    "Detto questo, il Cluster17 suggerisce una cosa che anche gli altri dati lasciano intravedere: il voto per Mélenchon è il più rigido dell'intero campo, insensibile all'allargamento dell'offerta, mentre quello dei candidati del centro e della destra moderata si redistribuisce appena compare un nome nuovo. È coerente con quanto rilevava Elabe a metà ottobre, quando più del 60% degli elettori di Philippe, Attal, Retailleau e Glucksmann diceva di poter ancora cambiare idea, contro meno di un quarto per Le Pen e Mélenchon. La volatilità, insomma, non è distribuita in modo uniforme, e il secondo posto si gioca proprio nel segmento più mobile.",
+    "Sul terreno della campagna, la settimana è stata dedicata ai servizi pubblici. Il «grand oral» organizzato da franceinfo ha visto, nella sintesi di Public Sénat, otto candidati citati, da Roussel a Zemmour, e Mélenchon ha aggiunto al programma del Bourget un servizio pubblico della prima infanzia con 500.000 posti negli asili nido; di entrambe le notizie sono stati letti per ora solo titoli e sintesi, e il costo della proposta non è documentato. È però un terreno che corrisponde alle priorità dichiarate: nell'Enquête électorale di settembre le questioni economiche e sociali superano il 50% delle citazioni, quelle identitarie si fermano al 29%. Resta da capire se la discussione sui servizi pubblici possa ridurre lo spazio che le violenze di ottobre avevano aperto ai temi d'ordine.",
+    "A destra e al centro la questione delle primarie resta aperta. Retailleau, Attal e Lisnard la sostengono, Philippe no; il sondaggio Harris del 3–5 novembre indica che due terzi degli intervistati la vorrebbero, ma nessuna data è stata fissata. Finché il blocco resta diviso in quattro candidature tra il 4 e il 13%, l'ipotesi di un secondo turno Le Pen–Mélenchon, che al ballottaggio vede la candidata del RN tra il 68 e il 69%, rimane quella che tutti gli istituti registrano più spesso.",
+    "Le prossime scadenze sono note. Il 17 novembre Le Pen presenta la riforma delle pensioni con un pilastro a capitalizzazione, tema su cui il RN non ha sempre parlato con una sola voce; a metà dicembre gli Ecologisti votano sulla candidatura Tondelier e la Cassazione esamina le questioni di costituzionalità nel ricorso Le Pen. Il precedente di Zemmour nel 2021, sovrastimato di sei punti a sei mesi dal voto, ricorda che i numeri di oggi descrivono un equilibrio, non un esito."
+   ],
+   "fonti": [
+    [
+     "Media sondaggi (questa pagina)",
+     "#sondaggi"
+    ],
+    [
+     "Sondax – Cluster17 9–10 novembre",
+     "https://sondax.fr/sondages.html"
+    ],
+    [
+     "Votons-2027 – media al 12 novembre",
+     "https://votons-2027.fr/sondages"
+    ],
+    [
+     "elections2027.com – media al 12 novembre",
+     "https://elections2027.com/article/2026-11-12-sondages-presidentielle-2027-moyenne-des-derniers-sondages"
+    ],
+    [
+     "Poligraph – rassegna del 12 novembre",
+     "https://poligraph.fr/elections/presidentielle-2027"
+    ],
+    [
+     "Elabe – solidità del voto, ottobre",
+     "https://elabe.fr/presidentielle-2027-octobre/"
+    ]
+   ]
+  },
+  {
+   "data": "2026-11-10",
+   "titolo": "La corsa per il secondo posto",
+   "testo": [
+    "A cinque mesi dal primo turno la corsa ha una struttura chiara solo in alto. Marine Le Pen viaggia intorno al 34% nella media dei sondaggi, tra il 32 e il 36% a seconda dell'istituto, e nessuna delle novità delle ultime settimane l'ha spostata verso il basso. La condanna in appello di luglio non ha prodotto l'erosione che molti avversari si attendevano; la rilevazione Ifop condotta subito dopo le violenze urbane del 17 e 18 ottobre l'ha anzi portata al 36%, segno che la salienza dei temi d'ordine pubblico lavora oggi per lei più di quanto la vicenda giudiziaria lavori contro. Resta però un'incognita che nessun sondaggio misura: il 16 dicembre la Cassazione esaminerà le questioni di costituzionalità sollevate dalla difesa, e conta di decidere entro inizio aprile. Un rigetto renderebbe definitiva la condanna a poche settimane dal voto, con effetti difficili da prevedere sia sulla candidata sia sul ruolo di Jordan Bardella.",
+    "La partita vera è per il secondo posto, ed è un triangolo racchiuso in un margine che i sondaggi non sanno sciogliere. Jean-Luc Mélenchon si è stabilizzato intorno al 17–18% e ha usato il raduno del Bourget del 7 novembre per presentarsi come l'unico candidato con un programma completo: oltre mille misure, SMIC a 1.700 euro netti, pensione a 60 anni, uscita graduale dalla NATO. È una scelta di chiarezza che consolida il suo elettorato ma non ne allarga il perimetro: al secondo turno contro Le Pen gli istituti lo danno tra il 31 e il 32%, il risultato più debole tra gli sfidanti testati.",
+    "Raphaël Glucksmann rappresenta il caso opposto. La vittoria netta alle primarie dell'11 ottobre gli aveva dato una spinta che nelle rilevazioni di metà mese lo portava tra il 13 e il 16%; tre settimane dopo è tornato intorno al 10–12%. È l'andamento tipico dell'effetto designazione, già osservato con Hamon nel 2017 e con Pécresse nel 2022: le primarie creano visibilità, non necessariamente un elettorato. Il suo argomento resta la competitività al secondo turno, dove è tra gli sfidanti meno distanti da Le Pen; ma per farlo valere deve prima superare Mélenchon, e i due sommati valgono circa il 30% di una sinistra che non accenna a ricomporsi.",
+    "Il blocco del centro e della destra moderata presenta il paradosso più evidente. Philippe, Attal, Retailleau e Lisnard insieme raccolgono nella media circa il 31%, poco meno di Le Pen, ma nessuno supera il 13%. Philippe, per un anno lo sfidante naturale, perde terreno; Lisnard, partito da percentuali marginali, cresce con una proposta liberale netta e in alcuni sondaggi supera Retailleau. Il 3 novembre Retailleau ha rilanciato primarie a inizio 2027, con l'accordo di Attal e Lisnard; Philippe resta il solo contrario, mentre secondo Odoxa il 60% dei francesi la vorrebbe. Senza un meccanismo di selezione, la frammentazione è oggi il fattore che più di ogni altro spinge verso un duello Le Pen–Mélenchon.",
+    "Le prossime settimane diranno quanto questo quadro sia solido. Il 17 novembre Le Pen presenterà una riforma delle pensioni con un pilastro a capitalizzazione, tema su cui nel RN convivono sensibilità diverse; a dicembre gli Ecologisti votano sulla candidatura Tondelier e Hollande dovrebbe sciogliere la riserva. Una cautela di metodo vale per tutto quanto detto: a ottobre 2021 Zemmour era accreditato del 13% e al voto prese il 7%. Le intenzioni di voto di oggi fotografano un equilibrio, non prevedono un risultato."
+   ],
+   "fonti": [
+    [
+     "Media sondaggi (questa pagina)",
+     "#sondaggi"
+    ],
+    [
+     "Sud Radio – Ifop dopo il 17 ottobre",
+     "https://www.sudradio.fr/politique/exclu-presidentielle-2027-apres-les-violences-du-17-octobre-marine-le-pen-senvole"
+    ],
+    [
+     "LCP – programma Mélenchon",
+     "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841"
+    ],
+    [
+     "JDD – Ifop 3 novembre",
+     "https://www.lejdd.fr/politique/presidentielle-le-pen-domine-glucksmann-perd-du-terrain-lisnard-progresse-encore-les-enseignements-dun-nouveau-sondage-187734"
+    ],
+    [
+     "AFP – primarie destra e centro",
+     "https://www.boursedirect.fr/fr/actualites/categorie/politique/primaire-a-droite-et-au-centre-retailleau-remet-la-pression-sur-philippe-afp-34663c6ae0888128aa14047d87b9b208e86cd51c"
+    ],
+    [
+     "24matins – Cassazione 16 dicembre",
+     "https://www.24matins.fr/le-pen-face-a-une-echeance-judiciaire-cle-avant-la-presidentielle-1422589"
+    ],
+    [
+     "Euronews – precedente Zemmour 2021",
+     "https://fr.euronews.com/2026/10/16/presidentielle-2027-raphael-glucksmann-progresse-dans-les-sondages-apres-sa-victoire-a-la-"
+    ]
+   ]
+  }
+ ],
+ "solidita": {
+  "fonte": "Elabe per BFMTV / La Tribune Dimanche",
+  "data": "2026-11-14",
+  "url": "https://elabe.fr/presidentielle-2027-novembre/",
+  "indecisi": 45,
+  "indecisi_2022": 41,
+  "gruppi": [
+   {
+    "chi": [
+     "LP",
+     "JLM"
+    ],
+    "testo": "Più di 3 elettori su 4 si dicono sicuri della scelta"
+   },
+   {
+    "chi": [
+     "MT",
+     "RG",
+     "GA",
+     "EP",
+     "BR"
+    ],
+    "testo": "Da Tondelier a Retailleau oltre il 50% può ancora cambiare idea; per Philippe il 72% (+10)"
+   }
+  ]
+ },
+ "potenziale": {
+  "fonte": "Toluna Harris Interactive per CommStrat / L'Opinion",
+  "data": "2026-10-08",
+  "url": "https://tolunacorporate.com/fr/lopinion-des-francais-a-legard-de-la-presidentielle-7/",
+  "valori": {
+   "LP": 40,
+   "EP": 25,
+   "GA": 24,
+   "RG": 22,
+   "BR": 20,
+   "JLM": 15
+  },
+  "altri": [
+   [
+    "François Hollande",
+    19
+   ],
+   [
+    "Jean-Louis Borloo",
+    19
+   ],
+   [
+    "Sébastien Lecornu",
+    18
+   ],
+   [
+    "Natacha Polony",
+    10
+   ]
+  ]
+ },
+ "trasferimenti": {
+  "fonte": "Elabe per BFMTV / La Tribune Dimanche",
+  "data": "2026-11-14",
+  "url": "https://elabe.fr/presidentielle-2027-novembre/",
+  "duelli": [
+   {
+    "a": "EP",
+    "b": "LP",
+    "esito": [
+     45,
+     55
+    ],
+    "righe": [
+     {
+      "da": "Elettori di Glucksmann",
+      "a": 60,
+      "b": null,
+      "nota": "il resto non è precisato"
+     },
+     {
+      "da": "Elettori di Mélenchon",
+      "a": 33,
+      "b": null,
+      "nota": "il resto non è precisato"
+     },
+     {
+      "da": "Elettori di Retailleau",
+      "testo": "divisi tra i due candidati (quote non pubblicate)"
+     },
+     {
+      "da": "Elettori di Zemmour",
+      "testo": "quasi tutti verso Le Pen"
+     }
+    ]
+   },
+   {
+    "a": "RG",
+    "b": "LP",
+    "esito": [
+     45,
+     55
+    ],
+    "righe": [
+     {
+      "da": "Elettori di Mélenchon",
+      "a": 50,
+      "b": null,
+      "nota": "il resto non è precisato"
+     },
+     {
+      "da": "Elettori del centro",
+      "a": 50,
+      "b": null,
+      "nota": "il resto non è precisato"
+     },
+     {
+      "da": "Elettori di Retailleau",
+      "testo": "più della metà verso Le Pen"
+     }
+    ]
+   },
+   {
+    "a": "JLM",
+    "b": "LP",
+    "esito": [
+     31.5,
+     68.5
+    ],
+    "righe": [
+     {
+      "da": "Elettori di Glucksmann",
+      "a": 20,
+      "b": 10,
+      "nota": "gran parte si astiene"
+     },
+     {
+      "da": "Elettori del centro",
+      "a": 10,
+      "b": 30,
+      "nota": "gran parte si astiene"
+     },
+     {
+      "da": "Elettori di Retailleau",
+      "a": null,
+      "b": 70
+     }
+    ]
+   }
+  ]
+ },
+ "priorita": {
+  "fonte": "Enquête électorale française, Ipsos bva–CESI per Cevipof, Fondation Jean-Jaurès, Le Monde, Institut Montaigne",
+  "data": "2026-09-09",
+  "n": 13060,
+  "url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf",
+  "domanda": "Le due questioni più importanti per il voto (somma delle due risposte)",
+  "voci": [
+   [
+    "Questioni economiche e finanziarie",
+    54,
+    30
+   ],
+   [
+    "Questioni sociali",
+    53,
+    29
+   ],
+   [
+    "Questioni ambientali",
+    30,
+    13
+   ],
+   [
+    "Questioni identitarie",
+    29,
+    16
+   ],
+   [
+    "Rappresentanza e decisione politica",
+    15,
+    6
+   ],
+   [
+    "Difesa",
+    15,
+    5
+   ]
+  ],
+  "nota": "Nella vague di marzo 2026 della stessa inchiesta, tra le preoccupazioni: potere d'acquisto 54%, sistema sanitario 46%, immigrazione 33%, sicurezza 31%.",
+  "url_nota": "https://www.ipsos.com/fr-fr/municipales-2026-lenquete-electorale-francaise"
+ },
+ "parrainages": {
+  "aggiornato": null,
+  "soglia": 500,
+  "scadenza": "2027-03-12",
+  "url": "https://www.conseil-constitutionnel.fr/",
+  "candidati": {}
+ },
+ "storico": {
+  "2022": {
+   "voto": "2022-04-10",
+   "serie": {
+    "Macron": {
+     "col": "#d9a21e",
+     "colScuro": "#f0c060",
+     "pts": [
+      [
+       149,
+       25.0
+      ],
+      [
+       83,
+       24.5
+      ],
+      [
+       33,
+       31.2
+      ],
+      [
+       3,
+       26.7
+      ]
+     ],
+     "ris": 27.85
+    },
+    "Le Pen": {
+     "col": "#34489a",
+     "colScuro": "#7d90e6",
+     "pts": [
+      [
+       149,
+       18.0
+      ],
+      [
+       83,
+       17.3
+      ],
+      [
+       33,
+       17.4
+      ],
+      [
+       3,
+       24.3
+      ]
+     ],
+     "ris": 23.15
+    },
+    "Mélenchon": {
+     "col": "#cc2936",
+     "colScuro": "#ef5a63",
+     "pts": [
+      [
+       149,
+       9.0
+      ],
+      [
+       83,
+       9.6
+      ],
+      [
+       33,
+       11.3
+      ],
+      [
+       3,
+       16.8
+      ]
+     ],
+     "ris": 21.95
+    },
+    "Zemmour": {
+     "col": "#5b4636",
+     "colScuro": "#b39a84",
+     "pts": [
+      [
+       149,
+       14.7
+      ],
+      [
+       83,
+       12.0
+      ],
+      [
+       33,
+       11.7
+      ],
+      [
+       3,
+       8.5
+      ]
+     ],
+     "ris": 7.07
+    },
+    "Pécresse": {
+     "col": "#5a9be6",
+     "colScuro": "#7fb6f0",
+     "pts": [
+      [
+       149,
+       10.7
+      ],
+      [
+       83,
+       16.8
+      ],
+      [
+       33,
+       11.8
+      ],
+      [
+       3,
+       8.0
+      ]
+     ],
+     "ris": 4.78
+    }
+   }
+  },
+  "2017": {
+   "voto": "2017-04-23",
+   "serie": {
+    "Macron": {
+     "col": "#d9a21e",
+     "colScuro": "#f0c060",
+     "pts": [
+      [
+       143,
+       15.1
+      ],
+      [
+       98,
+       18.5
+      ],
+      [
+       49,
+       24.8
+      ],
+      [
+       4,
+       24.2
+      ]
+     ],
+     "ris": 24.01
+    },
+    "Le Pen": {
+     "col": "#34489a",
+     "colScuro": "#7d90e6",
+     "pts": [
+      [
+       143,
+       24.2
+      ],
+      [
+       98,
+       26.0
+      ],
+      [
+       49,
+       26.4
+      ],
+      [
+       4,
+       21.8
+      ]
+     ],
+     "ris": 21.3
+    },
+    "Fillon": {
+     "col": "#5a9be6",
+     "colScuro": "#7fb6f0",
+     "pts": [
+      [
+       143,
+       27.8
+      ],
+      [
+       98,
+       24.5
+      ],
+      [
+       49,
+       19.0
+      ],
+      [
+       4,
+       19.8
+      ]
+     ],
+     "ris": 20.01
+    },
+    "Mélenchon": {
+     "col": "#cc2936",
+     "colScuro": "#ef5a63",
+     "pts": [
+      [
+       143,
+       12.8
+      ],
+      [
+       98,
+       15.0
+      ],
+      [
+       49,
+       11.7
+      ],
+      [
+       4,
+       18.9
+      ]
+     ],
+     "ris": 19.58
+    },
+    "PS (Hollande/Valls, poi Hamon)": {
+     "col": "#c64a9a",
+     "colScuro": "#e57bbf",
+     "pts": [
+      [
+       143,
+       10.1
+      ],
+      [
+       98,
+       9.5
+      ],
+      [
+       49,
+       13.8
+      ],
+      [
+       4,
+       7.2
+      ]
+     ],
+     "ris": 6.36
+    }
+   }
+  },
+  "fonte": "Medie semplici dei sondaggi elencati su Wikipedia EN (Opinion polling for the 2017/2022 French presidential election) in finestre di pochi giorni; risultati ufficiali del primo turno.",
+  "url22": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_2022_French_presidential_election",
+  "url17": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_2017_French_presidential_election"
+ }
+}
