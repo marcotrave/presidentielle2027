@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-04",
- "aggiornato_ora": "06:36",
+ "aggiornato_ora": "06:37",
  "metodo": {
   "finestra_giorni": 45,
   "emivita_giorni": 14,
@@ -1062,7 +1062,7 @@
  "registro": [
   {
    "data": "2026-12-04",
-   "testo": "7 notizie (ritiro di Bouamrane per Glucksmann, Le Pen sulla Palestina, sindaci per Lisnard a Salon, spread e Lisnard, RN e omaggio di Trappes, Attal e termine di Natale, nota Jean-Jaurès sull'astensione); scheda Le Pen (estera) aggiornata; «primaria» corretto in «primarie» nelle schede EP, RG, GA, MT; calendario: comizio Glucksmann 6 dic., termine di Natale; nessun nuovo sondaggio (media Votons al 3 dic. invariata); ingerenze: nessuna novità datata; primi 9 invariati (Villepin e Tondelier appaiati al nono posto, circa 2,0)."
+   "testo": "7 notizie (ritiro di Bouamrane per Glucksmann, Le Pen sulla Palestina, sindaci per Lisnard a Salon, spread e Lisnard, RN e omaggio di Trappes, Attal e termine di Natale, nota Jean-Jaurès sull'astensione); scheda Le Pen (estera) aggiornata; «primaria» corretto in «primarie» nelle schede EP, RG, GA, MT; calendario: comizio Glucksmann 6 dic., termine di Natale; nuovo editoriale («Lisnard misurato dai mercati prima che dalle primarie»); nessun nuovo sondaggio (media Votons al 3 dic. invariata); ingerenze: nessuna novità datata; primi 9 invariati (Villepin e Tondelier appaiati al nono posto, circa 2,0)."
   },
   {
    "data": "2026-12-03",
@@ -1142,6 +1142,52 @@
   }
  ],
  "editoriali": [
+  {
+   "data": "2026-12-04",
+   "titolo": "Lisnard misurato dai mercati prima che dalle primarie",
+   "testo": [
+    "Mercoledì 2 dicembre, a margine di un incontro di France Industrie, Gabriel Attal ha dichiarato bloccate le primarie della destra e del centro e ha indicato Natale come termine per stabilire in che modo scegliere un candidato unico. Nelle stesse ore il rendimento dei titoli di Stato francesi a dieci anni perdeva undici punti base, e il giorno seguente lo spread con il Bund toccava in apertura 124 punti, il valore più basso da due mesi. Gli strategist di ING hanno collegato il movimento, tra le altre cause, alla crescita di David Lisnard nei sondaggi. Accostati, i due fatti descrivono la situazione del blocco di destra e centro: la procedura per designare il candidato resta ferma, e intanto la selezione procede per altre vie, quella delle rilevazioni d'opinione e quella delle adesioni degli eletti locali.",
+    "Nella media di questa pagina Lisnard è terzo con circa il 12 per cento, davanti a Raphaël Glucksmann (9,8) e a Édouard Philippe (9,1); Bruno Retailleau e Attal restano sotto il 5. Lo scarto tra il terzo e il quinto posto, poco più di due punti, è dello stesso ordine dell'incertezza di una singola rilevazione, e le differenze tra istituti sono ampie: Cluster17 per Politico attribuisce a Lisnard il 10, l'Ifop-Fiducial del 27-30 novembre il 15. Lo stesso Ifop, nell'ipotesi in cui il sindaco di Cannes sia l'unico candidato del suo campo, lo porta al 22 e al secondo posto; nel duello con Marine Le Pen lo colloca a 47 contro 53, mentre Philippe nello stesso confronto si ferma a 43. Si tratta di simulazioni su un'offerta elettorale che oggi non esiste.",
+    "Il consenso di Lisnard è anche poco consolidato. In una nota pubblicata da ING, l'economista Charlotte de Montpellier riporta che solo il 46 per cento dei suoi elettori si dice sicuro della scelta, contro una media del 65, l'85 di Le Pen e il 78 di Jean-Luc Mélenchon. Una nota della Fondation Jean-Jaurès, di area socialdemocratica, firmata da due ricercatori dell'Ifop, aggiunge un dato sul secondo turno: in un ballottaggio tra Le Pen e Mélenchon il 56 per cento degli elettori di Lisnard sceglierebbe la candidata del Rassemblement national, mentre il 65 per cento di quelli di Philippe si asterrebbe. È la distanza che Philippe richiama quando contrappone una destra «étanche» a una destra «poreuse» verso il RN, e che rende difficile sommare i due elettorati sotto un solo nome.",
+    "Lisnard, intanto, trasforma i sondaggi in una rete territoriale. Dopo la rielezione alla presidenza dell'Associazione dei sindaci di Francia con circa il 72 per cento e la tribuna di otto deputati del gruppo Droite républicaine, il 3 dicembre a Salon-de-Provence una trentina di sindaci dei Bouches-du-Rhône ha ufficializzato il proprio sostegno. In quell'occasione il candidato ha escluso accordi tra apparati e ha annunciato un programma dettagliato da gennaio, con un piano per i primi duecento giorni ispirato al piano Rueff del 1958. Sulle regole resta fermo alla richiesta di primarie aperte anche a Éric Zemmour e a Nicolas Dupont-Aignan. È plausibile che, per chi cresce, il rinvio della procedura abbia un costo basso: ogni settimana senza regole affida ai sondaggi la funzione di arbitro.",
+    "Per gli altri tre il calcolo è diverso. Retailleau ha definito la cena convocata da Gérard Larcher il 30 novembre un incontro che «n'a débouché sur rien du tout», e ha ribadito di accettare senza condizioni primarie o almeno dibattiti. Attal, sceso al 3 nell'ultimo Ifop, ha spostato la pressione su Philippe chiedendogli di proporre un metodo alternativo. Philippe mantiene il rifiuto delle primarie, prosegue il giro delle regioni fino a fine dicembre e rinvia a gennaio il secondo tomo del programma. Nessuno dei quattro ha finora indicato che cosa farebbe se il termine di Natale passasse senza un accordo.",
+    "Il calendario delle prossime settimane è già fissato. Domenica 6 dicembre Glucksmann tiene a Parigi un comizio a cui parteciperà Karim Bouamrane, il sindaco di Saint-Ouen che il 3 dicembre ha ritirato la propria candidatura per sostenerlo. Il 13 dicembre, giorno in cui si chiude il voto degli iscritti ecologisti sull'accordo con La France insoumise, Lisnard terrà a Lione la sua prossima riunione pubblica; tre giorni dopo la Corte di cassazione esamina le questioni di costituzionalità sollevate nel ricorso di Le Pen."
+   ],
+   "fonti": [
+    [
+     "BFMTV (via Yahoo Actualités), Attal sulle primarie",
+     "https://fr.news.yahoo.com/primaire-bloqu%C3%A9e-gabriel-attal-appelle-153525510.html"
+    ],
+    [
+     "Euronews, titoli di Stato e Lisnard",
+     "https://www.euronews.com/2026/12/03/french-bonds-rally-as-pro-business-david-lisnard-gains-in-presidential-polls"
+    ],
+    [
+     "ING Think, nota su Lisnard",
+     "https://think.ing.com/articles/frances-presidential-race-gets-a-new-pro-market-contender/"
+    ],
+    [
+     "Fondation Jean-Jaurès, astensione e ballottaggio",
+     "https://www.jean-jaures.org/?p=82514"
+    ],
+    [
+     "Entrevue, dati Ifop-Fiducial",
+     "https://entrevue.fr/politique/presidentielle-2027-pour-la-premiere-fois-un-sondage-le-donne-david-lisnard/"
+    ],
+    [
+     "Maritima, sindaci a Salon-de-Provence",
+     "https://maritima.fr/actualites/politique/salon-de-provence/17238/presidentielle-2027-a-salon-de-provence-une-trentaine-de-maires-des-bouches-du-rhone-soutiennent-david-lisnard"
+    ],
+    [
+     "Public Sénat, Retailleau dopo la cena",
+     "https://www.publicsenat.fr/actualites/politique/malheureusement-cest-un-diner-qui-na-debouche-sur-rien-du-tout-bruno-retailleau-met-en-garde-apres-sa-rencontre-avec-edouard-philippe-david-lisnard"
+    ],
+    [
+     "LCP, ritiro di Bouamrane",
+     "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et"
+    ]
+   ]
+  },
   {
    "data": "2026-12-01",
    "titolo": "Ecologisti con Mélenchon, al Senato nessuna intesa",
