@@ -5,7 +5,7 @@
   "statoClass": "warn",
   "bio": "Deputata, capogruppo RN all'Assemblea; quarta candidatura. Condannata in appello il 7 luglio 2026 (ineleggibilità ridotta, quindi eleggibile); ricorso in Cassazione pendente.",
   "interna": "Referendum costituzionale sull'immigrazione appena eletta; «preferenza nazionale» in Costituzione per prestazioni sociali e casa popolare; forte riduzione dell'immigrazione legale, restrizione del droit du sol. «Tolleranza zero» sulla sicurezza. Divieto progressivo del velo; esclusione da scuola degli over 16 autori di danneggiamenti.",
-  "estera": "Dissuasione nucleare strettamente nazionale. Aiuto finanziario all'Ucraina ridotto, sostegno militare mantenuto; disponibile a incontrare Zelensky. Contributo netto della Francia al bilancio UE limitato a 5 miliardi l'anno; Europa «à la carte» senza uscita da UE ed euro. Uscita a termine dal comando integrato NATO (secondo France-Vote).",
+  "estera": "Dissuasione nucleare strettamente nazionale. Aiuto finanziario all'Ucraina ridotto, sostegno militare mantenuto; disponibile a incontrare Zelensky. Contributo netto della Francia al bilancio UE limitato a 5 miliardi l'anno; Europa «à la carte» senza uscita da UE ed euro. Uscita a termine dal comando integrato NATO (secondo France-Vote). Il 3 dicembre 2026, davanti all'Association de la presse diplomatique, annuncia che da presidente denuncerebbe il riconoscimento francese dello Stato di Palestina (settembre 2025), finché quello Stato resti controllato da Hamas.",
   "economia": "Abrogare la riforma 2023: pensione a 62 anni con 42 annualità, 60 per chi ha iniziato prima dei 20; un pilastro a capitalizzazione «volontaria» (dettagli il 17 novembre). 140 miliardi di risparmi dichiarati, calo delle imposte sulla produzione, regola d'oro di bilancio via referendum. Pensioni minime a 1.000 €.",
   "fonti": [
    [
@@ -19,6 +19,10 @@
    [
     "France-Vote",
     "https://www.france-vote.fr/candidats/marine-le-pen"
+   ],
+   [
+    "Euronews, 3 dic. 2026 (Palestina)",
+    "https://www.euronews.com/2026/12/03/marine-le-pen-vows-to-scrap-frances-recognition-of-palestine-if-elected-president-in-2027"
    ]
   ]
  },
@@ -49,7 +53,7 @@
   "id": "EP",
   "stato": "Primo tomo del programma pubblicato il 18 novembre (142 misure); secondo tomo atteso a gennaio",
   "statoClass": "warn",
-  "bio": "Ex primo ministro (2017–2020), sindaco di Le Havre, fondatore di Horizons; candidato dal settembre 2024. Unico tra i candidati di destra e centro contrario a una primaria.",
+  "bio": "Ex primo ministro (2017–2020), sindaco di Le Havre, fondatore di Horizons; candidato dal settembre 2024. Unico tra i candidati di destra e centro contrario alle primarie.",
   "interna": "Primo tomo (18 nov.): 250.000 posti pubblici in meno nel quinquennio (un pensionamento su tre non sostituito negli uffici); permessi di soggiorno dimezzati, quote e moratoria sul ricongiungimento familiare; riconoscimento facciale mirato; pene minime; 30.000 posti in carcere. Scuola: autonomia degli istituti, stipendi docenti +20%, selezione all'università. Ripristino dell'autorità della giustizia; secondo raccolte di terzi, 250.000 riservisti.",
   "estera": "Difesa al 3% del PIL entro il 2030 e «armamento convenzionale di massa»; sostegno all'Ucraina «finché necessario»; base industriale di difesa europea. Unione dei mercati dei capitali e protezione dalla concorrenza sleale cinese.",
   "economia": "Pensione a 65 anni e 45 annualità, con una quota di capitalizzazione e gestione affidata alle parti sociali. Doppia «regola d'oro» di bilancio; imposte di produzione ridotte di 50 miliardi, finanziate da 50 miliardi in meno di aiuti alle imprese; sussidio di disoccupazione limitato a 12 mesi (salvo senior), beneficiari RSA -30%, tre giorni di carenza per malattia per tutti; revisione delle 35 ore e straordinari detassati; 8 reattori oltre i 6 annunciati. Famiglia: 350 euro al mese dal primo figlio, decrescenti col reddito.",
@@ -74,9 +78,9 @@
  },
  {
   "id": "RG",
-  "stato": "Proposte da campagna europea 2024 e primaria; programma presidenziale in costruzione",
+  "stato": "Proposte da campagna europea 2024 e primarie; programma presidenziale in costruzione",
   "statoClass": "warn",
-  "bio": "Eurodeputato, fondatore di Place publique. Vince la primaria socialdemocratica l'11 ottobre 2026 con il 66,17%.",
+  "bio": "Eurodeputato, fondatore di Place publique. Vince le primarie socialdemocratiche l'11 ottobre 2026 con il 66,17%.",
   "interna": "«100 giorni della rivoluzione ecologica» (presentati con Jadot il 9 novembre). Lotta al narcotraffico: servizio nazionale d'intelligence criminale, ufficio nazionale antiriciclaggio, TRACFIN rafforzato.",
   "estera": "Fondo europeo di difesa da 500 miliardi con debito comune, riservato a produzioni europee; smettere di comprare armi americane. Aumento «drastico» dell'aiuto militare all'Ucraina, confisca dei circa 210 miliardi di beni pubblici russi congelati. Dimensione europea della dissuasione francese, con decisione d'impiego che resta francese. UE più integrata: fine del veto, bilancio comune più ampio.",
   "economia": "SMIC a 1.600 € netti entro due anni; abrogazione della riforma delle pensioni 2023. «Grande cantiere fiscale» per riequilibrare il prelievo tra lavoro, capitale, eredità e pensioni; tassazione europea dei grandissimi patrimoni. Promessa di «traiettoria fiscale stabile».",
@@ -138,7 +142,7 @@
   "stato": "Dati insufficienti: nessun programma pubblicato",
   "statoClass": "warn",
   "bio": "Ex primo ministro (2024), segretario generale di Renaissance; candidatura ufficializzata il 22 maggio 2026. Sotto il 6% nei sondaggi recenti.",
-  "interna": "Propone una «coalizione dei democratici»; favorevole a una primaria di destra e centro. Ha attaccato Le Pen per la «pressione» sulla Cassazione.",
+  "interna": "Propone una «coalizione dei democratici»; favorevole alle primarie di destra e centro. Ha attaccato Le Pen per la «pressione» sulla Cassazione.",
   "estera": "Non documentato da fonte affidabile.",
   "economia": "Non documentato da fonte affidabile.",
   "fonti": [
@@ -156,7 +160,7 @@
   "id": "MT",
   "stato": "Accordo di coalizione con LFI a sostegno di Mélenchon annunciato il 30 novembre; candidatura ancora formalmente in piedi fino al voto degli iscritti del 10–13 dicembre",
   "statoClass": "warn",
-  "bio": "Segretaria nazionale degli Ecologisti dal dicembre 2022, consigliera municipale a Hénin-Beaumont. Designata dal partito con l'86% per una primaria unitaria della sinistra che poi non si è fatta. Il 30 novembre 2026 ha annunciato un accordo di coalizione di governo, programmatica e legislativa con LFI a sostegno di Mélenchon (95 circoscrizioni legislative agli Ecologisti); se gli iscritti lo approvano nel voto del 10–13 dicembre, rinuncia alla candidatura. Una parte del partito, con Jadot, guardava a Glucksmann.",
+  "bio": "Segretaria nazionale degli Ecologisti dal dicembre 2022, consigliera municipale a Hénin-Beaumont. Designata dal partito con l'86% per primarie unitarie della sinistra che poi non si sono tenute. Il 30 novembre 2026 ha annunciato un accordo di coalizione di governo, programmatica e legislativa con LFI a sostegno di Mélenchon (95 circoscrizioni legislative agli Ecologisti); se gli iscritti lo approvano nel voto del 10–13 dicembre, rinuncia alla candidatura. Una parte del partito, con Jadot, guardava a Glucksmann.",
   "interna": "Pianificazione ecologica con obiettivi vincolanti; piano nazionale di adattamento al cambiamento climatico da 7 miliardi l'anno fino al 2032; «ticket climat» per rendere accessibili i trasporti pubblici; fondo per l'adattamento del litorale. Il partito chiede un'Assemblea costituente per superare le istituzioni della V Repubblica.",
   "estera": "Sostegno politico, militare ed economico all'Ucraina, con stop immediato alle importazioni di gas, uranio e fertilizzanti russi e bielorussi; integrità territoriale nei confini del 1991. Europa federale e difesa comune europea, secondo il testo d'orientamento del partito (aprile 2025).",
   "economia": "Salario minimo a 2.000 € lordi al mese dal 2027. ISF climatico e tassa Zucman sui grandi patrimoni; prelievo aggiuntivo del 10% sulle eredità oltre i 4 milioni. Uscita progressiva dal nucleare verso le rinnovabili. Pensione a 62 anni (secondo France-Vote).",

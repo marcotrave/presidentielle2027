@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-03",
- "aggiornato_ora": "06:55",
+ "aggiornato": "2026-12-04",
+ "aggiornato_ora": "06:36",
  "metodo": {
   "finestra_giorni": 45,
   "emivita_giorni": 14,
@@ -743,10 +743,52 @@
  "notizie": [
   {
    "data": "2026-12-03",
+   "tema": "Candidature",
+   "testo": "Il sindaco socialista di Saint-Ouen Karim Bouamrane ritira su BFMTV la candidatura annunciata a giugno e sostiene Glucksmann, al cui comizio parigino di domenica sarà presente; chiede a Hollande, Cazeneuve e Taubira di unirsi alla campagna. Un OpinionWay lo dava sotto l'1%.",
+   "fonte": "LCP",
+   "url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et"
+  },
+  {
+   "data": "2026-12-03",
+   "tema": "RN",
+   "testo": "Davanti all'Association de la presse diplomatique Le Pen annuncia che, se eletta, denuncerà il riconoscimento dello Stato di Palestina proclamato da Macron il 22 settembre 2025, ripristinabile solo quando quello Stato non sarà più controllato da Hamas.",
+   "fonte": "Euronews",
+   "url": "https://www.euronews.com/2026/12/03/marine-le-pen-vows-to-scrap-frances-recognition-of-palestine-if-elected-president-in-2027"
+  },
+  {
+   "data": "2026-12-03",
+   "tema": "Destra e centro",
+   "testo": "A Salon-de-Provence una trentina di sindaci dei Bouches-du-Rhône, con il sindaco Nicolas Isnard, ufficializza il sostegno a Lisnard. Il candidato annuncia un programma dettagliato da gennaio e un piano per i primi 200 giorni ispirato al piano Rueff del 1958.",
+   "fonte": "Maritima",
+   "url": "https://maritima.fr/actualites/politique/salon-de-provence/17238/presidentielle-2027-a-salon-de-provence-une-trentaine-de-maires-des-bouches-du-rhone-soutiennent-david-lisnard"
+  },
+  {
+   "data": "2026-12-03",
+   "tema": "Contesto",
+   "testo": "Lo spread tra titoli decennali francesi e tedeschi scende in apertura a 124,3 punti base, minimo da due mesi, poi risale verso 129 (in ottobre era a 178). Gli strategist di ING collegano il movimento anche alla crescita di Lisnard nei sondaggi; un'economista della stessa banca nota che il suo piano di tagli non indica dove cadrebbero i risparmi.",
+   "fonte": "Euronews · ING Think",
+   "url": "https://www.euronews.com/2026/12/03/french-bonds-rally-as-pro-business-david-lisnard-gains-in-presidential-polls"
+  },
+  {
+   "data": "2026-12-03",
+   "tema": "RN",
+   "testo": "Gli avvocati di vittime e familiari dell'attentato del 23 ottobre a Trappes, in cui il sospettato ha ammesso di aver scelto le vittime per origine e religione, chiedono al RN di non partecipare all'omaggio nazionale del 4 dicembre agli Invalides. Edwige Diaz conferma su TF1 la presenza del partito.",
+   "fonte": "Entrevue (da Le Monde)",
+   "url": "https://entrevue.fr/politique/hommage-aux-victimes-de-trappes-des-familles-demandent-au-rn-de-ne-pas-venir/"
+  },
+  {
+   "data": "2026-12-03",
    "tema": "Sondaggi",
    "testo": "Media Votons-2027 al 2 dicembre, con l'Ifop: Le Pen 32,5, Mélenchon 17,8, Philippe 10,7, Lisnard e Glucksmann 10,3, Attal 5,2, Retailleau 5,1. Sondax, su dodici sondaggi, dà Lisnard terzo con 12,2.",
    "fonte": "Votons-2027 · Sondax",
    "url": "https://votons-2027.fr/sondages"
+  },
+  {
+   "data": "2026-12-02",
+   "tema": "Destra e centro",
+   "testo": "A margine di un incontro di France Industrie Attal dichiara le primarie bloccate dal rifiuto di Philippe e gli chiede di proporre un'altra modalità di scelta del candidato unico; indica Natale come termine per decidere.",
+   "fonte": "BFMTV (via Yahoo Actualités)",
+   "url": "https://fr.news.yahoo.com/primaire-bloqu%C3%A9e-gabriel-attal-appelle-153525510.html"
   },
   {
    "data": "2026-12-02",
@@ -861,6 +903,13 @@
   },
   {
    "data": "2026-11-27",
+   "tema": "Analisi",
+   "testo": "Una nota di Fridman e Kraus (Ifop) per la Fondation Jean-Jaurès, di area socialdemocratica, stima in un ballottaggio Le Pen–Mélenchon un'astensione del 38% degli iscritti, superiore al voto per Le Pen (36%); tra gli elettori di Philippe si asterrebbe il 65%. Dati Ifop per Franc-Tireur, 2–4 novembre, 1.834 iscritti.",
+   "fonte": "Fondation Jean-Jaurès",
+   "url": "https://www.jean-jaures.org/?p=82514"
+  },
+  {
+   "data": "2026-11-27",
    "tema": "Destra e centro",
    "testo": "Secondo BFMTV, la direzione LR ha deciso di non sanzionare gli otto deputati firmatari della tribuna pro-Lisnard su Paris Match; l'entourage di Retailleau esclude espulsioni per un semplice sostegno. Notizia letta solo tramite un blog che riprende BFMTV.",
    "fonte": "BFMTV (ripreso da stephanelarue.com)",
@@ -910,56 +959,6 @@
    "fonte": "franceinfo · Ouest-France",
    "url": "https://ouest-france.fr/politique/raphael-glucksmann/presidentielle-2027-le-candidat-raphael-glucksmann-va-reunir-ses-soutiens-pour-presenter-son-conseil-des-territoires-f8c804a8-e7de-11f1-9b33-2f81462d3339",
    "verifica": true
-  },
-  {
-   "data": "2026-11-25",
-   "tema": "Destra e centro",
-   "testo": "Lisnard è rieletto alla presidenza dell'AMF con circa il 72% dei voti contro Philippe Laurent (UDI), che nel 2021 aveva superato il 40%; ha votato circa il 40% dei sindaci. Dal congresso Lisnard rilancia primarie di destra e centro aperte anche a elettori del RN.",
-   "fonte": "AFP via Boursorama · LCP",
-   "url": "https://www.boursorama.com/actualite-economique/actualites-amp/amf-les-maires-attribuent-un-premier-role-a-david-lisnard-pour-la-presidentielle-1d79841b05295438f9a66e8176f5ac6b"
-  },
-  {
-   "data": "2026-11-25",
-   "tema": "Destra e centro",
-   "testo": "Philippe, che dichiara di aver votato Lisnard all'AMF, contrappone una destra «étanche» a una «poreuse» verso l'estrema destra e gli propone un dibattito; Darmanin parla di «rupture fondamentale» con la destra per la disponibilità di Lisnard verso Zemmour, Knafo e Dupont-Aignan.",
-   "fonte": "AFP via Boursorama",
-   "url": "https://www.boursorama.com/actualite-economique/actualites-amp/amf-les-maires-attribuent-un-premier-role-a-david-lisnard-pour-la-presidentielle-1d79841b05295438f9a66e8176f5ac6b"
-  },
-  {
-   "data": "2026-11-25",
-   "tema": "Destra e centro",
-   "testo": "La seconda riunione degli staff di Attal, Retailleau e Lisnard sulle primarie, prevista il 26 novembre, è rinviata: si attende l'incontro dei quattro pretendenti, Philippe compreso, che Larcher intende convocare all'inizio della settimana prossima. Restano i contrasti sulla partecipazione di Zemmour.",
-   "fonte": "Le Figaro · Europe 1 (gruppo Bolloré), ripresi da Fdesouche",
-   "url": "https://www.fdesouche.com/2026/11/25/presidentielle-2027-la-reunion-attal-retailleau-lisnard-sur-la-primaire/",
-   "verifica": true
-  },
-  {
-   "data": "2026-11-25",
-   "tema": "Ingerenze",
-   "testo": "Viginum, con CNIL e Arcom, ha diffuso alle squadre di campagna una guida sulle ingerenze digitali straniere: quattro criteri cumulativi per qualificarle e tecniche ricorrenti, come l'usurpazione di media e partiti. Si tratta di prevenzione, non dell'attribuzione di un caso specifico.",
-   "fonte": "Next",
-   "url": "https://next.ink/brief-article/presidentielle-viginum-publie-un-guide-a-destination-des-equipes-de-campagne/"
-  },
-  {
-   "data": "2026-11-25",
-   "tema": "Sondaggi",
-   "testo": "Nessun nuovo sondaggio di intenzioni di voto dopo l'Harris del 18–19 novembre. Media Votons-2027 al 25 novembre: Le Pen 32,8, Mélenchon 17,5, Philippe 12,5, Glucksmann 11,5, Lisnard 8,2, Retailleau 5,4, Attal 3,8; Votons non integra ancora Harris, Ifop e YouGov di metà novembre.",
-   "fonte": "Votons-2027 · Sondax",
-   "url": "https://votons-2027.fr/sondages"
-  },
-  {
-   "data": "2026-11-25",
-   "tema": "Destra e centro",
-   "testo": "Si chiude alle 13 il voto per la presidenza dell'AMF, risultato atteso verso le 14. Philippe dichiara di aver votato per Lisnard, criticandone però le aperture verso l'estrema destra; il PS aveva già escluso di sostenerlo.",
-   "fonte": "AFP via Boursorama",
-   "url": "https://www.boursorama.com/actualite-economique/actualites/lisnard-cherche-a-crever-l-ecran-chez-les-maires-avant-la-presidentielle-1d79841b05295438f9a66e8176f5ac6b"
-  },
-  {
-   "data": "2026-11-24",
-   "tema": "Giustizia",
-   "testo": "La procura di Le Havre apre un'inchiesta per presunto peculato nella comunità urbana presieduta da Philippe: oltre 28.000 euro di parcelle legali per procedimenti che lo riguardano. La segnalazione viene da un'ex dirigente riconosciuta whistleblower; Philippe parla di «vendetta judiciaire». Nessuna accusa formulata.",
-   "fonte": "AFP via Boursorama · franceinfo",
-   "url": "https://www.boursorama.com/actualite-economique/actualites/enquete-ouverte-pour-detournement-de-fonds-publics-a-l-agglomeration-du-havre-presidee-par-edouard-philippe-5e73a2c6a63a76c9b927d32de88d9d77"
   }
  ],
  "calendario": [
@@ -985,6 +984,10 @@
    "testo": "Cena al Senato dei quattro pretendenti di destra e centro (Attal, Retailleau, Lisnard, Philippe) convocata da Larcher: nessun accordo sul metodo né sui dibattiti; nuovo incontro possibile, senza data"
   },
   {
+   "data": "2026-12-06",
+   "testo": "Comizio di Glucksmann a Parigi, con la presenza annunciata di Karim Bouamrane"
+  },
+  {
    "data": "2026-12-13",
    "label": "10–13 dic",
    "testo": "Voto degli iscritti Ecologisti sull'accordo di coalizione con LFI a sostegno di Mélenchon, annunciato da Tondelier il 30 novembre; in caso di approvazione Tondelier non sarà più candidata. Hollande ha annunciato una decisione tra dicembre e gennaio"
@@ -1001,6 +1004,11 @@
   {
    "data": "2026-12-16",
    "testo": "La Corte di cassazione esamina le questioni di costituzionalità (QPC) nel ricorso di Le Pen"
+  },
+  {
+   "data": "2026-12-24",
+   "label": "entro Natale",
+   "testo": "Termine indicato da Attal per fissare le modalità di scelta del candidato unico di destra e centro"
   },
   {
    "data": "2027-01-15",
@@ -1052,6 +1060,10 @@
   }
  ],
  "registro": [
+  {
+   "data": "2026-12-04",
+   "testo": "7 notizie (ritiro di Bouamrane per Glucksmann, Le Pen sulla Palestina, sindaci per Lisnard a Salon, spread e Lisnard, RN e omaggio di Trappes, Attal e termine di Natale, nota Jean-Jaurès sull'astensione); scheda Le Pen (estera) aggiornata; «primaria» corretto in «primarie» nelle schede EP, RG, GA, MT; calendario: comizio Glucksmann 6 dic., termine di Natale; nessun nuovo sondaggio (media Votons al 3 dic. invariata); ingerenze: nessuna novità datata; primi 9 invariati (Villepin e Tondelier appaiati al nono posto, circa 2,0)."
+  },
   {
    "data": "2026-12-03",
    "testo": "Aggiunto l'Ifop-Fiducial del 27–30 nov. (ipotesi 1; Lisnard 15), che sostituisce in media quello del 13–16 nov.; duelli Ifop aggiornati e nuovo duello Le Pen–Lisnard (53–47); 4 notizie, comizio Lisnard a Lione in calendario; ricerche su analisi (Jean-Jaurès, Montaigne) e ingerenze (Viginum) senza novità datate; primi 9 invariati; editoriale non dovuto (ultimo del 1° dic.)."
@@ -1127,10 +1139,6 @@
   {
    "data": "2026-11-16",
    "testo": "Aggiunto Elabe 12–13 nov. (versione Votons-2027; discordanza con Sondax annotata); duelli, solidità e trasferimenti aggiornati da Elabe; 6 notizie; data del voto Ecologisti corretta (10–13 dic.); nuovo editoriale."
-  },
-  {
-   "data": "2026-11-15",
-   "testo": "Aggiunto OpinionWay 12 nov. (valori da Votons-2027, campione non indicato); 4 notizie (Larcher e spareggio a destra, media Votons); editoriale non dovuto (ultimo del 13 nov.)."
   }
  ],
  "editoriali": [
