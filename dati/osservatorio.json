@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-04",
- "aggiornato_ora": "06:37",
+ "aggiornato": "2026-12-05",
+ "aggiornato_ora": "06:35",
  "metodo": {
   "finestra_giorni": 45,
   "emivita_giorni": 14,
@@ -742,6 +742,43 @@
  ],
  "notizie": [
   {
+   "data": "2026-12-04",
+   "tema": "RN",
+   "testo": "Giovedì sera a Pointe-à-Pitre una cinquantina di militanti dell'Alyans Nasyonal Gwadloup, partito autonomista, e di LFI blocca a lungo il corteo di Bardella davanti alla sede di Guadeloupe la Première; i gendarmi usano lacrimogeni. Le Pen accusa LFI di alimentare una «strategia della tensione»; il ministro dell'Interno Nuñez condanna le aggressioni, il ministro degli Esteri Barrot attribuisce a Bardella una parte di responsabilità per i toni del suo discorso.",
+   "fonte": "Orange Actualités (AFP) · Blick",
+   "url": "https://actu.orange.fr/politique/bardella-malmene-en-guadeloupe-le-pen-denonce-quot-une-strategie-de-la-tension-de-lfi-quot-CNT000002ucybj.html"
+  },
+  {
+   "data": "2026-12-04",
+   "tema": "Destra e centro",
+   "testo": "Intervistato da ICI in Corsica, Philippe esclude l'ipotesi di ritirarsi dalla corsa nonostante la crescita di Lisnard nei sondaggi. Letti solo i titoli di ICI e franceinfo.",
+   "fonte": "ICI · franceinfo",
+   "url": "https://www.ici.fr/corse/corse-du-sud-2a/ajaccio/presidentielle-malgre-la-percee-de-david-lisnard-edouard-philippe-ecarte-sur-ici-l-hypothese-d-un-retrait-9297136",
+   "verifica": true
+  },
+  {
+   "data": "2026-12-04",
+   "tema": "Visto dall'estero",
+   "testo": "Il Financial Times, ripreso da Oninvest, collega il calo del rendimento decennale francese (4,56% giovedì, minimo da settembre, contro il 5,14% di ottobre) alla crescita di Lisnard: per gestori di Aberdeen e RBC BlueBay si riduce la probabilità di un ballottaggio tra Le Pen e Mélenchon. ING osserva che il programma di Lisnard non ha ancora stime di costo.",
+   "fonte": "Oninvest (da Financial Times)",
+   "url": "https://en.oninvest.com/article/french-sovereigns-rally-as-cannes-mayor-lisnard-gains-ground-in-presidential-race"
+  },
+  {
+   "data": "2026-12-04",
+   "tema": "Sinistra",
+   "testo": "Roussel difende la candidatura comunista contro la logica del candidato unico della sinistra, che a suo giudizio non basta per vincere. Gli iscritti Ecologisti votano dal 10 al 13 dicembre sull'accordo con LFI per Mélenchon.",
+   "fonte": "Libnanews",
+   "url": "https://libnanews.com/presidentielle-2027-a-gauche-un-accord-a-ratifier-a-droite-aucun-candidat-commun/",
+   "verifica": true
+  },
+  {
+   "data": "2026-12-04",
+   "tema": "Sondaggi",
+   "testo": "Media Votons-2027 al 4 dicembre, senza nuovi sondaggi dopo l'Ifop del 27–30 novembre: Le Pen 32,4, Mélenchon 17,9, Philippe 10,6, Lisnard 10,3, Glucksmann 10,2, Attal 5,2, Retailleau 5,1. Sondax indica Lisnard terzo con 12,2.",
+   "fonte": "Votons-2027 · Sondax",
+   "url": "https://votons-2027.fr/sondages"
+  },
+  {
    "data": "2026-12-03",
    "tema": "Candidature",
    "testo": "Il sindaco socialista di Saint-Ouen Karim Bouamrane ritira su BFMTV la candidatura annunciata a giugno e sostiene Glucksmann, al cui comizio parigino di domenica sarà presente; chiede a Hollande, Cazeneuve e Taubira di unirsi alla campagna. Un OpinionWay lo dava sotto l'1%.",
@@ -922,43 +959,6 @@
    "testo": "Media Votons-2027 al 27 novembre, con l'OpinionWay del 25–26: Le Pen 32,8, Mélenchon 17,6, Philippe 11,8, Glucksmann 11,0, Lisnard 9,3, Attal 6,2, Retailleau 5,5. Nessun nuovo sondaggio di intenzioni di voto dopo OpinionWay.",
    "fonte": "Votons-2027 · Sondax",
    "url": "https://votons-2027.fr/sondages"
-  },
-  {
-   "data": "2026-11-27",
-   "tema": "Destra e centro",
-   "testo": "Il deputato LR Corentin Le Fur, sostenitore di Retailleau, riconosce su BFMTV la forte dinamica di Lisnard sul territorio. La riunione dei quattro pretendenti con Larcher è indicata per il 30 novembre; Philippe vi parteciperà restando contrario alle primarie.",
-   "fonte": "L'Express / 6Médias",
-   "url": "https://actu.orange.fr/politique/presidentielle-2027-huit-deputes-lr-choisissent-david-lisnard-plutot-que-bruno-retailleau-l-express-via-6medias-CNT000002u4eg5.html"
-  },
-  {
-   "data": "2026-11-26",
-   "tema": "Destra e centro",
-   "testo": "Otto deputati del gruppo Droite républicaine, tra cui i vicepresidenti Ian Boucard e Justine Gruet, sostengono Lisnard in una tribuna su Paris Match che non nomina Retailleau. Motivano la scelta con il rischio di dispersione al primo turno; Gruet nega che sia un gesto contro Retailleau.",
-   "fonte": "L'Express / 6Médias (tribuna su Paris Match)",
-   "url": "https://actu.orange.fr/politique/presidentielle-2027-huit-deputes-lr-choisissent-david-lisnard-plutot-que-bruno-retailleau-l-express-via-6medias-CNT000002u4eg5.html"
-  },
-  {
-   "data": "2026-11-26",
-   "tema": "Sondaggi",
-   "testo": "Nuovo OpinionWay (25–26 novembre, n=912), presentato da CNews (gruppo Bolloré) come proprio sondaggio: Le Pen 33, Mélenchon 16, Lisnard 12, Glucksmann 10, Philippe 8, Attal e Retailleau 4. Lisnard terzo da solo, Philippe al minimo della serie OpinionWay.",
-   "fonte": "Sondax · CNews (gruppo Bolloré)",
-   "url": "https://sondax.fr/sondages.html",
-   "verifica": true
-  },
-  {
-   "data": "2026-11-26",
-   "tema": "Sondaggi",
-   "testo": "Media Votons-2027 al 26 novembre, che ora integra le rilevazioni di metà mese: Le Pen 32,8, Mélenchon 17,7, Philippe 12,0, Glucksmann 11,1, Lisnard 9,1, Attal 6,4, Retailleau 5,7. In un mese Lisnard guadagna 3,2 punti, Philippe ne perde 3,0.",
-   "fonte": "Votons-2027",
-   "url": "https://votons-2027.fr/sondages"
-  },
-  {
-   "data": "2026-11-26",
-   "tema": "Programmi",
-   "testo": "In Mayenne Glucksmann presenta il progetto di un «Conseil des territoires» per dare più potere agli eletti locali, riunendo i propri sostenitori. Letti solo titolo e sommario.",
-   "fonte": "franceinfo · Ouest-France",
-   "url": "https://ouest-france.fr/politique/raphael-glucksmann/presidentielle-2027-le-candidat-raphael-glucksmann-va-reunir-ses-soutiens-pour-presenter-son-conseil-des-territoires-f8c804a8-e7de-11f1-9b33-2f81462d3339",
-   "verifica": true
   }
  ],
  "calendario": [
@@ -984,8 +984,16 @@
    "testo": "Cena al Senato dei quattro pretendenti di destra e centro (Attal, Retailleau, Lisnard, Philippe) convocata da Larcher: nessun accordo sul metodo né sui dibattiti; nuovo incontro possibile, senza data"
   },
   {
+   "data": "2026-12-05",
+   "testo": "Comizio di Mélenchon a Le Havre (Docks Océane)"
+  },
+  {
    "data": "2026-12-06",
    "testo": "Comizio di Glucksmann a Parigi, con la presenza annunciata di Karim Bouamrane"
+  },
+  {
+   "data": "2026-12-10",
+   "testo": "Lisnard intervistato da Caroline Roux su France Télévisions, in prima serata"
   },
   {
    "data": "2026-12-13",
@@ -997,6 +1005,10 @@
    "testo": "Comizio di Lisnard a Lione"
   },
   {
+   "data": "2026-12-13",
+   "testo": "Comizio di Mélenchon a Le Robert, in Martinica"
+  },
+  {
    "data": "2026-12-15",
    "label": "12–15 dic",
    "testo": "L'Après (Autain) decide sul sostegno a Mélenchon: Parlamento del movimento il 12–13, voto dei militanti fino al 15"
@@ -1004,6 +1016,10 @@
   {
    "data": "2026-12-16",
    "testo": "La Corte di cassazione esamina le questioni di costituzionalità (QPC) nel ricorso di Le Pen"
+  },
+  {
+   "data": "2026-12-16",
+   "testo": "Comizio di Mélenchon a Capesterre-Belle-Eau, in Guadalupa"
   },
   {
    "data": "2026-12-24",
@@ -1060,6 +1076,10 @@
   }
  ],
  "registro": [
+  {
+   "data": "2026-12-05",
+   "testo": "5 notizie (Bardella bloccato in Guadalupa e reazioni, Philippe esclude il ritiro, Financial Times su rendimenti e Lisnard, Roussel contro il candidato unico, media Votons al 4 dic.); calendario: comizi di Mélenchon a Le Havre, in Martinica e in Guadalupa, intervista di Lisnard su France Télévisions il 10 dic.; nessun nuovo sondaggio; ricerche su analisi (Montaigne, The Conversation) e ingerenze (Viginum, fact-checking) senza novità datate; primi 9 invariati (Villepin 2,05 e Tondelier 2,04 al nono posto); editoriale non dovuto (ultimo del 4 dic.)."
+  },
   {
    "data": "2026-12-04",
    "testo": "7 notizie (ritiro di Bouamrane per Glucksmann, Le Pen sulla Palestina, sindaci per Lisnard a Salon, spread e Lisnard, RN e omaggio di Trappes, Attal e termine di Natale, nota Jean-Jaurès sull'astensione); scheda Le Pen (estera) aggiornata; «primaria» corretto in «primarie» nelle schede EP, RG, GA, MT; calendario: comizio Glucksmann 6 dic., termine di Natale; nuovo editoriale («Lisnard misurato dai mercati prima che dalle primarie»); nessun nuovo sondaggio (media Votons al 3 dic. invariata); ingerenze: nessuna novità datata; primi 9 invariati (Villepin e Tondelier appaiati al nono posto, circa 2,0)."
@@ -1135,10 +1155,6 @@
   {
    "data": "2026-11-17",
    "testo": "5 notizie (Philippe e primarie, riunione del 17 nov., pensioni Le Pen, Ucraina); campione OpinionWay 12 nov. corretto (964); nessun nuovo sondaggio; editoriale non dovuto (ultimo del 16 nov.)."
-  },
-  {
-   "data": "2026-11-16",
-   "testo": "Aggiunto Elabe 12–13 nov. (versione Votons-2027; discordanza con Sondax annotata); duelli, solidità e trasferimenti aggiornati da Elabe; 6 notizie; data del voto Ecologisti corretta (10–13 dic.); nuovo editoriale."
   }
  ],
  "editoriali": [
