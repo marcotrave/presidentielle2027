@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05",
+ "aggiornato": "2026-12-06",
  "aggiornato_ora": "06:35",
  "metodo": {
   "finestra_giorni": 45,
@@ -628,6 +628,33 @@
    },
    "fonte": "Votons-2027",
    "url": "https://votons-2027.fr/sondages"
+  },
+  {
+   "istituto": "Harris Interactive",
+   "committente": "M6 / RTL / L'Express",
+   "inizio": "2026-12-02",
+   "fine": "2026-12-03",
+   "n": 2103,
+   "scenario": "Ipotesi 1 di 6 (con Attal, Philippe e Tondelier), barometro Toluna Harris Interactive, 11ª ondata",
+   "completo": true,
+   "valori": {
+    "LP": 31,
+    "JLM": 17,
+    "DL": 16,
+    "RG": 9,
+    "EP": 6,
+    "GA": 5,
+    "EZ": 5,
+    "BR": 4,
+    "DdV": 2,
+    "MT": 1,
+    "FR": 1,
+    "NA": 1,
+    "NDA": 1
+   },
+   "fonte": "Rapporto Toluna Harris Interactive",
+   "url": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026-1.pdf",
+   "nota": "Altri: Riner 1. Campione: 2103 iscritti alle liste. Valori letti dal rapporto dell'istituto e coerenti con le variazioni indicate rispetto al 18–19 nov.; non ancora ripresi da Votons-2027 il 5 dic."
   }
  ],
  "duelli": [
@@ -643,9 +670,9 @@
     },
     {
      "istituto": "Harris",
-     "fine": "2026-11-19",
-     "a": 65,
-     "b": 35
+     "fine": "2026-12-03",
+     "a": 69,
+     "b": 31
     },
     {
      "istituto": "Elabe",
@@ -736,11 +763,53 @@
      "fine": "2026-11-30",
      "a": 53,
      "b": 47
+    },
+    {
+     "istituto": "Harris",
+     "fine": "2026-12-03",
+     "a": 50,
+     "b": 50
     }
    ]
   }
  ],
  "notizie": [
+  {
+   "data": "2026-12-05",
+   "tema": "Sondaggi",
+   "testo": "Toluna Harris Interactive per M6, RTL e L'Express (2–3 dicembre, 2103 iscritti), ipotesi principale: Le Pen 31, Mélenchon 17, Lisnard 16 (+5 rispetto al 18–19 novembre), Glucksmann 9, Philippe 6 (−3), Attal 5, Zemmour 5. Al secondo turno Le Pen batte Mélenchon 69–31 e pareggia 50–50 con Lisnard.",
+   "fonte": "Toluna Harris Interactive (rapporto)",
+   "url": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026-1.pdf"
+  },
+  {
+   "data": "2026-12-05",
+   "tema": "Destra e centro",
+   "testo": "In una tribuna su La Tribune Dimanche 187 parlamentari di LR, Renaissance, Horizons, MoDem e Liot chiedono ad Attal, Lisnard, Philippe e Retailleau un dibattito comune davanti a loro, per evitare un secondo turno tra Le Pen e Mélenchon. Reazioni dei candidati non ancora riportate.",
+   "fonte": "La Tribune Dimanche (via Beloud) · BFMTV",
+   "url": "https://www.beloud.com/news/150980394"
+  },
+  {
+   "data": "2026-12-05",
+   "tema": "RN",
+   "testo": "Da Roma, dove domenica interviene alla festa di Fratelli d'Italia (Atreju) accanto a Meloni, Le Pen dichiara che questa sarà la sua ultima candidatura all'Eliseo, salvo vittoria; sarebbe la sua quarta corsa presidenziale.",
+   "fonte": "RTL (via Head Topics) · Ouest-France (titolo)",
+   "url": "https://fr.headtopics.com/news/sauf-si-je-gagne-marine-le-pen-annonce-qu-elle-ne-se-90485525"
+  },
+  {
+   "data": "2026-12-05",
+   "tema": "Candidature",
+   "testo": "Al mercato di Natale di Amiens Zemmour viene contestato da alcune decine di manifestanti, in gran parte liceali e studenti, con slogan e lanci di uova e oggetti; interrompe la visita e si ripara nella cattedrale.",
+   "fonte": "La Dépêche du Midi (AFP), via Head Topics",
+   "url": "https://fr.headtopics.com/news/presidentielle-2027-cible-par-des-jets-d-ufs-de-90484295"
+  },
+  {
+   "data": "2026-12-05",
+   "tema": "Sinistra",
+   "testo": "Comizio di Mélenchon ai Docks Océane di Le Havre, la città di Philippe: il candidato insoumis lancia un'«allerta elettorale» e attacca il campo macronista. Letta solo la presentazione del video di franceinfo.",
+   "fonte": "franceinfo (YouTube)",
+   "url": "https://www.youtube.com/watch?v=2PcaSitVrh4",
+   "verifica": true
+  },
   {
    "data": "2026-12-04",
    "tema": "RN",
@@ -922,43 +991,6 @@
    "fonte": "Ouest-France",
    "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-cest-un-personnage-nouveau-qui-sont-les-soutiens-de-david-lisnard-le-candidat-qui-monte-a-droite-bd046404-ea48-11f1-bb2d-c71dc7920c2a",
    "verifica": true
-  },
-  {
-   "data": "2026-11-28",
-   "tema": "Sondaggi",
-   "testo": "Nessun nuovo sondaggio di intenzioni di voto dopo l'OpinionWay per CNews del 25–26 novembre. Media Votons-2027 al 28 novembre: Le Pen 32,8, Mélenchon 17,6, Philippe 11,7, Glucksmann 11,0, Lisnard 9,3, Attal 6,2, Retailleau 5,5.",
-   "fonte": "Votons-2027 · Sondax",
-   "url": "https://votons-2027.fr/sondages"
-  },
-  {
-   "data": "2026-11-28",
-   "tema": "Sinistra",
-   "testo": "Dai titoli della diretta di franceinfo: Glucksmann sosterrebbe Hollande se questi si candidasse come soluzione di riserva; Le Pen invita i giovani del RN a non presentarsi mai come «victimes». Letti solo i titoli, data della diretta non accertata.",
-   "fonte": "franceinfo",
-   "url": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html",
-   "verifica": true
-  },
-  {
-   "data": "2026-11-27",
-   "tema": "Analisi",
-   "testo": "Una nota di Fridman e Kraus (Ifop) per la Fondation Jean-Jaurès, di area socialdemocratica, stima in un ballottaggio Le Pen–Mélenchon un'astensione del 38% degli iscritti, superiore al voto per Le Pen (36%); tra gli elettori di Philippe si asterrebbe il 65%. Dati Ifop per Franc-Tireur, 2–4 novembre, 1.834 iscritti.",
-   "fonte": "Fondation Jean-Jaurès",
-   "url": "https://www.jean-jaures.org/?p=82514"
-  },
-  {
-   "data": "2026-11-27",
-   "tema": "Destra e centro",
-   "testo": "Secondo BFMTV, la direzione LR ha deciso di non sanzionare gli otto deputati firmatari della tribuna pro-Lisnard su Paris Match; l'entourage di Retailleau esclude espulsioni per un semplice sostegno. Notizia letta solo tramite un blog che riprende BFMTV.",
-   "fonte": "BFMTV (ripreso da stephanelarue.com)",
-   "url": "https://stephanelarue.com/david-lisnard-lr-epargnerait-les-huit-deputes-qui-lont-rallie-dans-paris-match/",
-   "verifica": true
-  },
-  {
-   "data": "2026-11-27",
-   "tema": "Sondaggi",
-   "testo": "Media Votons-2027 al 27 novembre, con l'OpinionWay del 25–26: Le Pen 32,8, Mélenchon 17,6, Philippe 11,8, Glucksmann 11,0, Lisnard 9,3, Attal 6,2, Retailleau 5,5. Nessun nuovo sondaggio di intenzioni di voto dopo OpinionWay.",
-   "fonte": "Votons-2027 · Sondax",
-   "url": "https://votons-2027.fr/sondages"
   }
  ],
  "calendario": [
@@ -990,6 +1022,10 @@
   {
    "data": "2026-12-06",
    "testo": "Comizio di Glucksmann a Parigi, con la presenza annunciata di Karim Bouamrane"
+  },
+  {
+   "data": "2026-12-06",
+   "testo": "Le Pen interviene ad Atreju, la festa di Fratelli d'Italia a Roma, presentata da Giorgia Meloni; previsti incontri con Meloni e Salvini"
   },
   {
    "data": "2026-12-10",
@@ -1077,6 +1113,10 @@
  ],
  "registro": [
   {
+   "data": "2026-12-06",
+   "testo": "Aggiunto il Toluna Harris Interactive del 2–3 dic. (ipotesi 1; Lisnard 16), letto sul rapporto dell'istituto, che sostituisce in media quello del 18–19 nov.: Lisnard +1,4 punti (circa 13,3); duelli Harris aggiornati (Le Pen–Mélenchon 69–31, nuovo Le Pen–Lisnard 50–50); blocco trasferimenti sostituito con quello Toluna Harris; 5 notizie (sondaggio Toluna Harris, tribuna dei 187 parlamentari per un dibattito a destra e al centro, Le Pen sull'ultima candidatura, Zemmour contestato ad Amiens, comizio di Mélenchon a Le Havre); calendario: Le Pen ad Atreju il 6 dic.; ricerche su analisi (Montaigne, Terra Nova, Jean-Jaurès) e ingerenze (Viginum, fact-checking) senza novità datate; primi 9 invariati (Villepin 2,2 nono, Tondelier 1,9 decima); editoriale non dovuto (ultimo del 4 dic.)."
+  },
+  {
    "data": "2026-12-05",
    "testo": "5 notizie (Bardella bloccato in Guadalupa e reazioni, Philippe esclude il ritiro, Financial Times su rendimenti e Lisnard, Roussel contro il candidato unico, media Votons al 4 dic.); calendario: comizi di Mélenchon a Le Havre, in Martinica e in Guadalupa, intervista di Lisnard su France Télévisions il 10 dic.; nessun nuovo sondaggio; ricerche su analisi (Montaigne, The Conversation) e ingerenze (Viginum, fact-checking) senza novità datate; primi 9 invariati (Villepin 2,05 e Tondelier 2,04 al nono posto); editoriale non dovuto (ultimo del 4 dic.)."
   },
@@ -1151,10 +1191,6 @@
   {
    "data": "2026-11-18",
    "testo": "4 notizie (media Votons, Présitrack, dibattito TF1/LCI, Philippe e riunione Larcher); OpinionWay Présitrack corretto (8–12 nov., n=2.019); nessun nuovo sondaggio; editoriale non dovuto (ultimo del 16 nov.)."
-  },
-  {
-   "data": "2026-11-17",
-   "testo": "5 notizie (Philippe e primarie, riunione del 17 nov., pensioni Le Pen, Ucraina); campione OpinionWay 12 nov. corretto (964); nessun nuovo sondaggio; editoriale non dovuto (ultimo del 16 nov.)."
   }
  ],
  "editoriali": [
@@ -1561,90 +1597,87 @@
   ]
  },
  "trasferimenti": {
-  "fonte": "Elabe per BFMTV / La Tribune Dimanche",
-  "data": "2026-11-14",
-  "url": "https://elabe.fr/presidentielle-2027-novembre/",
+  "fonte": "Toluna Harris Interactive per M6 / RTL / L'Express",
+  "data": "2026-12-03",
+  "url": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026-1.pdf",
   "duelli": [
-   {
-    "a": "EP",
-    "b": "LP",
-    "esito": [
-     45,
-     55
-    ],
-    "righe": [
-     {
-      "da": "Elettori di Glucksmann",
-      "a": 60,
-      "b": null,
-      "nota": "il resto non è precisato"
-     },
-     {
-      "da": "Elettori di Mélenchon",
-      "a": 33,
-      "b": null,
-      "nota": "il resto non è precisato"
-     },
-     {
-      "da": "Elettori di Retailleau",
-      "testo": "divisi tra i due candidati (quote non pubblicate)"
-     },
-     {
-      "da": "Elettori di Zemmour",
-      "testo": "quasi tutti verso Le Pen"
-     }
-    ]
-   },
-   {
-    "a": "RG",
-    "b": "LP",
-    "esito": [
-     45,
-     55
-    ],
-    "righe": [
-     {
-      "da": "Elettori di Mélenchon",
-      "a": 50,
-      "b": null,
-      "nota": "il resto non è precisato"
-     },
-     {
-      "da": "Elettori del centro",
-      "a": 50,
-      "b": null,
-      "nota": "il resto non è precisato"
-     },
-     {
-      "da": "Elettori di Retailleau",
-      "testo": "più della metà verso Le Pen"
-     }
-    ]
-   },
    {
     "a": "JLM",
     "b": "LP",
     "esito": [
-     31.5,
-     68.5
+     31,
+     69
     ],
     "righe": [
      {
       "da": "Elettori di Glucksmann",
-      "a": 20,
+      "a": 29,
       "b": 10,
-      "nota": "gran parte si astiene"
+      "nota": "61% astensione, bianca o nulla"
      },
      {
-      "da": "Elettori del centro",
-      "a": 10,
-      "b": 30,
-      "nota": "gran parte si astiene"
+      "da": "Elettori di Attal",
+      "a": 16,
+      "b": 23,
+      "nota": "61% astensione, bianca o nulla"
+     },
+     {
+      "da": "Elettori di Philippe",
+      "a": 5,
+      "b": 37,
+      "nota": "58% astensione, bianca o nulla"
+     },
+     {
+      "da": "Elettori di Lisnard",
+      "a": 4,
+      "b": 61,
+      "nota": "35% astensione, bianca o nulla"
      },
      {
       "da": "Elettori di Retailleau",
-      "a": null,
-      "b": 70
+      "a": 4,
+      "b": 46,
+      "nota": "50% astensione, bianca o nulla"
+     }
+    ]
+   },
+   {
+    "a": "DL",
+    "b": "LP",
+    "esito": [
+     50,
+     50
+    ],
+    "righe": [
+     {
+      "da": "Elettori di Mélenchon",
+      "a": 27,
+      "b": 5,
+      "nota": "68% astensione, bianca o nulla"
+     },
+     {
+      "da": "Elettori di Glucksmann",
+      "a": 55,
+      "b": 5,
+      "nota": "40% astensione, bianca o nulla"
+     },
+     {
+      "da": "Elettori di Attal",
+      "a": 50,
+      "b": 15,
+      "nota": "35% astensione, bianca o nulla"
+     },
+     {
+      "da": "Elettori di Philippe",
+      "a": 56,
+      "b": 21,
+      "nota": "23% astensione, bianca o nulla"
+     },
+     {
+      "da": "Elettori di Retailleau",
+      "a": 52,
+      "b": 23,
+      "nota": "25% astensione, bianca o nulla"
      }
     ]
    }
