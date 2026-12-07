@@ -1161,7 +1161,7 @@
  "registro": [
   {
    "data": "2026-12-07",
-   "testo": "Aggiunta l'Enquête électorale Ipsos BVA–CESI per Cevipof, Jean-Jaurès, Montaigne e Le Monde (26 nov.–3 dic., 12.490 iscritti; ipotesi più frammentata, segnata incompleta), che sostituisce in media l'Ipsos del 21–22 ott.: Le Pen −1,0 punti (circa 30,8), Glucksmann +0,6 (circa 10,0); 7 notizie (Enquête électorale, dibattito accettato da Philippe, Attal e Retailleau e silenzio di Lisnard, Le Pen ad Atreju, comizio Glucksmann alla Villette, Polony e le firme, Reuters su Lisnard e rendimenti, audizioni APP del 7 dic.); calendario: audizioni APP, possibile dibattito del 12 gen., Grand Oral de la Jeunesse 15 gen., programma Glucksmann a gennaio, decisione Hollande fine gen.–inizio feb.; ricerche su analisi (Jean-Jaurès, Fondapol, Telos, Montaigne) e ingerenze (Viginum, fact-checking) senza novità datate; primi 9 invariati (Villepin 2,35 nono, Tondelier 1,8 decima)."
+   "testo": "Aggiunta l'Enquête électorale Ipsos BVA–CESI per Cevipof, Jean-Jaurès, Montaigne e Le Monde (26 nov.–3 dic., 12.490 iscritti; ipotesi più frammentata, segnata incompleta), che sostituisce in media l'Ipsos del 21–22 ott.: Le Pen −1,0 punti (circa 30,8), Glucksmann +0,6 (circa 10,0); 7 notizie (Enquête électorale, dibattito accettato da Philippe, Attal e Retailleau e silenzio di Lisnard, Le Pen ad Atreju, comizio Glucksmann alla Villette, Polony e le firme, Reuters su Lisnard e rendimenti, audizioni APP del 7 dic.); calendario: audizioni APP, possibile dibattito del 12 gen., Grand Oral de la Jeunesse 15 gen., programma Glucksmann a gennaio, decisione Hollande fine gen.–inizio feb.; ricerche su analisi (Jean-Jaurès, Fondapol, Telos, Montaigne) e ingerenze (Viginum, fact-checking) senza novità datate; nuovo editoriale («L'inchiesta Cevipof conferma Lisnard, che tace sul dibattito»); primi 9 invariati (Villepin 2,35 nono, Tondelier 1,8 decima)."
   },
   {
    "data": "2026-12-06",
@@ -1241,6 +1241,43 @@
   }
  ],
  "editoriali": [
+  {
+   "data": "2026-12-07",
+   "titolo": "L'inchiesta Cevipof conferma Lisnard, che tace sul dibattito",
+   "testo": [
+    "Domenica 6 dicembre, a poche ore di distanza, sono arrivate due notizie che riguardano lo stesso candidato. Le Monde ha pubblicato l'ottava ondata dell'Enquête électorale realizzata da Ipsos BVA per il Cevipof, la Fondation Jean-Jaurès e l'Institut Montaigne su 12.490 iscritti alle liste, e David Lisnard vi compare terzo dietro Marine Le Pen e Jean-Luc Mélenchon. Nelle stesse ore Édouard Philippe, Gabriel Attal e Bruno Retailleau accettavano di confrontarsi davanti ai parlamentari di destra e centro, forse il 12 gennaio, mentre dal sindaco di Cannes non arrivava alcuna risposta. L'avanzata nei sondaggi ha cambiato la convenienza del confronto: chi insegue ha interesse a un palco comune, chi è in testa nel proprio campo può permettersi di attendere.",
+    "L'inchiesta del Cevipof conta più di un barometro ordinario per l'ampiezza del campione, che riduce il margine d'errore sotto il punto, e per la continuità della serie, la cui ondata precedente risale a settembre. Nell'ipotesi più frammentata Le Pen ottiene il 29,5 per cento, 3,5 punti meno di tre mesi fa, Mélenchon il 17,5, Lisnard il 13,5, Raphaël Glucksmann l'11 e Philippe il 7,5, con una perdita di 6,5 punti. Secondo la lettura dell'istituto, 2,5 dei punti persi da Le Pen sono andati a Lisnard, che raccoglie consensi anche tra gli elettori del centro e della destra moderata. Quando Attal resta l'unico candidato del centro, il sindaco di Cannes sale al 17. Mélenchon è secondo in tutte e cinque le configurazioni testate.",
+    "Inserita nella media di questa pagina, la nuova rilevazione porta Le Pen intorno al 31 per cento, circa un punto in meno del giorno precedente, e lascia Mélenchon poco sopra il 17. Lisnard resta terzo con circa il 13,4, davanti a Glucksmann, che si avvicina al 10, e a Philippe, sceso sotto l'8; Retailleau e Attal sono sotto il 4. Tra il terzo e il quarto posto ci sono più di tre punti, una distanza superiore all'incertezza di una singola rilevazione ma inferiore alla dispersione tra istituti: Toluna Harris Interactive attribuisce a Lisnard il 16, Cluster17 per Politico il 10. Il suo consenso resta inoltre poco consolidato: secondo i dati citati a fine novembre in una nota di ING, solo il 46 per cento dei suoi elettori si diceva sicuro della scelta, contro l'85 di Le Pen e il 78 di Mélenchon.",
+    "La proposta dei 187 parlamentari, pubblicata da La Tribune Dimanche, prevede una serata con regole identiche per tutti, in cui ciascun candidato spieghi che cosa propone, come intende finanziarlo e come lo realizzerebbe. Philippe ha risposto su X con un breve assenso, confermando al tempo stesso il rifiuto delle primarie. Attal e Retailleau, che nelle rilevazioni oscillano tra il 3 e il 5 per cento, hanno dato la propria disponibilità. Lisnard aveva già escluso dibattiti che non servissero a selezionare un candidato unico, e il promotore dell'iniziativa, il deputato dei Républicains Antoine Vermorel, riferisce di non aver ricevuto risposta dal suo staff. È plausibile che il silenzio rifletta un calcolo elementare: un confronto a quattro offrirebbe agli altri tre l'occasione di ridurre il distacco, mentre la campagna di Lisnard si è finora affidata agli appoggi degli eletti locali e alla promessa di un programma dettagliato a gennaio.",
+    "Nella stessa domenica gli altri candidati hanno lavorato sul proprio campo. A Parigi Glucksmann ha tenuto alla Villette il primo grande comizio della campagna, con il primo segretario socialista Olivier Faure e il sindaco della capitale Emmanuel Grégoire, attorno a misure già annunciate dallo staff come l'imposta sulle grandi eredità e un contributo straordinario sui patrimoni oltre i cento milioni. A Roma, ospite di Fratelli d'Italia, Le Pen ha proposto un'intesa tra Italia, Francia e Spagna per correggere l'indirizzo dell'Unione, dopo un incontro riservato con Giorgia Meloni e un pranzo con Matteo Salvini. Il calendario dei prossimi giorni è già fissato. Il 10 dicembre Lisnard sarà intervistato in prima serata su France Télévisions e tra il 10 e il 13 gli iscritti degli Ecologisti votano l'accordo con La France insoumise che, se approvato, chiuderebbe la candidatura di Marine Tondelier."
+   ],
+   "fonti": [
+    [
+     "Ipsos – Enquête électorale, dicembre 2026",
+     "https://www.ipsos.com/fr-fr/presidentielle-2027-intentions-de-vote-enquete-electorale-decembre-2026"
+    ],
+    [
+     "AFP via Arab News – Lisnard terzo nell'inchiesta Ipsos",
+     "https://www.arabnews.fr/france/pr%C3%A9sidentielle-derri%C3%A8re-le-pen-et-m%C3%A9lenchon-lisnard-simpose-en-3e-homme-selon-un-sondage-ipsos-bva-3000821"
+    ],
+    [
+     "AFP via Boulevard Voltaire – Il dibattito e il silenzio di Lisnard",
+     "https://www.bvoltaire.fr/attal-philippe-et-retailleau-daccord-pour-un-debat-lisnard-na-pas-encore-repondu/"
+    ],
+    [
+     "Yahoo Actualités – La risposta di Philippe",
+     "https://fr.news.yahoo.com/plaisir-edouard-philippe-repond-favorablement-095806148.html"
+    ],
+    [
+     "Euronews – Il comizio di Glucksmann",
+     "https://fr.euronews.com/2026/12/06/presidentielle-2027-raphael-glucksmann-joue-gros-pour-son-premier-grand-meeting"
+    ],
+    [
+     "Euronews – Le Pen ad Atreju",
+     "https://www.euronews.com/2026/12/06/le-pen-attacks-technocratic-eu-and-promotes-italy-france-and-spain-alliance"
+    ]
+   ]
+  },
   {
    "data": "2026-12-04",
    "titolo": "Lisnard misurato dai mercati prima che dalle primarie",
