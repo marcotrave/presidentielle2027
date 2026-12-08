@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-07",
- "aggiornato_ora": "06:36",
+ "aggiornato": "2026-12-08",
+ "aggiornato_ora": "06:34",
  "metodo": {
   "finestra_giorni": 45,
   "emivita_giorni": 14,
@@ -800,6 +800,49 @@
  ],
  "notizie": [
   {
+   "data": "2026-12-07",
+   "tema": "Destra e centro",
+   "testo": "Philippe, Attal e Retailleau hanno accettato il dibattito davanti ai parlamentari, indicato per il 12 gennaio; Lisnard non ha ancora risposto e lega ogni confronto a una selezione preliminare, che Philippe rifiuta. Nel gruppo LR del Senato i sostenitori di Lisnard e di Retailleau discutono di un ticket tra i due, a condizione di un confronto prima.",
+   "fonte": "Public Sénat",
+   "url": "https://www.publicsenat.fr/actualites/politique/debat-entre-les-candidats-de-la-droite-et-du-centre-vers-un-ticket-lisnard-retailleau"
+  },
+  {
+   "data": "2026-12-07",
+   "tema": "Programmi",
+   "testo": "Al grand oral dell'Association de la presse présidentielle sulla libertà d'informare (Lisnard assente), Le Pen propone sanzioni penali per la pubblicazione di atti coperti da segreto istruttorio sul modello britannico e un audiovisivo pubblico ridotto; Zemmour la privatizzazione totale del servizio pubblico e la soppressione dell'Arcom; Mélenchon lo smantellamento di alcuni grandi gruppi di stampa e un consiglio deontologico con poteri effettivi. Philippe, Attal, Glucksmann e Villepin promettono conferenze stampa regolari all'Eliseo.",
+   "fonte": "Public Sénat",
+   "url": "https://www.publicsenat.fr/actualites/politique/en-direct-suivez-le-grand-oral-des-candidats-a-la-presidentielle-sur-la-liberte-dinformer"
+  },
+  {
+   "data": "2026-12-07",
+   "tema": "Sinistra",
+   "testo": "Al comizio della Villette Glucksmann ha descritto un eventuale secondo turno Le Pen–Mélenchon come «fureur contre fureur», fino a «Poutine contre Poutine», pur indicando Le Pen come minaccia principale. Panot, Vannier e Bompard (LFI) accusano un doppio senso con «Führer» e una banalizzazione dell'estrema destra.",
+   "fonte": "Yahoo Actualités",
+   "url": "https://fr.news.yahoo.com/sport/fureur-contre-fureur-comparaison-abjecte-093538764.html"
+  },
+  {
+   "data": "2026-12-07",
+   "tema": "Visto dall'estero",
+   "testo": "The Irish Times (Naomi O'Leary) presenta Lisnard come il candidato che ridisegna la corsa: dal 2% dell'estate al secondo o terzo posto, con un programma di tagli alla spesa per 200 miliardi in cinque anni non ancora quantificato per intero. Un economista di ING citato nell'articolo giudica il suo consenso meno solido di quello di Le Pen e Mélenchon.",
+   "fonte": "The Irish Times",
+   "url": "https://www.irishtimes.com/world/europe/2026/12/07/a-surprise-contender-is-reshaping-frances-presidential-race/"
+  },
+  {
+   "data": "2026-12-07",
+   "tema": "RN",
+   "testo": "Zelensky si dice inquieto per una possibile vittoria di Le Pen; Bardella replica che il RN ha sempre condannato la violazione della sovranità territoriale ucraina da parte della Russia. Letti solo i titoli delle dirette di franceinfo e Ouest-France.",
+   "fonte": "franceinfo · Ouest-France",
+   "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html",
+   "verifica": true
+  },
+  {
+   "data": "2026-12-07",
+   "tema": "Contesto",
+   "testo": "Mattinata di audizioni dell'Association de la presse présidentielle trasmessa da LCP e Public Sénat: otto candidati (Philippe, Villepin, Attal, Glucksmann, Zemmour, Retailleau, Le Pen, Mélenchon), venti minuti ciascuno su rapporti con la stampa e libertà d'informazione, dopo un barometro Ifop sul tema. Lisnard non figura nell'elenco. Il Grand Oral de la Jeunesse è rinviato al 15 gennaio.",
+   "fonte": "Public Sénat",
+   "url": "https://pro.publicsenat.fr/actualites/presidentielle-2027-une-matinee-de-debats-avec-les-candidats-et-l-app-lundi-7-decembre-en-direct-sur-les-chaines-parlementaires-1156e-02e48.html"
+  },
+  {
    "data": "2026-12-06",
    "tema": "Sondaggi",
    "testo": "Ottava ondata dell'Enquête électorale Ipsos BVA–CESI per Cevipof, Fondation Jean-Jaurès, Institut Montaigne e Le Monde (26 novembre–3 dicembre, 12.490 iscritti), cinque ipotesi. In quella più frammentata: Le Pen 29,5, Mélenchon 17,5, Lisnard 13,5, Glucksmann 11, Philippe 7,5 (−6,5 da settembre), Retailleau, Zemmour e Attal 3. Mélenchon è secondo in tutte le ipotesi; Lisnard sale al 17 quando Attal è l'unico candidato del centro.",
@@ -842,13 +885,6 @@
    "testo": "Reuters presenta Lisnard come conservatore liberista in crescita di 4–7 punti in due settimane nel barometro Toluna Harris Interactive e ricorda che un sondaggio della settimana precedente sulla sua avanzata aveva fatto scendere di oltre 12 punti base il rendimento del decennale francese.",
    "fonte": "Reuters (Internazionale)",
    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/06/free-market-lisnard-gains-in-french-presidential-race-le-pen-still-ahead-poll-shows"
-  },
-  {
-   "data": "2026-12-07",
-   "tema": "Contesto",
-   "testo": "Mattinata di audizioni dell'Association de la presse présidentielle trasmessa da LCP e Public Sénat: otto candidati (Philippe, Villepin, Attal, Glucksmann, Zemmour, Retailleau, Le Pen, Mélenchon), venti minuti ciascuno su rapporti con la stampa e libertà d'informazione, dopo un barometro Ifop sul tema. Lisnard non figura nell'elenco. Il Grand Oral de la Jeunesse è rinviato al 15 gennaio.",
-   "fonte": "Public Sénat",
-   "url": "https://pro.publicsenat.fr/actualites/presidentielle-2027-une-matinee-de-debats-avec-les-candidats-et-l-app-lundi-7-decembre-en-direct-sur-les-chaines-parlementaires-1156e-02e48.html"
   },
   {
    "data": "2026-12-05",
@@ -978,44 +1014,6 @@
    "testo": "Nuovo Ifop-Fiducial per LCI, Le Figaro e Sud Radio (27–30 novembre, 1.694 iscritti): nell'ipotesi principale Le Pen 34, Mélenchon 17, Lisnard 15, Glucksmann e Philippe 8, Attal e Retailleau 3. È il valore più alto di Lisnard nella serie raccolta in questa pagina.",
    "fonte": "Sondax · Entrevue",
    "url": "https://entrevue.fr/politique/presidentielle-2027-pour-la-premiere-fois-un-sondage-le-donne-david-lisnard/"
-  },
-  {
-   "data": "2026-12-02",
-   "tema": "Sondaggi",
-   "testo": "Nello stesso Ifop, con Lisnard candidato unico di destra e centro, Le Pen 34, Lisnard 22, Mélenchon 20; al secondo turno Le Pen 53–47 su Lisnard, 57–43 su Philippe, 68–32 su Mélenchon. È il margine più stretto finora misurato contro Le Pen in un duello Ifop.",
-   "fonte": "Entrevue (dati Ifop)",
-   "url": "https://entrevue.fr/politique/presidentielle-2027-pour-la-premiere-fois-un-sondage-le-donne-david-lisnard/",
-   "verifica": true
-  },
-  {
-   "data": "2026-12-02",
-   "tema": "Sondaggi",
-   "testo": "Nuovo Cluster17 (24–26 novembre, attribuito a Politico da Votons-2027): Le Pen 28,5, Mélenchon 20, Lisnard 10, Glucksmann 9, Philippe 8, Retailleau 5, Villepin 3, Attal 2,5. È il valore più basso di Le Pen nella serie raccolta in questa pagina; campione discordante tra le fonti (1.640 o 1.534).",
-   "fonte": "Sondax · Votons-2027",
-   "url": "https://sondax.fr/sondages.html",
-   "verifica": true
-  },
-  {
-   "data": "2026-12-02",
-   "tema": "Sondaggi",
-   "testo": "Media Votons-2027 al 1° dicembre, con il Cluster17: Le Pen 32,3, Mélenchon 18,0, Philippe 11,1, Glucksmann 10,6, Lisnard 9,7, Attal 5,6, Retailleau 5,4.",
-   "fonte": "Votons-2027",
-   "url": "https://votons-2027.fr/sondages"
-  },
-  {
-   "data": "2026-12-01",
-   "tema": "Candidature",
-   "testo": "Secondo lesfrancais.press, la campagna di Teddy Riner perde collaboratori e disporrebbe di circa cento promesse di firma sulle 500 necessarie; la sua media è intorno al 3%. Lisnard annuncia un comizio a Lione il 13 dicembre.",
-   "fonte": "lesfrancais.press",
-   "url": "https://lesfrancais.press/sondages-presidentielle-2027-moyenne-lisnard-riner-francais-etranger/",
-   "verifica": true
-  },
-  {
-   "data": "2026-12-01",
-   "tema": "Programmi",
-   "testo": "Il testo dell'accordo Ecologisti–LFI, di tredici pagine, assegna agli Ecologisti 95 circoscrizioni alle prossime legislative, prevede un loro possibile ingresso nel governo e ribadisce l'intangibilità dei confini ucraini, attribuendo la destabilizzazione all'aggressione russa. Resta aperta la distanza sull'Europa, federalista per i Verdi.",
-   "fonte": "RFI · 20 Minutes/AFP (via Yahoo)",
-   "url": "https://fr.news.yahoo.com/sport/pr%C3%A9sidentielle-2027-l%C3%A9gislatives-ukraine-qu-024844079.html"
   }
  ],
  "calendario": [
@@ -1160,6 +1158,10 @@
  ],
  "registro": [
   {
+   "data": "2026-12-08",
+   "testo": "5 notizie (dibattito del 12 gen. e ipotesi di ticket Lisnard–Retailleau al Senato, proposte dei candidati al grand oral APP sulla stampa, polemica LFI sul «fureur contre fureur» di Glucksmann, Irish Times su Lisnard, Zelensky su Le Pen e replica di Bardella, da verificare); nessun nuovo sondaggio (Sondax, Votons-2027, France-Vote e Wikipedia fermi al 3 dic.); media invariata (Le Pen 30,8, Mélenchon 17,5, Lisnard 13,4, Glucksmann 10,0, Philippe 7,8; scarti da Votons-2027 sotto i 3 punti); ricerche su analisi (Montaigne, Jean-Jaurès, The Conversation, iFRAP) e ingerenze (Viginum, fact-checking) senza novità datate; primi 9 invariati (Villepin 2,35 nono, Tondelier 1,84 decima); editoriale non dovuto (ultimo del 7 dic.)."
+  },
+  {
    "data": "2026-12-07",
    "testo": "Aggiunta l'Enquête électorale Ipsos BVA–CESI per Cevipof, Jean-Jaurès, Montaigne e Le Monde (26 nov.–3 dic., 12.490 iscritti; ipotesi più frammentata, segnata incompleta), che sostituisce in media l'Ipsos del 21–22 ott.: Le Pen −1,0 punti (circa 30,8), Glucksmann +0,6 (circa 10,0); 7 notizie (Enquête électorale, dibattito accettato da Philippe, Attal e Retailleau e silenzio di Lisnard, Le Pen ad Atreju, comizio Glucksmann alla Villette, Polony e le firme, Reuters su Lisnard e rendimenti, audizioni APP del 7 dic.); calendario: audizioni APP, possibile dibattito del 12 gen., Grand Oral de la Jeunesse 15 gen., programma Glucksmann a gennaio, decisione Hollande fine gen.–inizio feb.; ricerche su analisi (Jean-Jaurès, Fondapol, Telos, Montaigne) e ingerenze (Viginum, fact-checking) senza novità datate; nuovo editoriale («L'inchiesta Cevipof conferma Lisnard, che tace sul dibattito»); primi 9 invariati (Villepin 2,35 nono, Tondelier 1,8 decima)."
   },
@@ -1234,10 +1236,6 @@
   {
    "data": "2026-11-20",
    "testo": "Esecuzione straordinaria serale: nessuna novità rilevante oltre il passaggio precedente (ricerche su ingerenze e destra-centro senza notizie datate di oggi)."
-  },
-  {
-   "data": "2026-11-19",
-   "testo": "8 notizie (primarie a destra senza Philippe, pensioni e Ucraina RN, dibattito LCI, Mélenchon e imprenditori, Lisnard all'AMF, media Votons); calendario: primarie a gennaio, congresso AMF; nessun nuovo sondaggio; nuovo editoriale."
   }
  ],
  "editoriali": [
