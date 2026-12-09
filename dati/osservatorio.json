@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-09",
  "aggiornato_ora": "06:34",
  "metodo": {
   "finestra_giorni": 45,
@@ -680,6 +680,31 @@
    "fonte": "Ipsos · AFP (Arab News, Blick, L'essentiel)",
    "url": "https://www.ipsos.com/fr-fr/presidentielle-2027-intentions-de-vote-enquete-electorale-decembre-2026",
    "nota": "Valori dei principali dalla pagina Ipsos e dalle riprese AFP; Roussel e Dupont-Aignan al 2 secondo l'AFP senza indicazione dell'ipotesi; Tondelier tra 2,5 e 3, Riner tra 1,5 e 3 secondo le ipotesi, Arthaud, Asselineau e Polony non letti: per questo lo scenario è segnato incompleto. Nelle altre ipotesi Le Pen fino a 34, Lisnard 15,5 (senza Retailleau e Attal) e 17 (con Attal unico candidato del centro). Margine d'errore 0,2–0,9 punti. Notice e rapporto completo non letti."
+  },
+  {
+   "istituto": "Odoxa",
+   "committente": "Presse régionale / Public Sénat / Le Nouvel Obs",
+   "inizio": "2026-12-02",
+   "fine": "2026-12-03",
+   "n": 1302,
+   "scenario": "Con Philippe e Lisnard (Attal e Retailleau non testati)",
+   "completo": false,
+   "valori": {
+    "LP": 30.5,
+    "JLM": 19.5,
+    "DL": 17.5,
+    "RG": 11.5,
+    "EP": 9,
+    "EZ": 3.5,
+    "BR": 3,
+    "MT": 2,
+    "NDA": 2,
+    "FR": 1,
+    "NA": 0.5
+   },
+   "fonte": "Var Actu · Public Sénat · Sondax",
+   "url": "https://www.varactu.fr/presidentielle-2027-david-lisnard-au-second-tour-a-53-face-a-marine-le-pen-selon-odoxa/",
+   "nota": "Ipotesi principale tra le tre testate, senza Attal e Retailleau (perciò segnata incompleta). Con Lisnard unico candidato di destra e centro: Le Pen 31,5, Mélenchon 21, Lisnard 20, Glucksmann 14. Con Philippe unico: Le Pen 37, Mélenchon 21, Philippe 15,5, Glucksmann 13. Valori letti sulla tabella pubblicata da Var Actu (stampa regionale committente), coerenti con Sondax e Blick; notice della Commission des sondages non consultata."
   }
  ],
  "duelli": [
@@ -687,6 +712,12 @@
    "a": "LP",
    "b": "JLM",
    "rilevazioni": [
+    {
+     "istituto": "Odoxa",
+     "fine": "2026-12-03",
+     "a": 64,
+     "b": 36
+    },
     {
      "istituto": "Ifop",
      "fine": "2026-11-30",
@@ -717,6 +748,12 @@
    "a": "LP",
    "b": "RG",
    "rilevazioni": [
+    {
+     "istituto": "Odoxa",
+     "fine": "2026-12-03",
+     "a": 54,
+     "b": 46
+    },
     {
      "istituto": "Ifop",
      "fine": "2026-11-30",
@@ -754,6 +791,12 @@
    "b": "EP",
    "rilevazioni": [
     {
+     "istituto": "Odoxa",
+     "fine": "2026-12-03",
+     "a": 53.5,
+     "b": 46.5
+    },
+    {
      "istituto": "Ifop",
      "fine": "2026-11-30",
      "a": 57,
@@ -784,6 +827,12 @@
    "b": "DL",
    "rilevazioni": [
     {
+     "istituto": "Odoxa",
+     "fine": "2026-12-03",
+     "a": 47,
+     "b": 53
+    },
+    {
      "istituto": "Ifop",
      "fine": "2026-11-30",
      "a": 53,
@@ -799,6 +848,41 @@
   }
  ],
  "notizie": [
+  {
+   "data": "2026-12-08",
+   "tema": "Sondaggi",
+   "testo": "Odoxa per la stampa regionale, Public Sénat e Le Nouvel Obs (2–3 dicembre, 1.302 intervistati): nell'ipotesi con Philippe e Lisnard, senza Attal e Retailleau, Le Pen 30,5, Mélenchon 19,5, Lisnard 17,5, Glucksmann 11,5, Philippe 9 (17 in ottobre). Al secondo turno Lisnard batterebbe Le Pen 53–47, primo sondaggio dal marzo scorso a dare la candidata del RN sconfitta; Le Pen vincerebbe contro Philippe (53,5), Glucksmann (54) e Mélenchon (64).",
+   "fonte": "Euronews · Var Actu · Public Sénat",
+   "url": "https://www.euronews.com/2026/12/08/david-lisnard-would-beat-marine-le-pen-in-2027-second-round-odoxa-poll-suggests"
+  },
+  {
+   "data": "2026-12-08",
+   "tema": "Destra e centro",
+   "testo": "Nello stesso sondaggio Odoxa il 69% dei simpatizzanti di destra e centro giudica Lisnard un buon candidato, contro il 53% per Philippe e il 51% per Retailleau; l'87% di loro chiede un candidato unico al primo turno. Per il presidente di Odoxa, Gaël Sliman, il secondo posto è conteso tra Mélenchon e Lisnard.",
+   "fonte": "Public Sénat",
+   "url": "https://www.publicsenat.fr/actualites/politique/sondage-la-fusee-lisnard-bouscule-le-jeu-a-droite-et-fait-chuter-edouard-philippe"
+  },
+  {
+   "data": "2026-12-08",
+   "tema": "Analisi",
+   "testo": "L'Institut Montaigne (liberale, vicino al mondo d'impresa) legge l'ottava ondata dell'Enquête électorale: il 63% preferisce un leader disposto al compromesso (53% a settembre), il 70% giudica eccessive le posizioni radicali nella vita politica e il 62% approva le primarie di destra e centro.",
+   "fonte": "Institut Montaigne",
+   "url": "https://www.institutmontaigne.org/publications/presidentielle-2027-le-compromis-regagne-du-terrain"
+  },
+  {
+   "data": "2026-12-07",
+   "tema": "Destra e centro",
+   "testo": "Dopo l'ascesa nei sondaggi, Lisnard è attaccato da più parti (AFP): Mélenchon parla di un tandem Le Pen–Lisnard, Villepin di una «bolla», Bayrou avverte contro l'ultraliberismo, Retailleau esclude di privatizzare la Sécurité sociale, Faure difende le conquiste sociali; Le Pen ricorda che i sondaggi alti di Zemmour nel 2021 non hanno retto.",
+   "fonte": "AFP (La DH)",
+   "url": "https://www.dhnet.be/dernieres-depeches/2026/12/07/presidentielle-haro-sur-le-liberal-lisnard-propulse-troisieme-homme-BRK2DJKEHVCZNISKRXESNLLZ74/"
+  },
+  {
+   "data": "2026-12-07",
+   "tema": "Analisi",
+   "testo": "Le Grand Continent (rivista europeista del Groupe d'études géopolitiques) e BLUE pubblicano un modello di 20.000 simulazioni basato sui sondaggi e sugli errori storici dal 1965: Le Pen al secondo turno nel 98% dei casi e vincente nel 73%; Mélenchon qualificato nel 55%, Lisnard nel 26% (vittoria nel 17%).",
+   "fonte": "Le Grand Continent",
+   "url": "https://legrandcontinent.eu/fr/2026/12/07/marine-le-pen-a-73-de-chances-de-remporter-lelection-presidentielle-de-2027/"
+  },
   {
    "data": "2026-12-07",
    "tema": "Destra e centro",
@@ -979,41 +1063,6 @@
    "testo": "A Salon-de-Provence una trentina di sindaci dei Bouches-du-Rhône, con il sindaco Nicolas Isnard, ufficializza il sostegno a Lisnard. Il candidato annuncia un programma dettagliato da gennaio e un piano per i primi 200 giorni ispirato al piano Rueff del 1958.",
    "fonte": "Maritima",
    "url": "https://maritima.fr/actualites/politique/salon-de-provence/17238/presidentielle-2027-a-salon-de-provence-une-trentaine-de-maires-des-bouches-du-rhone-soutiennent-david-lisnard"
-  },
-  {
-   "data": "2026-12-03",
-   "tema": "Contesto",
-   "testo": "Lo spread tra titoli decennali francesi e tedeschi scende in apertura a 124,3 punti base, minimo da due mesi, poi risale verso 129 (in ottobre era a 178). Gli strategist di ING collegano il movimento anche alla crescita di Lisnard nei sondaggi; un'economista della stessa banca nota che il suo piano di tagli non indica dove cadrebbero i risparmi.",
-   "fonte": "Euronews · ING Think",
-   "url": "https://www.euronews.com/2026/12/03/french-bonds-rally-as-pro-business-david-lisnard-gains-in-presidential-polls"
-  },
-  {
-   "data": "2026-12-03",
-   "tema": "RN",
-   "testo": "Gli avvocati di vittime e familiari dell'attentato del 23 ottobre a Trappes, in cui il sospettato ha ammesso di aver scelto le vittime per origine e religione, chiedono al RN di non partecipare all'omaggio nazionale del 4 dicembre agli Invalides. Edwige Diaz conferma su TF1 la presenza del partito.",
-   "fonte": "Entrevue (da Le Monde)",
-   "url": "https://entrevue.fr/politique/hommage-aux-victimes-de-trappes-des-familles-demandent-au-rn-de-ne-pas-venir/"
-  },
-  {
-   "data": "2026-12-03",
-   "tema": "Sondaggi",
-   "testo": "Media Votons-2027 al 2 dicembre, con l'Ifop: Le Pen 32,5, Mélenchon 17,8, Philippe 10,7, Lisnard e Glucksmann 10,3, Attal 5,2, Retailleau 5,1. Sondax, su dodici sondaggi, dà Lisnard terzo con 12,2.",
-   "fonte": "Votons-2027 · Sondax",
-   "url": "https://votons-2027.fr/sondages"
-  },
-  {
-   "data": "2026-12-02",
-   "tema": "Destra e centro",
-   "testo": "A margine di un incontro di France Industrie Attal dichiara le primarie bloccate dal rifiuto di Philippe e gli chiede di proporre un'altra modalità di scelta del candidato unico; indica Natale come termine per decidere.",
-   "fonte": "BFMTV (via Yahoo Actualités)",
-   "url": "https://fr.news.yahoo.com/primaire-bloqu%C3%A9e-gabriel-attal-appelle-153525510.html"
-  },
-  {
-   "data": "2026-12-02",
-   "tema": "Sondaggi",
-   "testo": "Nuovo Ifop-Fiducial per LCI, Le Figaro e Sud Radio (27–30 novembre, 1.694 iscritti): nell'ipotesi principale Le Pen 34, Mélenchon 17, Lisnard 15, Glucksmann e Philippe 8, Attal e Retailleau 3. È il valore più alto di Lisnard nella serie raccolta in questa pagina.",
-   "fonte": "Sondax · Entrevue",
-   "url": "https://entrevue.fr/politique/presidentielle-2027-pour-la-premiere-fois-un-sondage-le-donne-david-lisnard/"
   }
  ],
  "calendario": [
@@ -1056,7 +1105,7 @@
   },
   {
    "data": "2026-12-10",
-   "testo": "Lisnard intervistato da Caroline Roux su France Télévisions, in prima serata"
+   "testo": "Lisnard ospite di «L'Heure de vérité» di Caroline Roux su France 2, ore 20:40"
   },
   {
    "data": "2026-12-13",
@@ -1158,6 +1207,10 @@
  ],
  "registro": [
   {
+   "data": "2026-12-09",
+   "testo": "Aggiunto il sondaggio Odoxa per stampa regionale, Public Sénat e Le Nouvel Obs (2–3 dic., 1.302 intervistati; ipotesi principale senza Attal e Retailleau, segnata incompleta), letto sulla tabella di Var Actu e confrontato con Sondax e Blick: nuovo istituto in media, movimenti sotto il punto (Lisnard +0,5 a circa 13,9, Mélenchon +0,2 a 17,8, Le Pen 30,8); duelli Odoxa aggiunti (Le Pen–Lisnard 47–53, Le Pen–Mélenchon 64–36, Le Pen–Philippe 53,5–46,5, Le Pen–Glucksmann 54–46); 5 notizie (Odoxa e secondo turno, gradimento di Lisnard a destra e al centro, attacchi dei rivali a Lisnard, modello Le Grand Continent–BLUE, nota Institut Montaigne sul compromesso); calendario: Lisnard a «L'Heure de vérité» il 10 dic. alle 20:40; ingerenze (Viginum, fact-checking) senza novità datate; scarti da Sondax e Votons-2027 sotto i 3 punti; primi 9 invariati (Villepin 2,35 nono, Tondelier 1,87 decima); editoriale non dovuto (ultimo del 7 dic.); Wikipedia FR non raggiungibile."
+  },
+  {
    "data": "2026-12-08",
    "testo": "5 notizie (dibattito del 12 gen. e ipotesi di ticket Lisnard–Retailleau al Senato, proposte dei candidati al grand oral APP sulla stampa, polemica LFI sul «fureur contre fureur» di Glucksmann, Irish Times su Lisnard, Zelensky su Le Pen e replica di Bardella, da verificare); nessun nuovo sondaggio (Sondax, Votons-2027, France-Vote e Wikipedia fermi al 3 dic.); media invariata (Le Pen 30,8, Mélenchon 17,5, Lisnard 13,4, Glucksmann 10,0, Philippe 7,8; scarti da Votons-2027 sotto i 3 punti); ricerche su analisi (Montaigne, Jean-Jaurès, The Conversation, iFRAP) e ingerenze (Viginum, fact-checking) senza novità datate; primi 9 invariati (Villepin 2,35 nono, Tondelier 1,84 decima); editoriale non dovuto (ultimo del 7 dic.)."
   },
@@ -1232,10 +1285,6 @@
   {
    "data": "2026-11-20",
    "testo": "Secondo passaggio: aggiunti Ifop 13–16 nov. e YouGov 12–17 nov. (da Sondax); 4 notizie (Ifop Sud Radio candidature uniche, medie esterne, Fondation Jean-Jaurès); editoriale non dovuto."
-  },
-  {
-   "data": "2026-11-20",
-   "testo": "Esecuzione straordinaria serale: nessuna novità rilevante oltre il passaggio precedente (ricerche su ingerenze e destra-centro senza notizie datate di oggi)."
   }
  ],
  "editoriali": [
