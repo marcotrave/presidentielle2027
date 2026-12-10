@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-09",
- "aggiornato_ora": "06:34",
+ "aggiornato": "2026-12-10",
+ "aggiornato_ora": "06:35",
  "metodo": {
   "finestra_giorni": 45,
   "emivita_giorni": 14,
@@ -849,6 +849,48 @@
  ],
  "notizie": [
   {
+   "data": "2026-12-09",
+   "tema": "Contesto",
+   "testo": "Il Consiglio dei ministri approva un decreto che modifica le regole applicative dell'elezione presidenziale: dal 1° gennaio 2027 gli eletti potranno inviare al Conseil constitutionnel le firme di presentazione anche per via elettronica, con autenticazione FranceConnect+, oltre che per posta; le schede dei candidati non saranno più spedite a domicilio e le deleghe di voto andranno registrate entro la mezzanotte del venerdì precedente. Il decreto non fissa le date del voto, che spettano al decreto di convocazione.",
+   "fonte": "Élysée (resoconto del Consiglio dei ministri)",
+   "url": "https://www.elysee.fr/emmanuel-macron/2026/12/09/compte-rendu-du-conseil-des-ministres-du-9-decembre-2026"
+  },
+  {
+   "data": "2026-12-09",
+   "tema": "Ingerenze",
+   "testo": "Un rapporto di NewsGuard, società statunitense privata di monitoraggio della disinformazione, conta circa 230 contenuti falsi in cinque mesi contro Glucksmann, Philippe e Attal, per il 93% riconducibili allo schema «Matriochka», e li attribuisce a campagne russe; Viginum giudica la cifra «coerente», senza un'attribuzione propria del rapporto. Il 4 dicembre il responsabile di Viginum, Marc-Antoine Brillant, aveva indicato circa 150 operazioni straniere rilevate dall'estate, con la Russia come attore più aggressivo (LCP).",
+   "fonte": "Euronews · LCP",
+   "url": "https://fr.euronews.com/2026/12/09/presidentielle-2027-trois-candidats-ont-ete-massivement-cibles-par-la-desinformation-russe"
+  },
+  {
+   "data": "2026-12-09",
+   "tema": "Programmi",
+   "testo": "Esce da JC Lattès «Le Pari de la vérité», libro-programma di Philippe (192 pagine, 9,90 euro), costruito sul ristabilimento dell'ordine nelle strade e nei conti pubblici e scritto in poche settimane come strumento di campagna. Secondo CNews (gruppo Bolloré), di cui si è letto solo il titolo, il 10 dicembre il candidato è atteso a Berlino.",
+   "fonte": "Sud Radio · CNews",
+   "url": "https://www.sudradio.fr/sud-radio/presidentielle-2027-edouard-philippe-mise-t-il-sur-son-livre-programme-pour-relancer-sa-campagne"
+  },
+  {
+   "data": "2026-12-09",
+   "tema": "Destra e centro",
+   "testo": "Nel podcast «Legend» di Guillaume Pley (AFP) Lisnard sostiene che un secondo turno Le Pen–Mélenchon fosse dato per acquisito da una ristretta cerchia politica e che la sua candidatura lo abbia rimesso in discussione; cita il sondaggio Odoxa che lo dà vincente su Le Pen. Per l'8 dicembre era prevista una riunione a porte chiuse con il suo circolo di una trentina di parlamentari e con senatori LR e centristi ancora indecisi, alcuni dei quali attendono un segnale di Retailleau (Public Sénat).",
+   "fonte": "AFP (Orange Actualités) · Public Sénat",
+   "url": "https://actu.orange.fr/politique/presidentielle-lisnard-promet-de-quot-continuer-a-deranger-quot-le-microcosme-politique-CNT000002ufzgl.html"
+  },
+  {
+   "data": "2026-12-08",
+   "tema": "RN",
+   "testo": "Dopo il ricorso del governo Lecornu all'articolo 49.3 sul bilancio della sicurezza sociale, Le Pen chiede di ripristinare integralmente l'abbattimento fiscale del 10% sulle pensioni, il cui tetto la legge di bilancio 2027 ridurrebbe da 4.439 a 1.000 euro; il RN presenterà un emendamento. Le Pen attacca anche LR e i sostenitori di Lisnard, favorevoli alla soppressione dell'abbattimento, che a suo giudizio costerebbe 6–8 miliardi ai pensionati. Il governo ha bisogno del RN per evitare la censura.",
+   "fonte": "LCP",
+   "url": "https://lcp.fr/actualites/budget-2027-apres-le-recours-au-493-marine-le-pen-met-la-pression-sur-le-gouvernement-au"
+  },
+  {
+   "data": "2026-12-08",
+   "tema": "Visto dall'estero",
+   "testo": "La banca olandese ING segnala che lo spread decennale tra titoli francesi e tedeschi si è ristretto a 125 punti base, il minimo da fine settembre, e lo attribuisce soprattutto alla revisione dei rischi legati alla presidenziale dopo l'ascesa di Lisnard; sui mercati delle scommesse Le Pen e Lisnard sono quasi appaiati (38% e 37%). Il 9 dicembre CNBC, di cui si è letto solo il titolo, registra un ritorno di tensioni sui titoli francesi legato al dibattito sul bilancio.",
+   "fonte": "ING Think · CNBC",
+   "url": "https://think.ing.com/articles/rates-spark-france-shines-as-broader-sentiment-remains-jittery"
+  },
+  {
    "data": "2026-12-08",
    "tema": "Sondaggi",
    "testo": "Odoxa per la stampa regionale, Public Sénat e Le Nouvel Obs (2–3 dicembre, 1.302 intervistati): nell'ipotesi con Philippe e Lisnard, senza Attal e Retailleau, Le Pen 30,5, Mélenchon 19,5, Lisnard 17,5, Glucksmann 11,5, Philippe 9 (17 in ottobre). Al secondo turno Lisnard batterebbe Le Pen 53–47, primo sondaggio dal marzo scorso a dare la candidata del RN sconfitta; Le Pen vincerebbe contro Philippe (53,5), Glucksmann (54) e Mélenchon (64).",
@@ -1020,49 +1062,6 @@
    "fonte": "ICI · franceinfo",
    "url": "https://www.ici.fr/corse/corse-du-sud-2a/ajaccio/presidentielle-malgre-la-percee-de-david-lisnard-edouard-philippe-ecarte-sur-ici-l-hypothese-d-un-retrait-9297136",
    "verifica": true
-  },
-  {
-   "data": "2026-12-04",
-   "tema": "Visto dall'estero",
-   "testo": "Il Financial Times, ripreso da Oninvest, collega il calo del rendimento decennale francese (4,56% giovedì, minimo da settembre, contro il 5,14% di ottobre) alla crescita di Lisnard: per gestori di Aberdeen e RBC BlueBay si riduce la probabilità di un ballottaggio tra Le Pen e Mélenchon. ING osserva che il programma di Lisnard non ha ancora stime di costo.",
-   "fonte": "Oninvest (da Financial Times)",
-   "url": "https://en.oninvest.com/article/french-sovereigns-rally-as-cannes-mayor-lisnard-gains-ground-in-presidential-race"
-  },
-  {
-   "data": "2026-12-04",
-   "tema": "Sinistra",
-   "testo": "Roussel difende la candidatura comunista contro la logica del candidato unico della sinistra, che a suo giudizio non basta per vincere. Gli iscritti Ecologisti votano dal 10 al 13 dicembre sull'accordo con LFI per Mélenchon.",
-   "fonte": "Libnanews",
-   "url": "https://libnanews.com/presidentielle-2027-a-gauche-un-accord-a-ratifier-a-droite-aucun-candidat-commun/",
-   "verifica": true
-  },
-  {
-   "data": "2026-12-04",
-   "tema": "Sondaggi",
-   "testo": "Media Votons-2027 al 4 dicembre, senza nuovi sondaggi dopo l'Ifop del 27–30 novembre: Le Pen 32,4, Mélenchon 17,9, Philippe 10,6, Lisnard 10,3, Glucksmann 10,2, Attal 5,2, Retailleau 5,1. Sondax indica Lisnard terzo con 12,2.",
-   "fonte": "Votons-2027 · Sondax",
-   "url": "https://votons-2027.fr/sondages"
-  },
-  {
-   "data": "2026-12-03",
-   "tema": "Candidature",
-   "testo": "Il sindaco socialista di Saint-Ouen Karim Bouamrane ritira su BFMTV la candidatura annunciata a giugno e sostiene Glucksmann, al cui comizio parigino di domenica sarà presente; chiede a Hollande, Cazeneuve e Taubira di unirsi alla campagna. Un OpinionWay lo dava sotto l'1%.",
-   "fonte": "LCP",
-   "url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et"
-  },
-  {
-   "data": "2026-12-03",
-   "tema": "RN",
-   "testo": "Davanti all'Association de la presse diplomatique Le Pen annuncia che, se eletta, denuncerà il riconoscimento dello Stato di Palestina proclamato da Macron il 22 settembre 2025, ripristinabile solo quando quello Stato non sarà più controllato da Hamas.",
-   "fonte": "Euronews",
-   "url": "https://www.euronews.com/2026/12/03/marine-le-pen-vows-to-scrap-frances-recognition-of-palestine-if-elected-president-in-2027"
-  },
-  {
-   "data": "2026-12-03",
-   "tema": "Destra e centro",
-   "testo": "A Salon-de-Provence una trentina di sindaci dei Bouches-du-Rhône, con il sindaco Nicolas Isnard, ufficializza il sostegno a Lisnard. Il candidato annuncia un programma dettagliato da gennaio e un piano per i primi 200 giorni ispirato al piano Rueff del 1958.",
-   "fonte": "Maritima",
-   "url": "https://maritima.fr/actualites/politique/salon-de-provence/17238/presidentielle-2027-a-salon-de-provence-une-trentaine-de-maires-des-bouches-du-rhone-soutiennent-david-lisnard"
   }
  ],
  "calendario": [
@@ -1108,6 +1107,14 @@
    "testo": "Lisnard ospite di «L'Heure de vérité» di Caroline Roux su France 2, ore 20:40"
   },
   {
+   "data": "2026-12-10",
+   "testo": "Philippe a Berlino (annunciato da CNews, gruppo Bolloré; da verificare)"
+  },
+  {
+   "data": "2026-12-12",
+   "testo": "Riunione pubblica di Philippe nei pressi di Rennes"
+  },
+  {
    "data": "2026-12-13",
    "label": "10–13 dic",
    "testo": "Voto degli iscritti Ecologisti sull'accordo di coalizione con LFI a sostegno di Mélenchon, annunciato da Tondelier il 30 novembre; in caso di approvazione Tondelier non sarà più candidata."
@@ -1126,6 +1133,11 @@
    "testo": "L'Après (Autain) decide sul sostegno a Mélenchon: Parlamento del movimento il 12–13, voto dei militanti fino al 15"
   },
   {
+   "data": "2026-12-15",
+   "label": "metà dic",
+   "testo": "Le Pen in visita alla Riunione e a Mayotte"
+  },
+  {
    "data": "2026-12-16",
    "testo": "La Corte di cassazione esamina le questioni di costituzionalità (QPC) nel ricorso di Le Pen"
   },
@@ -1137,6 +1149,10 @@
    "data": "2026-12-24",
    "label": "entro Natale",
    "testo": "Termine indicato da Attal per fissare le modalità di scelta del candidato unico di destra e centro"
+  },
+  {
+   "data": "2027-01-01",
+   "testo": "Gli eletti possono inviare le firme di presentazione al Conseil constitutionnel anche per via elettronica (FranceConnect+)"
   },
   {
    "data": "2027-01-12",
@@ -1206,6 +1222,10 @@
   }
  ],
  "registro": [
+  {
+   "data": "2026-12-10",
+   "testo": "Periodo coperto 7–10 dic. (cadenza ora triennale): 6 notizie (decreto del 9 dic. su firme elettroniche e operazioni di voto, rapporto NewsGuard e dati Viginum sulle ingerenze russe contro Glucksmann, Philippe e Attal, libro-programma di Philippe, Lisnard tra podcast e parlamentari, Le Pen e l'abbattimento fiscale dei pensionati dopo il 49.3, spread e scommesse secondo ING); nessun nuovo sondaggio dopo il 3 dic. (Sondax, Votons-2027; Wikipedia FR non raggiungibile, EN ferma al 19 nov.); media invariata (Le Pen 30,8, Mélenchon 17,8, Lisnard 13,9, Glucksmann 10,2, Philippe 8,0), scarti da Sondax e Votons-2027 sotto i 3 punti; calendario: Philippe a Berlino (10 dic., da verificare) e vicino a Rennes (12 dic.), Le Pen alla Riunione e a Mayotte (metà dic.), firme elettroniche dal 1° gen.; primi 9 invariati (Villepin 2,35 nono, Tondelier 1,87 decima)."
+  },
   {
    "data": "2026-12-09",
    "testo": "Aggiunto il sondaggio Odoxa per stampa regionale, Public Sénat e Le Nouvel Obs (2–3 dic., 1.302 intervistati; ipotesi principale senza Attal e Retailleau, segnata incompleta), letto sulla tabella di Var Actu e confrontato con Sondax e Blick: nuovo istituto in media, movimenti sotto il punto (Lisnard +0,5 a circa 13,9, Mélenchon +0,2 a 17,8, Le Pen 30,8); duelli Odoxa aggiunti (Le Pen–Lisnard 47–53, Le Pen–Mélenchon 64–36, Le Pen–Philippe 53,5–46,5, Le Pen–Glucksmann 54–46); 5 notizie (Odoxa e secondo turno, gradimento di Lisnard a destra e al centro, attacchi dei rivali a Lisnard, modello Le Grand Continent–BLUE, nota Institut Montaigne sul compromesso); calendario: Lisnard a «L'Heure de vérité» il 10 dic. alle 20:40; ingerenze (Viginum, fact-checking) senza novità datate; scarti da Sondax e Votons-2027 sotto i 3 punti; primi 9 invariati (Villepin 2,35 nono, Tondelier 1,87 decima); editoriale non dovuto (ultimo del 7 dic.); Wikipedia FR non raggiungibile."
@@ -1281,10 +1301,6 @@
   {
    "data": "2026-11-20",
    "testo": "4 notizie (Tondelier pronta a una coalizione con Mélenchon e reazioni, dettagli delle primarie a destra, media Votons); calendario: voto Ecologisti e riunione sulle primarie; nessun nuovo sondaggio; editoriale non dovuto (ultimo del 19 nov.)."
-  },
-  {
-   "data": "2026-11-20",
-   "testo": "Secondo passaggio: aggiunti Ifop 13–16 nov. e YouGov 12–17 nov. (da Sondax); 4 notizie (Ifop Sud Radio candidature uniche, medie esterne, Fondation Jean-Jaurès); editoriale non dovuto."
   }
  ],
  "editoriali": [
