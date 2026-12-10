@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-10",
- "aggiornato_ora": "06:35",
+ "aggiornato_ora": "06:36",
  "metodo": {
   "finestra_giorni": 45,
   "emivita_giorni": 14,
@@ -885,13 +885,6 @@
   },
   {
    "data": "2026-12-08",
-   "tema": "Visto dall'estero",
-   "testo": "La banca olandese ING segnala che lo spread decennale tra titoli francesi e tedeschi si è ristretto a 125 punti base, il minimo da fine settembre, e lo attribuisce soprattutto alla revisione dei rischi legati alla presidenziale dopo l'ascesa di Lisnard; sui mercati delle scommesse Le Pen e Lisnard sono quasi appaiati (38% e 37%). Il 9 dicembre CNBC, di cui si è letto solo il titolo, registra un ritorno di tensioni sui titoli francesi legato al dibattito sul bilancio.",
-   "fonte": "ING Think · CNBC",
-   "url": "https://think.ing.com/articles/rates-spark-france-shines-as-broader-sentiment-remains-jittery"
-  },
-  {
-   "data": "2026-12-08",
    "tema": "Sondaggi",
    "testo": "Odoxa per la stampa regionale, Public Sénat e Le Nouvel Obs (2–3 dicembre, 1.302 intervistati): nell'ipotesi con Philippe e Lisnard, senza Attal e Retailleau, Le Pen 30,5, Mélenchon 19,5, Lisnard 17,5, Glucksmann 11,5, Philippe 9 (17 in ottobre). Al secondo turno Lisnard batterebbe Le Pen 53–47, primo sondaggio dal marzo scorso a dare la candidata del RN sconfitta; Le Pen vincerebbe contro Philippe (53,5), Glucksmann (54) e Mélenchon (64).",
    "fonte": "Euronews · Var Actu · Public Sénat",
@@ -910,6 +903,13 @@
    "testo": "L'Institut Montaigne (liberale, vicino al mondo d'impresa) legge l'ottava ondata dell'Enquête électorale: il 63% preferisce un leader disposto al compromesso (53% a settembre), il 70% giudica eccessive le posizioni radicali nella vita politica e il 62% approva le primarie di destra e centro.",
    "fonte": "Institut Montaigne",
    "url": "https://www.institutmontaigne.org/publications/presidentielle-2027-le-compromis-regagne-du-terrain"
+  },
+  {
+   "data": "2026-12-07",
+   "tema": "Visto dall'estero",
+   "testo": "La banca olandese ING segnala che lo spread decennale tra titoli francesi e tedeschi si è ristretto a 125 punti base, il minimo da fine settembre, e lo attribuisce soprattutto alla revisione dei rischi legati alla presidenziale dopo l'ascesa di Lisnard; sui mercati delle scommesse Le Pen e Lisnard sono quasi appaiati (38% e 37%). Il 9 dicembre CNBC, di cui si è letto solo il titolo, registra un ritorno di tensioni sui titoli francesi legato al dibattito sul bilancio.",
+   "fonte": "ING Think · CNBC",
+   "url": "https://think.ing.com/articles/rates-spark-france-shines-as-broader-sentiment-remains-jittery"
   },
   {
    "data": "2026-12-07",
@@ -1224,7 +1224,7 @@
  "registro": [
   {
    "data": "2026-12-10",
-   "testo": "Periodo coperto 7–10 dic. (cadenza ora triennale): 6 notizie (decreto del 9 dic. su firme elettroniche e operazioni di voto, rapporto NewsGuard e dati Viginum sulle ingerenze russe contro Glucksmann, Philippe e Attal, libro-programma di Philippe, Lisnard tra podcast e parlamentari, Le Pen e l'abbattimento fiscale dei pensionati dopo il 49.3, spread e scommesse secondo ING); nessun nuovo sondaggio dopo il 3 dic. (Sondax, Votons-2027; Wikipedia FR non raggiungibile, EN ferma al 19 nov.); media invariata (Le Pen 30,8, Mélenchon 17,8, Lisnard 13,9, Glucksmann 10,2, Philippe 8,0), scarti da Sondax e Votons-2027 sotto i 3 punti; calendario: Philippe a Berlino (10 dic., da verificare) e vicino a Rennes (12 dic.), Le Pen alla Riunione e a Mayotte (metà dic.), firme elettroniche dal 1° gen.; primi 9 invariati (Villepin 2,35 nono, Tondelier 1,87 decima)."
+   "testo": "Periodo coperto 7–10 dic. (cadenza ora triennale): 6 notizie (decreto del 9 dic. su firme elettroniche e operazioni di voto, rapporto NewsGuard e dati Viginum sulle ingerenze russe contro Glucksmann, Philippe e Attal, libro-programma di Philippe, Lisnard tra podcast e parlamentari, Le Pen e l'abbattimento fiscale dei pensionati dopo il 49.3, spread e scommesse secondo ING); nessun nuovo sondaggio dopo il 3 dic. (Sondax, Votons-2027; Wikipedia FR non raggiungibile, EN ferma al 19 nov.); media invariata (Le Pen 30,8, Mélenchon 17,8, Lisnard 13,9, Glucksmann 10,2, Philippe 8,0), scarti da Sondax e Votons-2027 sotto i 3 punti; calendario: Philippe a Berlino (10 dic., da verificare) e vicino a Rennes (12 dic.), Le Pen alla Riunione e a Mayotte (metà dic.), firme elettroniche dal 1° gen.; primi 9 invariati (Villepin 2,35 nono, Tondelier 1,87 decima); nuovo editoriale («Il bilancio 2027 entra nella campagna presidenziale»); schede invariate (nessun nuovo programma ufficiale con fonte primaria)."
   },
   {
    "data": "2026-12-09",
@@ -1304,6 +1304,43 @@
   }
  ],
  "editoriali": [
+  {
+   "data": "2026-12-10",
+   "titolo": "Il bilancio 2027 entra nella campagna presidenziale",
+   "testo": [
+    "Nella serata dell'8 dicembre, dopo il ricorso del governo di Sébastien Lecornu all'articolo 49.3 sul bilancio della sicurezza sociale, Marine Le Pen ha chiesto di ripristinare per intero l'abbattimento fiscale del 10 per cento sulle pensioni. La legge di bilancio 2027 ne abbasserebbe il tetto da 4.439 a 1.000 euro: secondo la candidata del Rassemblement national la misura vale 3,7 miliardi di imposte in più e porterebbe circa 600.000 pensionati a pagare l'imposta sul reddito. La richiesta pesa perché il governo ha bisogno dei voti del RN per evitare la censura, mentre la sinistra, socialisti compresi, appare pronta a votarla. Con questa mossa il confronto sui conti pubblici, finora affidato ai programmi, si è spostato nell'aula, dove le promesse dei candidati diventano emendamenti.",
+    "Il bersaglio è dichiarato. Nella stessa presa di posizione Le Pen ha attaccato i Républicains e i sostenitori di David Lisnard, favorevoli alla soppressione completa dell'abbattimento, che a suo dire costerebbe ai pensionati tra 6 e 8 miliardi. La cifra è sua e non proviene da un organismo indipendente. Il terreno è scelto con cura: secondo l'inchiesta del Cevipof pubblicata il 6 dicembre, circa 2,5 dei punti persi da Le Pen rispetto a settembre sono andati al sindaco di Cannes. È plausibile che il RN cerchi di fermare questo travaso spostando il confronto dalla credibilità economica, dove Lisnard raccoglie consensi tra gli elettori moderati, alla protezione dei redditi da pensione, un tema su cui il partito ha costruito negli ultimi anni una parte della propria offerta.",
+    "Le cifre dei programmi rendono il contrasto leggibile. Il comparatore della Fondation iFRAP, centro studi liberale attento al rigore di bilancio, raccoglie gli obiettivi dichiarati dai candidati: Lisnard promette almeno 200 miliardi di risparmi entro il 2032, di cui 80 nel primo anno, Bruno Retailleau 197, Édouard Philippe e Gabriel Attal 150, Le Pen 140, oltre alla soppressione di 17 miliardi di imposte sulla produzione. Sono impegni dei candidati, non stime indipendenti, e il dettaglio delle misure varia molto da un programma all'altro. Il 9 dicembre Philippe ha pubblicato da JC Lattès «Le Pari de la vérité», un libro-programma di meno di duecento pagine dedicato all'ordine nelle strade e nei conti, che riprende l'obiettivo, presentato a novembre, di un deficit sotto il 2,5 per cento del prodotto entro il 2032.",
+    "Anche i mercati leggono la corsa attraverso il bilancio. In una nota del 7 dicembre la banca olandese ING osservava che il differenziale tra i titoli decennali francesi e tedeschi era sceso a 125 punti base, il livello più basso da fine settembre, e attribuiva il movimento soprattutto alla revisione dei rischi legati alla presidenziale dopo l'ascesa di Lisnard. Sui mercati delle scommesse, secondo la stessa nota, il sindaco di Cannes risultava quasi appaiato a Le Pen, 37 contro 38 per cento di probabilità di vittoria. Due giorni dopo CNBC registrava un ritorno di tensione sui titoli francesi, legato al percorso parlamentare del bilancio e al rischio di censura.",
+    "I sondaggi offrono una base più stretta di quelle quotazioni. Nella media di questa pagina, ferma alle rilevazioni chiuse il 3 dicembre, Le Pen è intorno al 31 per cento, Jean-Luc Mélenchon poco sotto il 18 e Lisnard intorno al 14, con una dispersione tra istituti che per il sindaco di Cannes va dal 10 di Cluster17 al 17,5 di Odoxa. Al secondo turno Odoxa lo dà in vantaggio su Le Pen per 53 a 47, Toluna Harris Interactive in parità: scarti che restano entro l'incertezza di una singola rilevazione. Il primo riscontro verrà dall'aula, dove il governo dovrà decidere se accogliere l'emendamento del RN sull'abbattimento. Lisnard è atteso stasera alle 20:40 su France 2, primo ospite della nuova «Heure de vérité» di Caroline Roux, affiancata da cinque giornalisti."
+   ],
+   "fonti": [
+    [
+     "LCP – Le Pen e l'abbattimento sulle pensioni dopo il 49.3",
+     "https://lcp.fr/actualites/budget-2027-apres-le-recours-au-493-marine-le-pen-met-la-pression-sur-le-gouvernement-au"
+    ],
+    [
+     "Fondation iFRAP – Comparatore dei programmi 2027",
+     "https://www.ifrap.org/comparateurs/presidentielles-2027"
+    ],
+    [
+     "Sud Radio – Il libro-programma di Philippe",
+     "https://www.sudradio.fr/sud-radio/presidentielle-2027-edouard-philippe-mise-t-il-sur-son-livre-programme-pour-relancer-sa-campagne"
+    ],
+    [
+     "ING Think – Spread e presidenziale",
+     "https://think.ing.com/articles/rates-spark-france-shines-as-broader-sentiment-remains-jittery"
+    ],
+    [
+     "CNBC – Tensioni sui titoli francesi",
+     "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html"
+    ],
+    [
+     "Ozap – Lisnard a «L'Heure de vérité»",
+     "https://www.ozap.com/actu/deprogrammation-france-2-bouleverse-en-derniere-minute-sa-soiree-du-10-decembre-en-raison-de-lactualite/658290"
+    ]
+   ]
+  },
   {
    "data": "2026-12-07",
    "titolo": "L'inchiesta Cevipof conferma Lisnard, che tace sul dibattito",
