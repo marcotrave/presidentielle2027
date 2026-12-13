@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-10",
- "aggiornato_ora": "06:36",
+ "aggiornato": "2026-12-13",
+ "aggiornato_ora": "07:40",
  "metodo": {
   "finestra_giorni": 45,
   "emivita_giorni": 14,
@@ -705,6 +705,60 @@
    "fonte": "Var Actu · Public Sénat · Sondax",
    "url": "https://www.varactu.fr/presidentielle-2027-david-lisnard-au-second-tour-a-53-face-a-marine-le-pen-selon-odoxa/",
    "nota": "Ipotesi principale tra le tre testate, senza Attal e Retailleau (perciò segnata incompleta). Con Lisnard unico candidato di destra e centro: Le Pen 31,5, Mélenchon 21, Lisnard 20, Glucksmann 14. Con Philippe unico: Le Pen 37, Mélenchon 21, Philippe 15,5, Glucksmann 13. Valori letti sulla tabella pubblicata da Var Actu (stampa regionale committente), coerenti con Sondax e Blick; notice della Commission des sondages non consultata."
+  },
+  {
+   "istituto": "Ifop-Fiducial",
+   "committente": "LCI / Sud Radio",
+   "inizio": "2026-12-07",
+   "fine": "2026-12-09",
+   "n": 1884,
+   "scenario": "Ipotesi 1 di 5 (offerta allargata, con Riner e Polony), principale secondo Sondax e Votons-2027",
+   "completo": true,
+   "valori": {
+    "LP": 31,
+    "JLM": 18,
+    "DL": 17,
+    "RG": 10,
+    "EP": 7,
+    "GA": 3,
+    "EZ": 3,
+    "FR": 2,
+    "BR": 2,
+    "MT": 1.5,
+    "DdV": 1.5,
+    "NDA": 1.5,
+    "NA": 0
+   },
+   "fonte": "Notice Commission des sondages · Sondax",
+   "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
+   "nota": "Altri: Riner 1,5, Polony 1. Valori letti sulla notice; Arthaud 0 secondo Sondax. Con Lisnard unico candidato di destra e centro: Le Pen 32, Lisnard 23, Mélenchon 21, Glucksmann 15."
+  },
+  {
+   "istituto": "OpinionWay",
+   "committente": "Les Échos / Radio Classique",
+   "inizio": "2026-12-08",
+   "fine": "2026-12-09",
+   "n": 945,
+   "scenario": "Barometro Présitrack, 5ª ondata, prima ipotesi",
+   "completo": true,
+   "valori": {
+    "LP": 34,
+    "JLM": 18,
+    "DL": 16,
+    "RG": 12,
+    "EP": 7,
+    "BR": 3,
+    "EZ": 3,
+    "GA": 2,
+    "MT": 1,
+    "FR": 1,
+    "DdV": 1,
+    "NDA": 1,
+    "NA": 1
+   },
+   "fonte": "Wikimonde (copia di Wikipedia FR) · OpinionWay",
+   "url": "https://www.opinion-way.com/fr/publications/presitrack-2027-vague-5-2026-25017/",
+   "nota": "Valori puntuali da Wikimonde (copia della lista Wikipedia FR); la pagina di OpinionWay conferma le forchette (Le Pen 34–35, Mélenchon 17–18, Lisnard 16–18, Glucksmann 12, Philippe 7–9). Notice non letta."
   }
  ],
  "duelli": [
@@ -713,16 +767,16 @@
    "b": "JLM",
    "rilevazioni": [
     {
+     "istituto": "Ifop",
+     "fine": "2026-12-09",
+     "a": 67,
+     "b": 33
+    },
+    {
      "istituto": "Odoxa",
      "fine": "2026-12-03",
      "a": 64,
      "b": 36
-    },
-    {
-     "istituto": "Ifop",
-     "fine": "2026-11-30",
-     "a": 68,
-     "b": 32
     },
     {
      "istituto": "Harris",
@@ -749,16 +803,16 @@
    "b": "RG",
    "rilevazioni": [
     {
+     "istituto": "Ifop",
+     "fine": "2026-12-09",
+     "a": 56,
+     "b": 44
+    },
+    {
      "istituto": "Odoxa",
      "fine": "2026-12-03",
      "a": 54,
      "b": 46
-    },
-    {
-     "istituto": "Ifop",
-     "fine": "2026-11-30",
-     "a": 59,
-     "b": 41
     },
     {
      "istituto": "Elabe",
@@ -791,16 +845,16 @@
    "b": "EP",
    "rilevazioni": [
     {
+     "istituto": "Ifop",
+     "fine": "2026-12-09",
+     "a": 57,
+     "b": 43
+    },
+    {
      "istituto": "Odoxa",
      "fine": "2026-12-03",
      "a": 53.5,
      "b": 46.5
-    },
-    {
-     "istituto": "Ifop",
-     "fine": "2026-11-30",
-     "a": 57,
-     "b": 43
     },
     {
      "istituto": "Elabe",
@@ -827,16 +881,22 @@
    "b": "DL",
    "rilevazioni": [
     {
+     "istituto": "Elabe",
+     "fine": "2026-12-11",
+     "a": 49.5,
+     "b": 50.5
+    },
+    {
+     "istituto": "Ifop",
+     "fine": "2026-12-09",
+     "a": 50,
+     "b": 50
+    },
+    {
      "istituto": "Odoxa",
      "fine": "2026-12-03",
      "a": 47,
      "b": 53
-    },
-    {
-     "istituto": "Ifop",
-     "fine": "2026-11-30",
-     "a": 53,
-     "b": 47
     },
     {
      "istituto": "Harris",
@@ -848,6 +908,56 @@
   }
  ],
  "notizie": [
+  {
+   "data": "2026-12-12",
+   "tema": "Sondaggi",
+   "testo": "Elabe per BFMTV e La Tribune Dimanche (10–11 dicembre, circa 1.500 intervistati): a seconda delle ipotesi Le Pen oscilla tra 30 e 38,5%, Mélenchon tra 17 e 20, Lisnard tra 14,5 e 21, Glucksmann tra 11,5 e 17, Philippe tra 6,5 e 15,5. Al secondo turno Lisnard è dato al 50,5 contro Le Pen; più di quattro elettori su dieci dicono di poter cambiare idea, contro il 15% dell'elettorato di Le Pen. Notice non leggibile: il sondaggio non entra in media.",
+   "fonte": "La Télé (Keystone-ATS) · Afreeque",
+   "url": "https://latele.ch/articles/presidentielle-francaise-le-pen-devant-melenchon-et-lisnard",
+   "verifica": true
+  },
+  {
+   "data": "2026-12-12",
+   "tema": "RN",
+   "testo": "Le Pen arriva a Mayotte, dove nel 2022 aveva ottenuto quasi il 43% al primo turno, per il secondo anniversario del ciclone Chido. Secondo il suo entourage annuncia la fine dello ius soli, la minaccia di sospendere gli aiuti allo sviluppo alle Comore e nessuna regolarizzazione degli irregolari; domenica è prevista una riunione pubblica.",
+   "fonte": "France-Guyane (AFP)",
+   "url": "https://www.franceguyane.fr/actualite/france/marine-le-pen-arrive-a-mayotte-et-remet-limmigration-en-premiere-ligne-1102819.php"
+  },
+  {
+   "data": "2026-12-10",
+   "tema": "Sondaggi",
+   "testo": "Ifop-Fiducial per LCI e Sud Radio (7–9 dicembre, 1.884 iscritti): nell'ipotesi più ampia Le Pen 31, Mélenchon 18, Lisnard 17, Glucksmann 10, Philippe 7. Con Lisnard unico candidato di destra e centro il sindaco di Cannes sale al 23 contro il 21 di Mélenchon; al secondo turno è alla pari con Le Pen (50–50). Si dice sicuro della scelta il 53% dei suoi elettori, contro l'86% di quelli di Le Pen.",
+   "fonte": "Commission des sondages (notice Ifop) · Sud Radio",
+   "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf"
+  },
+  {
+   "data": "2026-12-10",
+   "tema": "Sondaggi",
+   "testo": "Quinta ondata del Présitrack OpinionWay per Les Échos e Radio Classique (8–9 dicembre, 945 intervistati): Le Pen 34, Mélenchon 18, Lisnard 16, Glucksmann 12, Philippe 7 nella prima ipotesi. Rispetto a novembre Lisnard guadagna 5-6 punti e Philippe ne perde 3-4; il 62% degli elettori si dice interessato alla campagna.",
+   "fonte": "OpinionWay · Wikimonde",
+   "url": "https://www.opinion-way.com/fr/publications/presitrack-2027-vague-5-2026-25017/"
+  },
+  {
+   "data": "2026-12-10",
+   "tema": "Destra e centro",
+   "testo": "A «L'Heure de vérité» su France 2 Lisnard si presenta come il miglior argine contro gli estremi e conferma un taglio di 200 miliardi di spesa in cinque anni, una disindicizzazione parziale e temporanea delle pensioni sopra i 2.200 euro e un tetto di 100.000 permessi di soggiorno l'anno. Ribadisce che accetterà un dibattito con Philippe, Attal e Retailleau solo nell'ambito di primarie.",
+   "fonte": "DH (AFP)",
+   "url": "https://www.dhnet.be/dernieres-depeches/2026/12/10/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes-CWOOO44Z6VC3PLZAMNIKGGB6RY/"
+  },
+  {
+   "data": "2026-12-10",
+   "tema": "Sinistra",
+   "testo": "Mediapart documenta almeno sei post antisemiti o complottisti rilanciati tra giugno e settembre dalla pagina Facebook ufficiale e dal profilo personale di Mélenchon; LFI parla di errori di condivisione dei moderatori e di misure interne. Tondelier, mentre gli iscritti Ecologisti votano (10–13 dicembre, circa 12.000) sull'accordo con LFI, promette di essere «très exigeants»; il risultato è atteso domenica 13 alle 10.",
+   "fonte": "Euronews · La Libre (AFP)",
+   "url": "https://fr.euronews.com/2026/12/10/des-posts-antisemites-relayes-sur-les-comptes-de-jean-luc-melechon-lfi-plaide-des-erreurs-"
+  },
+  {
+   "data": "2026-12-10",
+   "tema": "Contesto",
+   "testo": "Macron chiede al ministro dell'Interno Nuñez nuove consultazioni sulle date del voto, oggi fissate al 18 aprile e 2 maggio, dopo le proteste per un secondo turno all'indomani del 1° maggio. L'unica alternativa indicata è l'11 e 25 aprile: favorevoli Glucksmann, Lisnard, Philippe e Retailleau, più restia LFI; un anticipo andrebbe deciso entro fine gennaio.",
+   "fonte": "LCP",
+   "url": "https://lcp.fr/actualites/presidentielle-2027-jusqu-a-quand-les-dates-de-l-election-peuvent-elles-etre-modifiees"
+  },
   {
    "data": "2026-12-09",
    "tema": "Contesto",
@@ -875,6 +985,13 @@
    "testo": "Nel podcast «Legend» di Guillaume Pley (AFP) Lisnard sostiene che un secondo turno Le Pen–Mélenchon fosse dato per acquisito da una ristretta cerchia politica e che la sua candidatura lo abbia rimesso in discussione; cita il sondaggio Odoxa che lo dà vincente su Le Pen. Per l'8 dicembre era prevista una riunione a porte chiuse con il suo circolo di una trentina di parlamentari e con senatori LR e centristi ancora indecisi, alcuni dei quali attendono un segnale di Retailleau (Public Sénat).",
    "fonte": "AFP (Orange Actualités) · Public Sénat",
    "url": "https://actu.orange.fr/politique/presidentielle-lisnard-promet-de-quot-continuer-a-deranger-quot-le-microcosme-politique-CNT000002ufzgl.html"
+  },
+  {
+   "data": "2026-12-08",
+   "tema": "Analisi",
+   "testo": "Per la Fondation Jean-Jaurès (socialdemocratica) Antoine Bristielle scompone sull'Enquête électorale il voto per Lisnard: viene per il 48% da elettori di Retailleau a settembre, per il 24% da Philippe e per l'8% da Le Pen. Il tratto comune è il liberismo economico, che però riguarda circa il 17% dei francesi; l'autore ricorda le fiammate di Zemmour e Pécresse nel 2021, poi rientrate.",
+   "fonte": "Fondation Jean-Jaurès",
+   "url": "https://www.jean-jaures.org/publication/un-electorat-trois-trajectoires-les-ressorts-de-la-percee-de-david-lisnard/"
   },
   {
    "data": "2026-12-08",
@@ -1004,64 +1121,6 @@
    "fonte": "franceinfo",
    "url": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html",
    "verifica": true
-  },
-  {
-   "data": "2026-12-06",
-   "tema": "Visto dall'estero",
-   "testo": "Reuters presenta Lisnard come conservatore liberista in crescita di 4–7 punti in due settimane nel barometro Toluna Harris Interactive e ricorda che un sondaggio della settimana precedente sulla sua avanzata aveva fatto scendere di oltre 12 punti base il rendimento del decennale francese.",
-   "fonte": "Reuters (Internazionale)",
-   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/06/free-market-lisnard-gains-in-french-presidential-race-le-pen-still-ahead-poll-shows"
-  },
-  {
-   "data": "2026-12-05",
-   "tema": "Sondaggi",
-   "testo": "Toluna Harris Interactive per M6, RTL e L'Express (2–3 dicembre, 2103 iscritti), ipotesi principale: Le Pen 31, Mélenchon 17, Lisnard 16 (+5 rispetto al 18–19 novembre), Glucksmann 9, Philippe 6 (−3), Attal 5, Zemmour 5. Al secondo turno Le Pen batte Mélenchon 69–31 e pareggia 50–50 con Lisnard.",
-   "fonte": "Toluna Harris Interactive (rapporto)",
-   "url": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026-1.pdf"
-  },
-  {
-   "data": "2026-12-05",
-   "tema": "Destra e centro",
-   "testo": "In una tribuna su La Tribune Dimanche 187 parlamentari di LR, Renaissance, Horizons, MoDem e Liot chiedono ad Attal, Lisnard, Philippe e Retailleau un dibattito comune davanti a loro, per evitare un secondo turno tra Le Pen e Mélenchon. Reazioni dei candidati non ancora riportate.",
-   "fonte": "La Tribune Dimanche (via Beloud) · BFMTV",
-   "url": "https://www.beloud.com/news/150980394"
-  },
-  {
-   "data": "2026-12-05",
-   "tema": "RN",
-   "testo": "Da Roma, dove domenica interviene alla festa di Fratelli d'Italia (Atreju) accanto a Meloni, Le Pen dichiara che questa sarà la sua ultima candidatura all'Eliseo, salvo vittoria; sarebbe la sua quarta corsa presidenziale.",
-   "fonte": "RTL (via Head Topics) · Ouest-France (titolo)",
-   "url": "https://fr.headtopics.com/news/sauf-si-je-gagne-marine-le-pen-annonce-qu-elle-ne-se-90485525"
-  },
-  {
-   "data": "2026-12-05",
-   "tema": "Candidature",
-   "testo": "Al mercato di Natale di Amiens Zemmour viene contestato da alcune decine di manifestanti, in gran parte liceali e studenti, con slogan e lanci di uova e oggetti; interrompe la visita e si ripara nella cattedrale.",
-   "fonte": "La Dépêche du Midi (AFP), via Head Topics",
-   "url": "https://fr.headtopics.com/news/presidentielle-2027-cible-par-des-jets-d-ufs-de-90484295"
-  },
-  {
-   "data": "2026-12-05",
-   "tema": "Sinistra",
-   "testo": "Comizio di Mélenchon ai Docks Océane di Le Havre, la città di Philippe: il candidato insoumis lancia un'«allerta elettorale» e attacca il campo macronista. Letta solo la presentazione del video di franceinfo.",
-   "fonte": "franceinfo (YouTube)",
-   "url": "https://www.youtube.com/watch?v=2PcaSitVrh4",
-   "verifica": true
-  },
-  {
-   "data": "2026-12-04",
-   "tema": "RN",
-   "testo": "Giovedì sera a Pointe-à-Pitre una cinquantina di militanti dell'Alyans Nasyonal Gwadloup, partito autonomista, e di LFI blocca a lungo il corteo di Bardella davanti alla sede di Guadeloupe la Première; i gendarmi usano lacrimogeni. Le Pen accusa LFI di alimentare una «strategia della tensione»; il ministro dell'Interno Nuñez condanna le aggressioni, il ministro degli Esteri Barrot attribuisce a Bardella una parte di responsabilità per i toni del suo discorso.",
-   "fonte": "Orange Actualités (AFP) · Blick",
-   "url": "https://actu.orange.fr/politique/bardella-malmene-en-guadeloupe-le-pen-denonce-quot-une-strategie-de-la-tension-de-lfi-quot-CNT000002ucybj.html"
-  },
-  {
-   "data": "2026-12-04",
-   "tema": "Destra e centro",
-   "testo": "Intervistato da ICI in Corsica, Philippe esclude l'ipotesi di ritirarsi dalla corsa nonostante la crescita di Lisnard nei sondaggi. Letti solo i titoli di ICI e franceinfo.",
-   "fonte": "ICI · franceinfo",
-   "url": "https://www.ici.fr/corse/corse-du-sud-2a/ajaccio/presidentielle-malgre-la-percee-de-david-lisnard-edouard-philippe-ecarte-sur-ici-l-hypothese-d-un-retrait-9297136",
-   "verifica": true
   }
  ],
  "calendario": [
@@ -1117,25 +1176,25 @@
   {
    "data": "2026-12-13",
    "label": "10–13 dic",
-   "testo": "Voto degli iscritti Ecologisti sull'accordo di coalizione con LFI a sostegno di Mélenchon, annunciato da Tondelier il 30 novembre; in caso di approvazione Tondelier non sarà più candidata."
+   "testo": "Voto degli iscritti Ecologisti sull'accordo di coalizione con LFI a sostegno di Mélenchon, annunciato da Tondelier il 30 novembre; in caso di approvazione Tondelier non sarà più candidata. Risultato annunciato in conferenza stampa domenica 13 alle 10."
   },
   {
    "data": "2026-12-13",
-   "testo": "Comizio di Lisnard a Lione"
+   "testo": "Primo grande comizio di Lisnard a Eurexpo (Lione-Chassieu), ore 15; attese circa 10.000 persone"
   },
   {
    "data": "2026-12-13",
    "testo": "Comizio di Mélenchon a Le Robert, in Martinica"
   },
   {
-   "data": "2026-12-15",
-   "label": "12–15 dic",
-   "testo": "L'Après (Autain) decide sul sostegno a Mélenchon: Parlamento del movimento il 12–13, voto dei militanti fino al 15"
+   "data": "2026-12-14",
+   "label": "12–16 dic",
+   "testo": "Le Pen a Mayotte (12–13 dic.), poi alla Riunione (14–16 dic., secondo la stampa locale)"
   },
   {
    "data": "2026-12-15",
-   "label": "metà dic",
-   "testo": "Le Pen in visita alla Riunione e a Mayotte"
+   "label": "12–15 dic",
+   "testo": "L'Après (Autain) decide sul sostegno a Mélenchon: Parlamento del movimento il 12–13, voto dei militanti fino al 15"
   },
   {
    "data": "2026-12-16",
@@ -1183,6 +1242,11 @@
    "testo": "Glucksmann presenta il programma completo"
   },
   {
+   "data": "2027-01-31",
+   "label": "entro fine gen 2027",
+   "testo": "Termine per un eventuale anticipo del voto all'11 e 25 aprile: consultazioni del ministro dell'Interno con i candidati chieste da Macron"
+  },
+  {
    "data": "2027-02-05",
    "label": "fine gen–inizio feb 2027",
    "testo": "Hollande annuncia se sarà candidato"
@@ -1222,6 +1286,10 @@
   }
  ],
  "registro": [
+  {
+   "data": "2026-12-13",
+   "testo": "Periodo coperto 10–13 dic. (cadenza triennale): aggiunti Ifop-Fiducial per LCI e Sud Radio (7–9 dic., 1.884; ipotesi 1, letta sulla notice) e Présitrack OpinionWay 5ª ondata per Les Échos e Radio Classique (8–9 dic., 945; valori da Wikimonde, forchette confermate da OpinionWay); Elabe per BFMTV (10–11 dic.) non in media perché la notice non era leggibile (solo forchette), aggiunto solo il duello Lisnard–Le Pen 50,5–49,5; duelli Ifop aggiornati; media: Lisnard +0,8 (circa 14,7), Mélenchon +0,3 (18,0), Le Pen 30,8, Glucksmann +0,4 (10,6), Philippe −0,3 (7,7), nessun movimento di almeno 1 punto; scarti da Sondax e Votons-2027 sotto i 3 punti; 8 notizie; calendario: comizio Lisnard a Eurexpo, Le Pen a Mayotte e alla Riunione, termine di fine gennaio per un eventuale anticipo del voto; primi 9 invariati (Villepin 2,05 nono, Dupont-Aignan 1,71 decimo, Tondelier 1,69); ingerenze: nessun nuovo caso datato nel periodo (Viginum, fact-checking)."
+  },
   {
    "data": "2026-12-10",
    "testo": "Periodo coperto 7–10 dic. (cadenza ora triennale): 6 notizie (decreto del 9 dic. su firme elettroniche e operazioni di voto, rapporto NewsGuard e dati Viginum sulle ingerenze russe contro Glucksmann, Philippe e Attal, libro-programma di Philippe, Lisnard tra podcast e parlamentari, Le Pen e l'abbattimento fiscale dei pensionati dopo il 49.3, spread e scommesse secondo ING); nessun nuovo sondaggio dopo il 3 dic. (Sondax, Votons-2027; Wikipedia FR non raggiungibile, EN ferma al 19 nov.); media invariata (Le Pen 30,8, Mélenchon 17,8, Lisnard 13,9, Glucksmann 10,2, Philippe 8,0), scarti da Sondax e Votons-2027 sotto i 3 punti; calendario: Philippe a Berlino (10 dic., da verificare) e vicino a Rennes (12 dic.), Le Pen alla Riunione e a Mayotte (metà dic.), firme elettroniche dal 1° gen.; primi 9 invariati (Villepin 2,35 nono, Tondelier 1,87 decima); nuovo editoriale («Il bilancio 2027 entra nella campagna presidenziale»); schede invariate (nessun nuovo programma ufficiale con fonte primaria)."
@@ -1297,10 +1365,6 @@
   {
    "data": "2026-11-21",
    "testo": "6 notizie (candidatura e programma Villepin, Autain per Mélenchon, regole Arcom, Lisnard su Zemmour, programma Philippe); schede EP e DdV aggiornate; calendario: L'Après, Arcom, AMF 23–26 nov.; nessun nuovo sondaggio; ricerche su analisi e ingerenze senza novità datate; editoriale non dovuto."
-  },
-  {
-   "data": "2026-11-20",
-   "testo": "4 notizie (Tondelier pronta a una coalizione con Mélenchon e reazioni, dettagli delle primarie a destra, media Votons); calendario: voto Ecologisti e riunione sulle primarie; nessun nuovo sondaggio; editoriale non dovuto (ultimo del 19 nov.)."
   }
  ],
  "editoriali": [
