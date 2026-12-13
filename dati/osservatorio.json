@@ -911,7 +911,7 @@
   {
    "data": "2026-12-12",
    "tema": "Sondaggi",
-   "testo": "Elabe per BFMTV e La Tribune Dimanche (10–11 dicembre, circa 1.500 intervistati): a seconda delle ipotesi Le Pen oscilla tra 30 e 38,5%, Mélenchon tra 17 e 20, Lisnard tra 14,5 e 21, Glucksmann tra 11,5 e 17, Philippe tra 6,5 e 15,5. Al secondo turno Lisnard è dato al 50,5 contro Le Pen; più di quattro elettori su dieci dicono di poter cambiare idea, contro il 15% dell'elettorato di Le Pen. Notice non leggibile: il sondaggio non entra in media.",
+   "testo": "Elabe per BFMTV e La Tribune Dimanche (10–11 dicembre, circa 1.500 intervistati): a seconda delle ipotesi Le Pen oscilla tra 30 e 38,5%, Mélenchon tra 17 e 20, Lisnard tra 14,5 e 21, Glucksmann tra 11,5 e 17, Philippe tra 6,5 e 15,5. Al secondo turno Lisnard è dato al 50,5 contro Le Pen; più di quattro elettori su dieci dicono di poter cambiare idea, e gli elettorati di Le Pen e Mélenchon risultano i più sicuri della scelta. Notice non leggibile: il sondaggio non entra in media.",
    "fonte": "La Télé (Keystone-ATS) · Afreeque",
    "url": "https://latele.ch/articles/presidentielle-francaise-le-pen-devant-melenchon-et-lisnard",
    "verifica": true
@@ -1288,7 +1288,7 @@
  "registro": [
   {
    "data": "2026-12-13",
-   "testo": "Periodo coperto 10–13 dic. (cadenza triennale): aggiunti Ifop-Fiducial per LCI e Sud Radio (7–9 dic., 1.884; ipotesi 1, letta sulla notice) e Présitrack OpinionWay 5ª ondata per Les Échos e Radio Classique (8–9 dic., 945; valori da Wikimonde, forchette confermate da OpinionWay); Elabe per BFMTV (10–11 dic.) non in media perché la notice non era leggibile (solo forchette), aggiunto solo il duello Lisnard–Le Pen 50,5–49,5; duelli Ifop aggiornati; media: Lisnard +0,8 (circa 14,7), Mélenchon +0,3 (18,0), Le Pen 30,8, Glucksmann +0,4 (10,6), Philippe −0,3 (7,7), nessun movimento di almeno 1 punto; scarti da Sondax e Votons-2027 sotto i 3 punti; 8 notizie; calendario: comizio Lisnard a Eurexpo, Le Pen a Mayotte e alla Riunione, termine di fine gennaio per un eventuale anticipo del voto; primi 9 invariati (Villepin 2,05 nono, Dupont-Aignan 1,71 decimo, Tondelier 1,69); ingerenze: nessun nuovo caso datato nel periodo (Viginum, fact-checking)."
+   "testo": "Periodo coperto 10–13 dic. (cadenza triennale): aggiunti Ifop-Fiducial per LCI e Sud Radio (7–9 dic., 1.884; ipotesi 1, letta sulla notice) e Présitrack OpinionWay 5ª ondata per Les Échos e Radio Classique (8–9 dic., 945; valori da Wikimonde, forchette confermate da OpinionWay); Elabe per BFMTV (10–11 dic.) non in media perché la notice non era leggibile (solo forchette), aggiunto solo il duello Lisnard–Le Pen 50,5–49,5; duelli Ifop aggiornati; media: Lisnard +0,8 (circa 14,7), Mélenchon +0,3 (18,0), Le Pen 30,8, Glucksmann +0,4 (10,6), Philippe −0,3 (7,7), nessun movimento di almeno 1 punto; scarti da Sondax e Votons-2027 sotto i 3 punti; 8 notizie; calendario: comizio Lisnard a Eurexpo, Le Pen a Mayotte e alla Riunione, termine di fine gennaio per un eventuale anticipo del voto; primi 9 invariati (Villepin 2,05 nono, Dupont-Aignan 1,71 decimo, Tondelier 1,69); ingerenze: nessun nuovo caso datato nel periodo (Viginum, fact-checking). Nuovo editoriale («Tre sondaggi misurano la fragilità del voto Lisnard»); schede invariate (nessun nuovo programma ufficiale); risultato del voto degli Ecologisti atteso alle 10 del 13 dic., dopo la chiusura di questo aggiornamento: scheda di Tondelier da aggiornare al prossimo passaggio."
   },
   {
    "data": "2026-12-10",
@@ -1368,6 +1368,48 @@
   }
  ],
  "editoriali": [
+  {
+   "data": "2026-12-13",
+   "titolo": "Tre sondaggi misurano la fragilità del voto Lisnard",
+   "testo": [
+    "Tra il 7 e l'11 dicembre tre istituti hanno interrogato gli elettori francesi, e tutti collocano David Lisnard a ridosso di Jean-Luc Mélenchon. Ifop-Fiducial dà il sindaco di Cannes al 17 per cento contro il 18 del candidato insoumis, OpinionWay al 16 contro 18, Elabe in una forchetta tra 14,5 e 21 a seconda dei candidati presenti. Gli stessi sondaggi registrano però un dato che le sole intenzioni di voto non mostrano: tra i candidati di testa, il consenso per Lisnard è il meno consolidato. È la caratteristica della sua ascesa da tenere presente quando si leggono le medie.",
+    "Secondo Ifop si dice certo della propria scelta il 53 per cento di chi indica Lisnard, contro l'86 per cento degli elettori di Marine Le Pen e l'85 di quelli di Mélenchon. Elabe trova che più di quattro intervistati su dieci potrebbero cambiare idea prima del voto, e che gli elettorati più stabili restano quelli della candidata del Rassemblement national e del leader della France insoumise. Nella media di questa pagina, che considera l'ultimo sondaggio di otto istituti, Lisnard sale a circa 14,7 per cento, otto decimi in più rispetto al 10 dicembre, con valori che vanno dal 9 di YouGov al 17,5 di Odoxa. Mélenchon è a 18, circa tre punti sopra. Con un elettorato così mobile, uno scarto di questa ampiezza rientra nell'incertezza ordinaria dei sondaggi a quattro mesi dal primo turno.",
+    "Una nota pubblicata l'8 dicembre dalla Fondation Jean-Jaurès, di area socialdemocratica, aiuta a capire da dove provenga questo voto. Antoine Bristielle ha seguito nell'Enquête électorale del Cevipof gli elettori che a settembre indicavano altri candidati e oggi scelgono Lisnard: il 48 per cento viene da Bruno Retailleau, il 24 da Édouard Philippe, l'8 da Le Pen. I tre gruppi hanno storie diverse. Chi lascia Retailleau è più liberista di chi gli resta fedele. Chi lascia Philippe è più critico verso Emmanuel Macron e più preoccupato di immigrazione e sicurezza. Chi lascia Le Pen è più istruito e nel 2022 aveva votato Macron molto più spesso degli elettori rimasti al RN, il 27 contro l'8 per cento. Il terreno comune è la richiesta di ridurre spesa e impiego pubblico. Bristielle osserva tuttavia che gli orientamenti liberisti riguardano circa il 17 per cento dei francesi e richiama le fiammate di Éric Zemmour e Valérie Pécresse nell'autunno 2021, poi rientrate.",
+    "La condotta del candidato tiene conto di questa composizione. A «L'Heure de vérité», su France 2, il 10 dicembre Lisnard ha confermato le misure che lo distinguono, dal taglio di 200 miliardi di spesa in cinque anni alla disindicizzazione parziale e temporanea delle pensioni sopra i 2.200 euro, e ha ripetuto che accetterà un confronto con Philippe, Gabriel Attal e Retailleau solo all'interno di primarie concluse da un voto. È plausibile che il rifiuto di un dibattito senza voto miri a convertire un vantaggio nei sondaggi, reversibile per definizione, in un'investitura più difficile da rimettere in discussione. Philippe, contrario alle primarie, lavora sui tempi lunghi: un programma in due tomi, il secondo atteso a gennaio, e una serie di riunioni in provincia, come quella del 12 dicembre nei pressi di Rennes.",
+    "I duelli di secondo turno spiegano l'attenzione che parte dei parlamentari di destra e del centro riserva al sindaco di Cannes. Ifop lo dà alla pari con Le Pen, Elabe al 50,5 per cento, Odoxa al 53 nella rilevazione di inizio dicembre: tra i candidati testati è l'unico che non risulti battuto da Le Pen. Questi numeri poggiano tuttavia sugli stessi elettori incerti del primo turno. Il Rassemblement national attacca Lisnard da settimane: a fine novembre, su BFMTV, Jordan Bardella lo ha definito un «contrebandier du macronisme».",
+    "La prima prova fuori dai sondaggi è fissata per questo pomeriggio. Alle 15, al parco esposizioni Eurexpo di Chassieu, alle porte di Lione, il comitato di Lisnard attende circa 10.000 persone per il primo grande comizio della campagna, dopo aver raddoppiato la capienza della sala. Nel marzo 2024, a Villeurbanne, un suo incontro ne aveva riunite 600."
+   ],
+   "fonti": [
+    [
+     "Notice Ifop-Fiducial per LCI e Sud Radio (Commission des sondages)",
+     "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf"
+    ],
+    [
+     "Sud Radio, sondaggio Ifop",
+     "https://www.sudradio.fr/ifop/exclu-presidentielle-2027-david-lisnard-toujours-plus-haut"
+    ],
+    [
+     "OpinionWay, Présitrack 5ª ondata",
+     "https://www.opinion-way.com/fr/publications/presitrack-2027-vague-5-2026-25017/"
+    ],
+    [
+     "La Télé (ATS), sondaggio Elabe",
+     "https://latele.ch/articles/presidentielle-francaise-le-pen-devant-melenchon-et-lisnard"
+    ],
+    [
+     "Fondation Jean-Jaurès, A. Bristielle",
+     "https://www.jean-jaures.org/publication/un-electorat-trois-trajectoires-les-ressorts-de-la-percee-de-david-lisnard/"
+    ],
+    [
+     "DH (AFP), Lisnard a «L'Heure de vérité»",
+     "https://www.dhnet.be/dernieres-depeches/2026/12/10/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes-CWOOO44Z6VC3PLZAMNIKGGB6RY/"
+    ],
+    [
+     "Europe 1, comizio di Lione",
+     "https://www.europe1.fr/politique/election-presidentielle-2027-a-lyon-ce-dimanche-david-lisnard-veut-marquer-les-esprits-pour-son-premier-grand-meeting-1256816"
+    ]
+   ]
+  },
   {
    "data": "2026-12-10",
    "titolo": "Il bilancio 2027 entra nella campagna presidenziale",
