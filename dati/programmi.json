@@ -30,7 +30,7 @@
   "id": "JLM",
   "stato": "Programma completo: L'Avenir en commun 2027 (1.069 misure)",
   "statoClass": "ok",
-  "bio": "Fondatore di LFI; quarta candidatura, annunciata il 3 maggio 2026 su TF1. Ha rifiutato ogni primaria.",
+  "bio": "Fondatore di LFI; quarta candidatura, annunciata il 3 maggio 2026 su TF1. Ha rifiutato ogni ipotesi di primarie. Dal 13 dicembre 2026 è sostenuto anche dagli Ecologisti, che hanno approvato con il 67% un accordo di coalizione con LFI.",
   "interna": "Assemblea costituente per una VI Repubblica. Abrogazione della legge France Travail (15 ore di attività obbligatorie). Servizio civile-ecologico obbligatorio di nove mesi pagato al SMIC, al posto del servizio militare volontario. «100% Sécu»: le mutue complementari integrate nella Sicurezza sociale.",
   "estera": "Uscita «immediata» dal comando integrato della NATO e, per tappe, dall'organizzazione. Disobbedienza alle regole UE incompatibili con il programma. Politica estera non allineata.",
   "economia": "SMIC a 1.700 € netti per decreto; salari indicizzati all'inflazione; punto d'indice dei dipendenti pubblici +10%. Pensione a 60 anni con 40 annualità. «Garanzia d'autonomia» al livello della soglia di povertà (1.337 €). ISF climatico e tassa Zucman sui grandi patrimoni. Il costo netto non è stimato in modo verificabile.",
@@ -46,6 +46,10 @@
    [
     "Ouest-France",
     "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-le-programme-de-jean-luc-melenchon-lavenir-en-commun-promet-beaucoup-sans-financement-precis-0abf0f40-d9ec-11f1-81f5-8e32b0872d76"
+   ],
+   [
+    "Public Sénat, voto degli Ecologisti",
+    "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon"
    ]
   ]
  },
@@ -101,20 +105,36 @@
  },
  {
   "id": "DL",
-  "stato": "Programma sul sito di Nouvelle Énergie; poche fonti indipendenti",
+  "stato": "Programma tematico sul sito di Nouvelle Énergie (aggiornato in ottobre); altre misure annunciate a Lione il 13 dicembre",
   "statoClass": "warn",
-  "bio": "Sindaco di Cannes dal 2014, presidente dell'Associazione dei sindaci di Francia. Lascia LR il 31 marzo 2026 e si candida. In crescita nei sondaggi da ottobre.",
-  "interna": "Primaria aperta di destra e centro (la chiede dalla primavera). Scuola, autorità, semplificazione amministrativa.",
-  "estera": "Non documentato da fonte affidabile.",
-  "economia": "Linea liberale: riduzione del perimetro dello Stato e del numero di dipendenti pubblici, concentrazione sulle funzioni regaliane. Una fonte riporta circa 200 miliardi di risparmi e 120 miliardi destinati ad aumentare i salari netti: dato da verificare sul programma ufficiale.",
+  "bio": "Sindaco di Cannes dal 2014, presidente dell'Associazione dei sindaci di Francia (rieletto il 25 novembre 2026 con circa il 72%; si mette in riserva dal 15 gennaio). Lascia LR il 31 marzo 2026 e si candida. In crescita nei sondaggi da ottobre, terzo nella media.",
+  "interna": "Riforme per ordinanza e referendum nei primi 200 giorni; articolo 11 esteso a immigrazione, giustizia minorile e organizzazione territoriale. Soppressione della carta scolastica e fondi pubblici che seguono la scelta dei genitori. Soppressione delle agenzie regionali di sanità. Immigrazione per quote, decadenza della nazionalità estesa, 20.000 nuovi posti in carcere.",
+  "estera": "Nuovo trattato europeo che rafforzi Consiglio europeo e Parlamento rispetto a Commissione, Corte di giustizia e BCE; referendum nazionale in caso di blocco dovuto a norme sovranazionali. Sull'Ucraina, pace negoziata che non sia una capitolazione. Abrogazione dell'accordo franco-algerino del 1968. Posizione sulla NATO non documentata da fonte affidabile.",
+  "economia": "Taglio della spesa di 200 miliardi in cinque anni, di cui 80 nel primo anno di applicazione (dal 2028, secondo il discorso di Lione): 120 ai salari netti, 40 alle imposte di produzione, 40 al debito, secondo il sito del movimento. CSG sul lavoro dal 9,2 al 6,2%, uscita dalle 35 ore. Pensione legale a 65 anni, con una quota obbligatoria a capitalizzazione; disindicizzazione parziale e temporanea delle pensioni sopra i 2.200 euro. Cifre del candidato, senza stima indipendente letta.",
   "fonti": [
    [
     "Nouvelle Énergie (programma)",
     "https://www.unenouvelleenergie.fr/notre-programme/"
    ],
    [
-    "Votons-2027",
-    "https://votons-2027.fr/candidats/lisnard/programme"
+    "Nouvelle Énergie (Europa e istituzioni)",
+    "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/"
+   ],
+   [
+    "Nouvelle Énergie (pensioni)",
+    "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-sauver-le-systeme-de-retraites/"
+   ],
+   [
+    "LyonMag, 13 dic. 2026",
+    "https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027"
+   ],
+   [
+    "Le Rempart (testata di destra), 13 dic. 2026",
+    "https://www.le-rempart.org/articles/613"
+   ],
+   [
+    "Repère 2027",
+    "https://repere2027.fr/programmes/david-lisnard/"
    ]
   ]
  },
@@ -141,8 +161,8 @@
   "id": "GA",
   "stato": "Dati insufficienti: nessun programma pubblicato",
   "statoClass": "warn",
-  "bio": "Ex primo ministro (2024), segretario generale di Renaissance; candidatura ufficializzata il 22 maggio 2026. Sotto il 6% nei sondaggi recenti.",
-  "interna": "Propone una «coalizione dei democratici»; favorevole alle primarie di destra e centro. Ha attaccato Le Pen per la «pressione» sulla Cassazione.",
+  "bio": "Ex primo ministro (2024), segretario generale di Renaissance; candidatura ufficializzata il 22 maggio 2026 e confermata il 14 dicembre, dopo aver preso atto che le primarie di destra e centro non si terranno. Sotto il 6% nei sondaggi recenti.",
+  "interna": "Propone una «coalizione dei democratici»; ha sostenuto le primarie di destra e centro fino al 14 dicembre. Ha attaccato Le Pen per la «pressione» sulla Cassazione.",
   "estera": "Non documentato da fonte affidabile.",
   "economia": "Non documentato da fonte affidabile.",
   "fonti": [
@@ -153,33 +173,10 @@
    [
     "Europe 1",
     "https://www.europe1.fr/node/968340"
-   ]
-  ]
- },
- {
-  "id": "MT",
-  "stato": "Accordo di coalizione con LFI a sostegno di Mélenchon annunciato il 30 novembre; candidatura ancora formalmente in piedi fino al voto degli iscritti del 10–13 dicembre",
-  "statoClass": "warn",
-  "bio": "Segretaria nazionale degli Ecologisti dal dicembre 2022, consigliera municipale a Hénin-Beaumont. Designata dal partito con l'86% per primarie unitarie della sinistra che poi non si sono tenute. Il 30 novembre 2026 ha annunciato un accordo di coalizione di governo, programmatica e legislativa con LFI a sostegno di Mélenchon (95 circoscrizioni legislative agli Ecologisti); se gli iscritti lo approvano nel voto del 10–13 dicembre, rinuncia alla candidatura. Una parte del partito, con Jadot, guardava a Glucksmann.",
-  "interna": "Pianificazione ecologica con obiettivi vincolanti; piano nazionale di adattamento al cambiamento climatico da 7 miliardi l'anno fino al 2032; «ticket climat» per rendere accessibili i trasporti pubblici; fondo per l'adattamento del litorale. Il partito chiede un'Assemblea costituente per superare le istituzioni della V Repubblica.",
-  "estera": "Sostegno politico, militare ed economico all'Ucraina, con stop immediato alle importazioni di gas, uranio e fertilizzanti russi e bielorussi; integrità territoriale nei confini del 1991. Europa federale e difesa comune europea, secondo il testo d'orientamento del partito (aprile 2025).",
-  "economia": "Salario minimo a 2.000 € lordi al mese dal 2027. ISF climatico e tassa Zucman sui grandi patrimoni; prelievo aggiuntivo del 10% sulle eredità oltre i 4 milioni. Uscita progressiva dal nucleare verso le rinnovabili. Pensione a 62 anni (secondo France-Vote).",
-  "fonti": [
-   [
-    "Votons-2027 (misure dal programma ufficiale)",
-    "https://votons-2027.fr/candidats/tondelier/programme"
    ],
    [
-    "France-Vote",
-    "https://www.france-vote.fr/actualites/programme-marine-tondelier-2027"
-   ],
-   [
-    "Public Sénat – voto di dicembre",
-    "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-les-ecologistes-reportent-lheure-du-choix-a-decembre-marine-tondelier-toujours-en-lice"
-   ],
-   [
-    "RFI, accordo Ecologisti–LFI (30 nov. 2026)",
-    "https://www.shango.media/rfi-presidentielle-2027-marine-tondelier-annonce-un-accord-de-coalition-avec-lfi-12103661"
+    "Boursorama (AFP), 14 dic. 2026",
+    "https://www.boursorama.com/actualite-economique/actualites/presidentielle-attal-prend-acte-de-l-absence-de-primaire-et-entend-maintenir-sa-candidature-04accabce7be9456e4e4c225d7beb133"
    ]
   ]
  },
