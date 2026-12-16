@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-16",
- "aggiornato_ora": "06:37",
+ "aggiornato_ora": "06:38",
  "metodo": {
   "finestra_giorni": 45,
   "emivita_giorni": 14,
@@ -1363,7 +1363,7 @@
  "registro": [
   {
    "data": "2026-12-16",
-   "testo": "Periodo coperto 13–16 dic.: aggiunti Elabe per BFMTV e La Tribune Dimanche (10–11 dic., 1.420 iscritti; ipotesi 1, letta sulla notice), che sostituisce in media quello del 12–13 nov., e OpinionWay per CNews (14–15 dic., 1.032; valori da Le JDD ed Europe 1, date, campione e candidati minori dal solo Polling Forecast, notice non trovata), che sostituisce in media il Présitrack dell'8–9 dic.; media: Le Pen 30,4 (−0,3), Mélenchon 18,1, Lisnard 15,0 (+0,3), Glucksmann 10,7, Philippe 7,2 (−0,5), nessun movimento di almeno 1 punto; scarti da Sondax e Votons-2027 sotto i 3 punti; duelli Elabe e OpinionWay aggiornati; blocco solidità sostituito con Elabe di dicembre (42% di indecisi; il 44% di confronto è quello che Elabe riferisce alla «même époque», letto come dicembre 2021); trasferimenti lasciati a Toluna Harris, più dettagliati di quelli Elabe; 8 notizie nuove; calendario: udienza della Cassazione del 4 marzo, comizio di Le Pen a Vannes, riserva di Lisnard all'AMF, primarie di destra e centro archiviate da Attal, comizio di Mélenchon in Guadalupa corretto al 17 dic.; scheda di Tondelier tolta per il ritiro dopo il voto degli Ecologisti (67%); scheda Lisnard riscritta, schede Mélenchon e Attal aggiornate; primi 9 invariati (Villepin 2,15 nono, Dupont-Aignan 1,8 decimo); ingerenze: nessun nuovo caso datato (Viginum, fact-checking); da verificare: decisione sulle QPC di Le Pen (oggi), esito della riunione sulle date, voto de L'Après; Wikipedia FR, LCP e CNews solo in parte raggiungibili."
+   "testo": "Periodo coperto 13–16 dic.: aggiunti Elabe per BFMTV e La Tribune Dimanche (10–11 dic., 1.420 iscritti; ipotesi 1, letta sulla notice), che sostituisce in media quello del 12–13 nov., e OpinionWay per CNews (14–15 dic., 1.032; valori da Le JDD ed Europe 1, date, campione e candidati minori dal solo Polling Forecast, notice non trovata), che sostituisce in media il Présitrack dell'8–9 dic.; media: Le Pen 30,4 (−0,3), Mélenchon 18,1, Lisnard 15,0 (+0,3), Glucksmann 10,7, Philippe 7,2 (−0,5), nessun movimento di almeno 1 punto; scarti da Sondax e Votons-2027 sotto i 3 punti; duelli Elabe e OpinionWay aggiornati; blocco solidità sostituito con Elabe di dicembre (42% di indecisi; il 44% di confronto è quello che Elabe riferisce alla «même époque», letto come dicembre 2021); trasferimenti lasciati a Toluna Harris, più dettagliati di quelli Elabe; 8 notizie nuove; calendario: udienza della Cassazione del 4 marzo, comizio di Le Pen a Vannes, riserva di Lisnard all'AMF, primarie di destra e centro archiviate da Attal, comizio di Mélenchon in Guadalupa corretto al 17 dic.; scheda di Tondelier tolta per il ritiro dopo il voto degli Ecologisti (67%); scheda Lisnard riscritta, schede Mélenchon e Attal aggiornate; primi 9 invariati (Villepin 2,15 nono, Dupont-Aignan 1,8 decimo); ingerenze: nessun nuovo caso datato (Viginum, fact-checking); da verificare: decisione sulle QPC di Le Pen (oggi), esito della riunione sulle date, voto de L'Après; Wikipedia FR, LCP e CNews solo in parte raggiungibili. Nuovo editoriale («Senza primarie, la destra si affida ai sondaggi»)."
   },
   {
    "data": "2026-12-13",
@@ -1443,6 +1443,72 @@
   }
  ],
  "editoriali": [
+  {
+   "data": "2026-12-16",
+   "titolo": "Senza primarie, la destra si affida ai sondaggi",
+   "testo": [
+    "Domenica 13 dicembre, alle dieci del mattino, Marine Tondelier ha annunciato che il 67 per cento degli iscritti Ecologisti aveva approvato l'accordo con La France insoumise, e con esso la propria rinuncia alla candidatura. Il giorno dopo, sul Figaro, Gabriel Attal ha preso atto che le primarie della destra e del centro non si terranno e ha confermato che resterà in corsa. In poco più di ventiquattro ore una parte della sinistra ha ridotto il numero dei propri candidati con un voto interno, mentre a destra e al centro è venuta meno la procedura discussa da fine ottobre per fare altrettanto. La selezione, da quel lato, resta affidata ai sondaggi e alle rinunce volontarie.",
+    "Attal ne attribuisce la responsabilità a Édouard Philippe, contrario alle primarie, e considera decaduta anche l'intesa che prevedeva, a febbraio, il ritiro a favore del meglio piazzato. Esclude inoltre di sostenere David Lisnard, al quale rimprovera di non chiudere a un governo con l'estrema destra. Bruno Retailleau si muove in direzione opposta: al Journal du dimanche, testata del gruppo Bolloré, ha indicato in Lisnard il candidato a lui più vicino, pur proseguendo la campagna. L'eurodeputato dei Républicains François-Xavier Bellamy ha aggiunto che i due non si affronteranno al primo turno. È plausibile che il riordino avvenga quindi per accordi bilaterali, il primo dei quali riguarderebbe la destra e lascerebbe divisi i due candidati venuti dalla maggioranza di Emmanuel Macron.",
+    "Le rilevazioni danno a Lisnard un vantaggio netto in questo confronto. Nella media di questa pagina è al 15 per cento, contro il 7 di Philippe e il 3 di Attal e di Retailleau. L'ultimo OpinionWay per CNews, chiuso il 15 dicembre, lo colloca al 18, un punto sotto Jean-Luc Mélenchon. Elabe, che ha interrogato gli elettori il 10 e l'11 dicembre, misura quanto conti il numero dei concorrenti: con tutti e quattro in campo Lisnard ottiene il 14,5 per cento e Mélenchon il 17; da solo sale al 21 e supera di due punti il candidato insoumis. Se il candidato unico fosse Philippe, si fermerebbe al 15,5. Sono differenze vicine ai margini d'errore dell'istituto, e il 58 per cento di chi sceglie Lisnard dice di poter ancora cambiare idea.",
+    "Il comizio di Lione ha offerto agli avversari un bersaglio più definito. Davanti a circa 15.000 persone, secondo gli organizzatori, Lisnard ha promesso tre punti di CSG in meno sui salari, 80 miliardi di tagli alla spesa dal 2028 e una quota obbligatoria di pensione a capitalizzazione. Il politologo Luc Rouban, del Cevipof, intervistato da La Libre Belgique, respinge l'idea di una bolla creata dai social e vede un elettorato che va dagli ex macroniani a chi aveva votato Éric Zemmour. Nota però imprecisioni sulla politica estera e sulla riduzione di 400.000 posti pubblici. La stessa domenica Mélenchon lo ha attaccato dalla Martinica sulla Sécurité sociale e sui servizi pubblici; due giorni dopo, dalla Riunione, Marine Le Pen ha definito la sua deregolamentazione una forma di radicalità.",
+    "Anche a sinistra la riduzione dei candidati ha un costo. Il 14 dicembre circa settanta tra eletti e militanti ecologisti, nessuno dei quali parlamentare, hanno annunciato il passaggio al partito di Yannick Jadot, vicino a Raphaël Glucksmann. Il contributo aritmetico del ritiro è modesto: nella media Tondelier valeva meno del 2 per cento, e Mélenchon resta intorno al 18. L'accordo pesa di più sulle legislative, dove agli Ecologisti andrebbero 95 circoscrizioni. Glucksmann, vicino all'11 per cento, e Fabien Roussel rimangono candidati, sicché la sinistra si presenta comunque divisa.",
+    "Il calendario lascia a destra e centro poche occasioni di confronto. La prima è il dibattito davanti ai parlamentari ipotizzato per il 12 gennaio, al quale Lisnard non aveva aderito perché chiedeva che si concludesse con un voto. Tre giorni dopo il sindaco di Cannes si metterà in riserva dalla presidenza dell'Associazione dei sindaci di Francia per dedicarsi alla campagna. Il termine ultimo è quello delle candidature: le firme di cinquecento eletti vanno depositate al Conseil constitutionnel entro le 18 del 12 marzo."
+   ],
+   "fonti": [
+    [
+     "Public Sénat – Il voto degli Ecologisti",
+     "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon"
+    ],
+    [
+     "Public Sénat – Le uscite verso il partito di Jadot",
+     "https://www.publicsenat.fr/actualites/politique/70-elus-quittent-eelv-pour-rejoindre-yannick-jadot-une-mise-en-scene-politique-du-micro-parti-satellite-de-glucksmann-selon-le-senateur-thomas-dossus"
+    ],
+    [
+     "Boursorama (AFP) – Attal e le primarie",
+     "https://www.boursorama.com/actualite-economique/actualites/presidentielle-attal-prend-acte-de-l-absence-de-primaire-et-entend-maintenir-sa-candidature-04accabce7be9456e4e4c225d7beb133"
+    ],
+    [
+     "LCP – Attal mantiene la candidatura",
+     "https://lcp.fr/actualites/presidentielle-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa"
+    ],
+    [
+     "Le JDD (gruppo Bolloré) – Bellamy e Retailleau su Lisnard",
+     "https://www.lejdd.fr/politique/presidentielle-2027-francois-xavier-bellamy-assure-que-bruno-retailleau-et-david-lisnard-ne-seront-pas-candidats-lun-contre-lautre-191278"
+    ],
+    [
+     "Le JDD (gruppo Bolloré) – OpinionWay per CNews",
+     "https://www.lejdd.fr/politique/presidentielle-2027-david-lisnard-talonne-melenchon-et-devance-le-pen-au-second-tour-191482"
+    ],
+    [
+     "Commission des sondages – Notice Elabe",
+     "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf"
+    ],
+    [
+     "Elabe – Sicurezza della scelta",
+     "https://elabe.fr/presidentielle-2027-decembre/"
+    ],
+    [
+     "LyonMag – Il comizio di Lisnard",
+     "https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027"
+    ],
+    [
+     "La Libre Belgique – Intervista a Luc Rouban",
+     "https://www.lalibre.be/international/2026/12/13/presidentielle-2027-david-lisnard-cest-lhomme-de-la-convergence-Z5K7HQT54BEPNAZFTJSMCVDP5Y/"
+    ],
+    [
+     "Entrevue – Mélenchon in Martinica",
+     "https://entrevue.fr/politique/en-martinique-jean-luc-melenchon-fait-de-david-lisnard-sa-nouvelle-cible/"
+    ],
+    [
+     "Ouest-France – Diretta del 15 dicembre",
+     "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-la-deregulation-generalisee-de-david-lisnard-est-une-forme-de-radicalite-tacle-marine-le-pen-bfd9d516-2405-4484-ac5a-d91c7120ad53"
+    ],
+    [
+     "Orange (6Médias) – Lisnard e la presidenza dell'AMF",
+     "https://actu.orange.fr/politique/presidentielle-2027-david-lisnard-se-met-en-retrait-de-l-association-des-maires-de-france-l-express-via-6medias-CNT000002uhgBE.html"
+    ]
+   ]
+  },
   {
    "data": "2026-12-13",
    "titolo": "Tre sondaggi misurano la fragilità del voto Lisnard",
