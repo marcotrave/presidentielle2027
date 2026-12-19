@@ -649,7 +649,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 50px;colo
       document.getElementById('potenziale').innerHTML = `<h3 style="margin-bottom:6px">Potenziale elettorale</h3>
         <p class="small muted" style="margin:0 0 10px">Quota di francesi che «potrebbero votare» per ciascuno (barra chiara) e media attuale delle intenzioni di voto (barra piena). Le due misure hanno basi diverse e non si sottraggono: la distanza indica solo quanto spazio teorico c'è oltre il voto dichiarato.</p>
         ${rows}<div class="small muted" style="margin-top:8px">Altri nomi testati: ${Pt.altri.map(a=>`${esc(a[0])} ${a[1]}%`).join(', ')}.</div>
-        <div class="src2">Fonte: <a href="${esc(Pt.url)}">${esc(Pt.fonte)}</a>, ${dIt(Pt.data)}. Lisnard, Zemmour e Tondelier non hanno un valore pubblicato sul totale degli elettori.</div>`;
+        <div class="src2">Fonte: <a href="${esc(Pt.url)}">${esc(Pt.fonte)}</a>, ${dIt(Pt.data)}.${Pt.nota?' '+esc(Pt.nota):''}</div>`;
     }
     if (T){
       document.getElementById('trasf-sub').innerHTML = `Come si distribuirebbero gli elettori del primo turno nei tre duelli più testati. Fonte: <a href="${esc(T.url)}">${esc(T.fonte)}</a>, ${dIt(T.data)}. L'istituto pubblica frazioni arrotondate («6 su 10»): le barre le riportano così, la parte tratteggiata è astensione o quota non precisata.`;

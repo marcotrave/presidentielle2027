@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-19",
- "aggiornato_ora": "06:44",
+ "aggiornato_ora": "09:17",
  "metodo": {
   "finestra_giorni": 45,
   "emivita_giorni": 14,
@@ -1465,7 +1465,7 @@
  "registro": [
   {
    "data": "2026-12-19",
-   "testo": "Periodo coperto 16–19 dic.: aggiunti Ifop per LCI, Le Figaro e Sud Radio (14–16 dic., 1.605 iscritti; offerta allargata, letta sulla notice), che sostituisce in media quello del 7–9 dic., e YouGov per HuffPost (9–15 dic., 1.045; ipotesi principale dell'istituto, letta sul rapporto), che sostituisce quello di novembre; OpinionWay per CNews e Présitrack verificati sulle notices (campioni corretti in 1.001 e 944 iscritti, Arthaud da 1 a 0 nel primo); duelli Ifop e YouGov aggiornati; media: Le Pen 30,5 (+0,1), Mélenchon 17,8 (−0,3), Lisnard 15,3 (+0,3), Glucksmann 11,1 (+0,4), Philippe 6,8 (−0,5), nessun movimento di almeno 1 punto; scarti da Sondax e Votons-2027 sotto i 3 punti; primi 9 invariati (Villepin 2,1 nono, Dupont-Aignan 1,9 decimo); 8 notizie; QPC di Le Pen respinte il 16 dic. (chiude la voce da verificare del 16), voto de L'Après acquisito; calendario: lista dei candidati, decreto di convocazione, comizi di gennaio; schede Le Pen, Mélenchon, Glucksmann e Attal aggiornate; solidità lasciata a Elabe (dati Ifop disponibili ma testo della pagina legato a Elabe); potenziale non aggiornato: l'ondata Toluna Harris del 10 dic. (Le Pen 40, Lisnard 29 secondo Cannes Tendances) non è stata trovata completa, e la nota fissa in index.html dice ancora che Lisnard non ha un valore pubblicato; ingerenze: nessun nuovo caso attribuito, NewsGuard (società privata) aggiorna il conteggio a 245 contenuti falsi; da verificare: esito della riunione del 15 dic. sulle date e posizione del RN (fonti discordanti); Wikipedia FR, franceinfo e CNews non raggiungibili. Nuovo editoriale («Ricorso Le Pen, la lista precede la sentenza»)."
+   "testo": "Periodo coperto 16–19 dic.: aggiunti Ifop per LCI, Le Figaro e Sud Radio (14–16 dic., 1.605 iscritti; offerta allargata, letta sulla notice), che sostituisce in media quello del 7–9 dic., e YouGov per HuffPost (9–15 dic., 1.045; ipotesi principale dell'istituto, letta sul rapporto), che sostituisce quello di novembre; OpinionWay per CNews e Présitrack verificati sulle notices (campioni corretti in 1.001 e 944 iscritti, Arthaud da 1 a 0 nel primo); duelli Ifop e YouGov aggiornati; media: Le Pen 30,5 (+0,1), Mélenchon 17,8 (−0,3), Lisnard 15,3 (+0,3), Glucksmann 11,1 (+0,4), Philippe 6,8 (−0,5), nessun movimento di almeno 1 punto; scarti da Sondax e Votons-2027 sotto i 3 punti; primi 9 invariati (Villepin 2,1 nono, Dupont-Aignan 1,9 decimo); 8 notizie; QPC di Le Pen respinte il 16 dic. (chiude la voce da verificare del 16), voto de L'Après acquisito; calendario: lista dei candidati, decreto di convocazione, comizi di gennaio; schede Le Pen, Mélenchon, Glucksmann e Attal aggiornate; solidità lasciata a Elabe (dati Ifop disponibili ma testo della pagina legato a Elabe); potenziale aggiornato alla 10ª ondata Toluna Harris (27–29 ott., 989 iscritti; ora con Lisnard, 24), l'ultima completa; dell'ondata del 10 dic. noti solo Le Pen 40 e Lisnard 29 (Cannes Tendances); in index.html, su richiesta di Marco, la nota fissa sul potenziale è sostituita dal campo «nota» del blocco; ingerenze: nessun nuovo caso attribuito, NewsGuard (società privata) aggiorna il conteggio a 245 contenuti falsi; da verificare: esito della riunione del 15 dic. sulle date e posizione del RN (fonti discordanti); Wikipedia FR, franceinfo e CNews non raggiungibili. Nuovo editoriale («Ricorso Le Pen, la lista precede la sentenza»)."
   },
   {
    "data": "2026-12-16",
@@ -2155,25 +2155,34 @@
   ]
  },
  "potenziale": {
-  "fonte": "Toluna Harris Interactive per CommStrat / L'Opinion",
-  "data": "2026-10-08",
-  "url": "https://tolunacorporate.com/fr/lopinion-des-francais-a-legard-de-la-presidentielle-7/",
+  "fonte": "Toluna Harris Interactive per CommStrat / L'Opinion, 10ª ondata",
+  "data": "2026-10-29",
+  "url": "https://tolunacorporate.com/wp-content/uploads/2026/11/Rapport-Toluna-Suivi-du-potentiel-de-vote-a-la-presidentielle-Commstrat-V10-Novembre-2026.pdf",
   "valori": {
-   "LP": 40,
+   "LP": 46,
+   "RG": 26,
    "EP": 25,
-   "GA": 24,
-   "RG": 22,
-   "BR": 20,
-   "JLM": 15
+   "BR": 25,
+   "DL": 24,
+   "GA": 21,
+   "EZ": 19,
+   "NDA": 16,
+   "DdV": 15,
+   "JLM": 14,
+   "FR": 12
   },
   "altri": [
    [
-    "François Hollande",
-    19
+    "Sarah Knafo",
+    22
    ],
    [
     "Jean-Louis Borloo",
     19
+   ],
+   [
+    "François Hollande",
+    18
    ],
    [
     "Sébastien Lecornu",
@@ -2181,9 +2190,14 @@
    ],
    [
     "Natacha Polony",
+    12
+   ],
+   [
+    "Teddy Riner",
     10
    ]
-  ]
+  ],
+  "nota": "Rilevazione del 27–29 ottobre su 989 iscritti alle liste elettorali, precedente alla salita di Lisnard nelle intenzioni di voto. Dell'ondata del 10 dicembre sono noti solo due valori, da una testata locale (Cannes Tendances): Le Pen 40%, Lisnard 29%."
  },
  "trasferimenti": {
   "fonte": "Toluna Harris Interactive per M6 / RTL / L'Express",
