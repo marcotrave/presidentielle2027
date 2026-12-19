@@ -3,7 +3,7 @@
   "id": "LP",
   "stato": "Programma presentato per tappe, nessun testo completo",
   "statoClass": "warn",
-  "bio": "Deputata, capogruppo RN all'Assemblea; quarta candidatura. Condannata in appello il 7 luglio 2026 (ineleggibilità ridotta, quindi eleggibile); ricorso in Cassazione pendente.",
+  "bio": "Deputata, capogruppo RN all'Assemblea; quarta candidatura. Condannata in appello il 7 luglio 2026 (ineleggibilità ridotta, quindi eleggibile); ricorso in Cassazione pendente, con udienza il 4 marzo 2027 dopo il rigetto delle questioni di costituzionalità (16 dicembre). Il 18 dicembre dichiara di non volerlo ritirare «per ora».",
   "interna": "Referendum costituzionale sull'immigrazione appena eletta; «preferenza nazionale» in Costituzione per prestazioni sociali e casa popolare; forte riduzione dell'immigrazione legale, restrizione del droit du sol. «Tolleranza zero» sulla sicurezza. Divieto progressivo del velo; esclusione da scuola degli over 16 autori di danneggiamenti.",
   "estera": "Dissuasione nucleare strettamente nazionale. Aiuto finanziario all'Ucraina ridotto, sostegno militare mantenuto; disponibile a incontrare Zelensky. Contributo netto della Francia al bilancio UE limitato a 5 miliardi l'anno; Europa «à la carte» senza uscita da UE ed euro. Uscita a termine dal comando integrato NATO (secondo France-Vote). Il 3 dicembre 2026, davanti all'Association de la presse diplomatique, annuncia che da presidente denuncerebbe il riconoscimento francese dello Stato di Palestina (settembre 2025), finché quello Stato resti controllato da Hamas.",
   "economia": "Abrogare la riforma 2023: pensione a 62 anni con 42 annualità, 60 per chi ha iniziato prima dei 20; un pilastro a capitalizzazione «volontaria» (dettagli il 17 novembre). 140 miliardi di risparmi dichiarati, calo delle imposte sulla produzione, regola d'oro di bilancio via referendum. Pensioni minime a 1.000 €.",
@@ -23,6 +23,10 @@
    [
     "Euronews, 3 dic. 2026 (Palestina)",
     "https://www.euronews.com/2026/12/03/marine-le-pen-vows-to-scrap-frances-recognition-of-palestine-if-elected-president-in-2027"
+   ],
+   [
+    "Sud Radio (AFP), 18 dic. 2026 (ricorso)",
+    "https://www.sudradio.fr/societe/marine-le-pen-ne-voit-aucune-raison-pour-linstant-de-retirer-son-pourvoi-en-cassation"
    ]
   ]
  },
@@ -30,7 +34,7 @@
   "id": "JLM",
   "stato": "Programma completo: L'Avenir en commun 2027 (1.069 misure)",
   "statoClass": "ok",
-  "bio": "Fondatore di LFI; quarta candidatura, annunciata il 3 maggio 2026 su TF1. Ha rifiutato ogni ipotesi di primarie. Dal 13 dicembre 2026 è sostenuto anche dagli Ecologisti, che hanno approvato con il 67% un accordo di coalizione con LFI.",
+  "bio": "Fondatore di LFI; quarta candidatura, annunciata il 3 maggio 2026 su TF1. Ha rifiutato ogni ipotesi di primarie. Dal 13 dicembre 2026 è sostenuto anche dagli Ecologisti, che hanno approvato con il 67% un accordo di coalizione con LFI. Dal 17 dicembre lo appoggia anche L'Après, il movimento degli ex insoumis di Autain.",
   "interna": "Assemblea costituente per una VI Repubblica. Abrogazione della legge France Travail (15 ore di attività obbligatorie). Servizio civile-ecologico obbligatorio di nove mesi pagato al SMIC, al posto del servizio militare volontario. «100% Sécu»: le mutue complementari integrate nella Sicurezza sociale.",
   "estera": "Uscita «immediata» dal comando integrato della NATO e, per tappe, dall'organizzazione. Disobbedienza alle regole UE incompatibili con il programma. Politica estera non allineata.",
   "economia": "SMIC a 1.700 € netti per decreto; salari indicizzati all'inflazione; punto d'indice dei dipendenti pubblici +10%. Pensione a 60 anni con 40 annualità. «Garanzia d'autonomia» al livello della soglia di povertà (1.337 €). ISF climatico e tassa Zucman sui grandi patrimoni. Il costo netto non è stimato in modo verificabile.",
@@ -50,6 +54,10 @@
    [
     "Public Sénat, voto degli Ecologisti",
     "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon"
+   ],
+   [
+    "Boursorama (AFP), voto de L'Après",
+    "https://www.boursorama.com/actualite-economique/actualites/les-anciens-insoumis-de-l-apres-appellent-a-voter-melenchon-pour-la-presidentielle-3d64c18227ccb18206a30a542168f621"
    ]
   ]
  },
@@ -84,7 +92,7 @@
   "id": "RG",
   "stato": "Proposte da campagna europea 2024 e primarie; programma presidenziale in costruzione",
   "statoClass": "warn",
-  "bio": "Eurodeputato, fondatore di Place publique. Vince le primarie socialdemocratiche l'11 ottobre 2026 con il 66,17%.",
+  "bio": "Eurodeputato, fondatore di Place publique. Vince le primarie socialdemocratiche l'11 ottobre 2026 con il 66,17%. Il 18 dicembre riceve il sostegno dell'ex primo ministro Bernard Cazeneuve.",
   "interna": "«100 giorni della rivoluzione ecologica» (presentati con Jadot il 9 novembre). Lotta al narcotraffico: servizio nazionale d'intelligence criminale, ufficio nazionale antiriciclaggio, TRACFIN rafforzato.",
   "estera": "Fondo europeo di difesa da 500 miliardi con debito comune, riservato a produzioni europee; smettere di comprare armi americane. Aumento «drastico» dell'aiuto militare all'Ucraina, confisca dei circa 210 miliardi di beni pubblici russi congelati. Dimensione europea della dissuasione francese, con decisione d'impiego che resta francese. UE più integrata: fine del veto, bilancio comune più ampio.",
   "economia": "SMIC a 1.600 € netti entro due anni; abrogazione della riforma delle pensioni 2023. «Grande cantiere fiscale» per riequilibrare il prelievo tra lavoro, capitale, eredità e pensioni; tassazione europea dei grandissimi patrimoni. Promessa di «traiettoria fiscale stabile».",
@@ -100,6 +108,10 @@
    [
     "Objectif 2027 (citazioni verificabili)",
     "https://objectif2027.fr/candidats/raphael-glucksmann/"
+   ],
+   [
+    "Boursorama (AFP), sostegno di Cazeneuve",
+    "https://www.boursorama.com/actualite-economique/actualites/presidentielle-cazeneuve-rejoint-glucksmann-sur-une-ligne-de-rassemblement-large-b96c5ae4d9da5c8bd7906a52dd983c48"
    ]
   ]
  },
@@ -163,7 +175,7 @@
   "statoClass": "warn",
   "bio": "Ex primo ministro (2024), segretario generale di Renaissance; candidatura ufficializzata il 22 maggio 2026 e confermata il 14 dicembre, dopo aver preso atto che le primarie di destra e centro non si terranno. Sotto il 6% nei sondaggi recenti.",
   "interna": "Propone una «coalizione dei democratici»; ha sostenuto le primarie di destra e centro fino al 14 dicembre. Ha attaccato Le Pen per la «pressione» sulla Cassazione.",
-  "estera": "Non documentato da fonte affidabile.",
+  "estera": "Proseguire e ampliare il sostegno all'Ucraina, finanziandolo anche con i circa 210 miliardi di beni russi congelati nell'Unione europea (dichiarazioni da Kiev, 18 dicembre 2026). Altre posizioni non documentate da fonte affidabile.",
   "economia": "Non documentato da fonte affidabile.",
   "fonti": [
    [
@@ -177,6 +189,10 @@
    [
     "Boursorama (AFP), 14 dic. 2026",
     "https://www.boursorama.com/actualite-economique/actualites/presidentielle-attal-prend-acte-de-l-absence-de-primaire-et-entend-maintenir-sa-candidature-04accabce7be9456e4e4c225d7beb133"
+   ],
+   [
+    "La Gazette France (AFP), 18 dic. 2026 (Ucraina)",
+    "https://www.lagazettefrance.fr/article/presidentielle-le-souhait-de-poutine-est-que-le-pen-soit-elue-selon-attal"
    ]
   ]
  },
