@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-19",
- "aggiornato_ora": "09:17",
+ "aggiornato": "2026-12-22",
+ "aggiornato_ora": "06:36",
  "metodo": {
   "finestra_giorni": 45,
   "emivita_giorni": 14,
@@ -865,6 +865,32 @@
    "fonte": "Notice Commission des sondages · Le JDD (gruppo Bolloré)",
    "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
    "nota": "Altri: Riner 1. Valori letti sulla notice; 1.001 iscritti su 1.032 intervistati, risultati calcolati sui 757 certi di votare. Arthaud corretta da 1 a 0."
+  },
+  {
+   "istituto": "Harris Interactive",
+   "committente": "M6 / RTL / L'Express",
+   "inizio": "2026-12-15",
+   "fine": "2026-12-17",
+   "n": 2059,
+   "scenario": "Ipotesi con Attal e Philippe, barometro Toluna Harris Interactive, 12ª ondata",
+   "completo": true,
+   "valori": {
+    "LP": 31,
+    "JLM": 19,
+    "DL": 17,
+    "RG": 10,
+    "EP": 6,
+    "GA": 5,
+    "BR": 3,
+    "EZ": 3,
+    "DdV": 2,
+    "NA": 1,
+    "FR": 1,
+    "NDA": 1
+   },
+   "fonte": "AFP (Boursorama) · Sondax · sondage-presidentielle.fr",
+   "url": "https://www.boursorama.com/actualite-economique/actualites/pesidentielle-2027-david-lisnard-et-jean-luc-melenchon-toujours-au-coude-a-coude-au-premier-tour-selon-un-sondage-2234df64f6afcf4c71ef38db9fd02e48",
+   "nota": "Altri: Riner 1. 2.059 iscritti su 2.388 intervistati. Valori dell'ipotesi con Attal e Philippe letti su Sondax e sondage-presidentielle.fr, coerenti con le forchette AFP (Mélenchon 18–19, Lisnard 17–18, Philippe 6–8); rapporto Toluna e notice non raggiungibili."
   }
  ],
  "duelli": [
@@ -872,6 +898,12 @@
    "a": "LP",
    "b": "JLM",
    "rilevazioni": [
+    {
+     "istituto": "Harris",
+     "fine": "2026-12-17",
+     "a": 66,
+     "b": 34
+    },
     {
      "istituto": "Ifop",
      "fine": "2026-12-16",
@@ -901,12 +933,6 @@
      "fine": "2026-12-03",
      "a": 64,
      "b": 36
-    },
-    {
-     "istituto": "Harris",
-     "fine": "2026-12-03",
-     "a": 69,
-     "b": 31
     }
    ]
   },
@@ -999,6 +1025,12 @@
    "b": "DL",
    "rilevazioni": [
     {
+     "istituto": "Harris",
+     "fine": "2026-12-17",
+     "a": 50,
+     "b": 50
+    },
+    {
      "istituto": "Ifop",
      "fine": "2026-12-16",
      "a": 51,
@@ -1027,17 +1059,68 @@
      "fine": "2026-12-03",
      "a": 47,
      "b": 53
-    },
-    {
-     "istituto": "Harris",
-     "fine": "2026-12-03",
-     "a": 50,
-     "b": 50
     }
    ]
   }
  ],
  "notizie": [
+  {
+   "data": "2026-12-21",
+   "tema": "Sondaggi",
+   "testo": "Toluna Harris Interactive per M6, RTL e L'Express (15–17 dicembre, 2.059 iscritti): nell'ipotesi con Attal e Philippe Le Pen 31, Mélenchon 19, Lisnard 17, Glucksmann 10, Philippe 6, Attal 5. Secondo AFP, a seconda delle ipotesi Mélenchon oscilla tra 18 e 19 e Lisnard tra 17 e 18, uno scarto dentro il margine d'errore; al secondo turno Lisnard–Le Pen resta 50–50, mentre Le Pen–Mélenchon passa da 69–31 a 66–34.",
+   "fonte": "AFP (Boursorama) · Sondax",
+   "url": "https://www.boursorama.com/actualite-economique/actualites/pesidentielle-2027-david-lisnard-et-jean-luc-melenchon-toujours-au-coude-a-coude-au-premier-tour-selon-un-sondage-2234df64f6afcf4c71ef38db9fd02e48"
+  },
+  {
+   "data": "2026-12-21",
+   "tema": "Destra e centro",
+   "testo": "A Colmar, davanti a circa 150 persone, Philippe sostiene che sondaggi deludenti a quattro mesi dal voto non significano che la corsa sia chiusa, e ricorda di essere stato rieletto a Le Havre nonostante previsioni sfavorevoli. Nello stesso giorno Toluna Harris lo colloca tra il 6 e l'8%, dietro Mélenchon e Lisnard.",
+   "fonte": "AFP (Boursorama)",
+   "url": "https://www.boursorama.com/actualite-economique/actualites/presidentielle-des-sondages-decevants-ne-veulent-pas-dire-que-c-est-plie-estime-edouard-philippe-d44c354a611eb1047b338a74ab4f6d87"
+  },
+  {
+   "data": "2026-12-21",
+   "tema": "Analisi",
+   "testo": "Nel modello probabilistico di Le Grand Continent (rivista europeista) e BLUE, basato su 20.000 simulazioni e sugli errori storici dei sondaggi dal 1965, la probabilità di vittoria di Le Pen scende al 62,5%, quinto calo settimanale consecutivo, contro l'80,2% del 17 novembre. Le probabilità di Lisnard risultano triplicate da fine novembre, quelle di Glucksmann e Mélenchon in lieve calo.",
+   "fonte": "Le Grand Continent",
+   "url": "https://legrandcontinent.eu/fr/2026/12/21/marine-le-pen-voit-ses-chances-de-victoire-reculer-pour-la-cinquieme-semaine-consecutive/"
+  },
+  {
+   "data": "2026-12-21",
+   "tema": "Visto dall'estero",
+   "testo": "Il Post descrive le iniziative natalizie dei candidati per orientare le conversazioni in famiglia: LFI diffonde una guida di quasi 50 pagine per convincere i parenti, Glucksmann un «Quaderno di Natale», Philippe l'applicazione «À Table». Lisnard e Le Pen non partecipano; il RN organizza cene e raccolte fondi a tema.",
+   "fonte": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/21/francia-elezioni-presidenziali-teoria-del-tacchino/"
+  },
+  {
+   "data": "2026-12-20",
+   "tema": "Contesto",
+   "testo": "Il ministro dell'Interno Nuñez, su France 2 e France Inter, riferisce che una maggioranza dei partiti chiede di anticipare il voto all'11 e 25 aprile e che la decisione, spettante a Macron, sarà presa «dans les jours qui viennent». Con il primo turno all'11 aprile il decreto di convocazione andrebbe pubblicato entro il 31 gennaio.",
+   "fonte": "franceinfo, ripreso da stephanelarue.com e ICI",
+   "url": "https://stephanelarue.com/presidentielle-2027-nunez-voit-une-majorite-pour-voter-des-le-11-avril/"
+  },
+  {
+   "data": "2026-12-20",
+   "tema": "Contesto",
+   "testo": "Si apprende che la DGSI ha sventato a novembre un progetto di attentato che aveva tra gli obiettivi la sede di LFI, con l'invio di buste contenenti ricina. Due giovani di 17 e 18 anni, uno descritto come simpatizzante neonazista, sono stati incriminati il 21 novembre per associazione terroristica e sono in custodia cautelare; contestano i fatti. L'indagine della procura antiterrorismo era partita da una segnalazione dell'FBI.",
+   "fonte": "Actu17 (da Le Monde e TF1-LCI) · franceinfo",
+   "url": "https://actu17.fr/faits-divers/un-projet-d-attaque-terroriste-visant-le-siege-de-lfi-dejoue-deux-suspects-de-17-et-18-ans-ecroues.html"
+  },
+  {
+   "data": "2026-12-20",
+   "tema": "Sinistra",
+   "testo": "Su Sud Radio l'imprenditore Matthieu Pigasse, proprietario di Radio Nova, rinuncia a candidarsi e propone una coalizione di sinistra guidata da Mélenchon, presentandosi come trait d'union con il mondo economico; giudica Glucksmann estraneo alla sinistra. Lo stesso giorno, su LCI, il portavoce di Glucksmann Jérôme Guedj dice di auspicare un secondo turno Glucksmann–Lisnard.",
+   "fonte": "Ouest-France · Politique Matin",
+   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-a-gauche-autour-de-jean-luc-melenchon-83f0e4ac-fc5f-11f1-a606-fb5dc38b9a4b"
+  },
+  {
+   "data": "2026-12-19",
+   "tema": "Destra e centro",
+   "testo": "Secondo L'Express, Retailleau dubita in privato della tenuta dell'ascesa di Lisnard, che giudica a tratti improvvisato, e osserva che il suo programma non è ancora definito, per esempio sulla sicurezza sociale. Lo stesso giorno Lisnard replica per iscritto a Bayrou, che lo aveva accusato di aprire all'estrema destra, con la formula «il faut partir maintenant».",
+   "fonte": "L'Express (via IntelliNews) · Europe 1 (gruppo Bolloré)",
+   "url": "https://intelli.news/2026/12/19/presidentielle-2027-les-doutes-de-bruno-retailleau-sur-le-phenomene-lisnard/",
+   "verifica": true
+  },
   {
    "data": "2026-12-18",
    "tema": "Giustizia",
@@ -1191,62 +1274,6 @@
    "testo": "Macron chiede al ministro dell'Interno Nuñez nuove consultazioni sulle date del voto, oggi fissate al 18 aprile e 2 maggio, dopo le proteste per un secondo turno all'indomani del 1° maggio. L'unica alternativa indicata è l'11 e 25 aprile: favorevoli Glucksmann, Lisnard, Philippe e Retailleau, più restia LFI; un anticipo andrebbe deciso entro fine gennaio.",
    "fonte": "LCP",
    "url": "https://lcp.fr/actualites/presidentielle-2027-jusqu-a-quand-les-dates-de-l-election-peuvent-elles-etre-modifiees"
-  },
-  {
-   "data": "2026-12-09",
-   "tema": "Contesto",
-   "testo": "Il Consiglio dei ministri approva un decreto che modifica le regole applicative dell'elezione presidenziale: dal 1° gennaio 2027 gli eletti potranno inviare al Conseil constitutionnel le firme di presentazione anche per via elettronica, con autenticazione FranceConnect+, oltre che per posta; le schede dei candidati non saranno più spedite a domicilio e le deleghe di voto andranno registrate entro la mezzanotte del venerdì precedente. Il decreto non fissa le date del voto, che spettano al decreto di convocazione.",
-   "fonte": "Élysée (resoconto del Consiglio dei ministri)",
-   "url": "https://www.elysee.fr/emmanuel-macron/2026/12/09/compte-rendu-du-conseil-des-ministres-du-9-decembre-2026"
-  },
-  {
-   "data": "2026-12-09",
-   "tema": "Ingerenze",
-   "testo": "Un rapporto di NewsGuard, società statunitense privata di monitoraggio della disinformazione, conta circa 230 contenuti falsi in cinque mesi contro Glucksmann, Philippe e Attal, per il 93% riconducibili allo schema «Matriochka», e li attribuisce a campagne russe; Viginum giudica la cifra «coerente», senza un'attribuzione propria del rapporto. Il 4 dicembre il responsabile di Viginum, Marc-Antoine Brillant, aveva indicato circa 150 operazioni straniere rilevate dall'estate, con la Russia come attore più aggressivo (LCP).",
-   "fonte": "Euronews · LCP",
-   "url": "https://fr.euronews.com/2026/12/09/presidentielle-2027-trois-candidats-ont-ete-massivement-cibles-par-la-desinformation-russe"
-  },
-  {
-   "data": "2026-12-09",
-   "tema": "Programmi",
-   "testo": "Esce da JC Lattès «Le Pari de la vérité», libro-programma di Philippe (192 pagine, 9,90 euro), costruito sul ristabilimento dell'ordine nelle strade e nei conti pubblici e scritto in poche settimane come strumento di campagna. Secondo CNews (gruppo Bolloré), di cui si è letto solo il titolo, il 10 dicembre il candidato è atteso a Berlino.",
-   "fonte": "Sud Radio · CNews",
-   "url": "https://www.sudradio.fr/sud-radio/presidentielle-2027-edouard-philippe-mise-t-il-sur-son-livre-programme-pour-relancer-sa-campagne"
-  },
-  {
-   "data": "2026-12-09",
-   "tema": "Destra e centro",
-   "testo": "Nel podcast «Legend» di Guillaume Pley (AFP) Lisnard sostiene che un secondo turno Le Pen–Mélenchon fosse dato per acquisito da una ristretta cerchia politica e che la sua candidatura lo abbia rimesso in discussione; cita il sondaggio Odoxa che lo dà vincente su Le Pen. Per l'8 dicembre era prevista una riunione a porte chiuse con il suo circolo di una trentina di parlamentari e con senatori LR e centristi ancora indecisi, alcuni dei quali attendono un segnale di Retailleau (Public Sénat).",
-   "fonte": "AFP (Orange Actualités) · Public Sénat",
-   "url": "https://actu.orange.fr/politique/presidentielle-lisnard-promet-de-quot-continuer-a-deranger-quot-le-microcosme-politique-CNT000002ufzgl.html"
-  },
-  {
-   "data": "2026-12-08",
-   "tema": "Analisi",
-   "testo": "Per la Fondation Jean-Jaurès (socialdemocratica) Antoine Bristielle scompone sull'Enquête électorale il voto per Lisnard: viene per il 48% da elettori di Retailleau a settembre, per il 24% da Philippe e per l'8% da Le Pen. Il tratto comune è il liberismo economico, che però riguarda circa il 17% dei francesi; l'autore ricorda le fiammate di Zemmour e Pécresse nel 2021, poi rientrate.",
-   "fonte": "Fondation Jean-Jaurès",
-   "url": "https://www.jean-jaures.org/publication/un-electorat-trois-trajectoires-les-ressorts-de-la-percee-de-david-lisnard/"
-  },
-  {
-   "data": "2026-12-08",
-   "tema": "RN",
-   "testo": "Dopo il ricorso del governo Lecornu all'articolo 49.3 sul bilancio della sicurezza sociale, Le Pen chiede di ripristinare integralmente l'abbattimento fiscale del 10% sulle pensioni, il cui tetto la legge di bilancio 2027 ridurrebbe da 4.439 a 1.000 euro; il RN presenterà un emendamento. Le Pen attacca anche LR e i sostenitori di Lisnard, favorevoli alla soppressione dell'abbattimento, che a suo giudizio costerebbe 6–8 miliardi ai pensionati. Il governo ha bisogno del RN per evitare la censura.",
-   "fonte": "LCP",
-   "url": "https://lcp.fr/actualites/budget-2027-apres-le-recours-au-493-marine-le-pen-met-la-pression-sur-le-gouvernement-au"
-  },
-  {
-   "data": "2026-12-08",
-   "tema": "Sondaggi",
-   "testo": "Odoxa per la stampa regionale, Public Sénat e Le Nouvel Obs (2–3 dicembre, 1.302 intervistati): nell'ipotesi con Philippe e Lisnard, senza Attal e Retailleau, Le Pen 30,5, Mélenchon 19,5, Lisnard 17,5, Glucksmann 11,5, Philippe 9 (17 in ottobre). Al secondo turno Lisnard batterebbe Le Pen 53–47, primo sondaggio dal marzo scorso a dare la candidata del RN sconfitta; Le Pen vincerebbe contro Philippe (53,5), Glucksmann (54) e Mélenchon (64).",
-   "fonte": "Euronews · Var Actu · Public Sénat",
-   "url": "https://www.euronews.com/2026/12/08/david-lisnard-would-beat-marine-le-pen-in-2027-second-round-odoxa-poll-suggests"
-  },
-  {
-   "data": "2026-12-08",
-   "tema": "Destra e centro",
-   "testo": "Nello stesso sondaggio Odoxa il 69% dei simpatizzanti di destra e centro giudica Lisnard un buon candidato, contro il 53% per Philippe e il 51% per Retailleau; l'87% di loro chiede un candidato unico al primo turno. Per il presidente di Odoxa, Gaël Sliman, il secondo posto è conteso tra Mélenchon e Lisnard.",
-   "fonte": "Public Sénat",
-   "url": "https://www.publicsenat.fr/actualites/politique/sondage-la-fusee-lisnard-bouscule-le-jeu-a-droite-et-fait-chuter-edouard-philippe"
   }
  ],
  "calendario": [
@@ -1353,6 +1380,11 @@
    "testo": "Termine che Attal aveva indicato per fissare le modalità di scelta del candidato unico; superato il 14 dicembre, quando ha preso atto che le primarie non si terranno"
   },
   {
+   "data": "2026-12-31",
+   "label": "fine dic 2026 – gen 2027",
+   "testo": "Decisione di Macron sull'eventuale anticipo del voto all'11 e 25 aprile: il 20 dicembre Nuñez la annuncia «dans les jours qui viennent»; con l'11 aprile, decreto di convocazione entro il 31 gennaio"
+  },
+  {
    "data": "2027-01-01",
    "testo": "Gli eletti possono inviare le firme di presentazione al Conseil constitutionnel anche per via elettronica (FranceConnect+)"
   },
@@ -1378,6 +1410,11 @@
    "testo": "Lisnard si mette in riserva dalla presidenza dell'Associazione dei sindaci fino al voto; interim al primo vicepresidente Jean-François Debat"
   },
   {
+   "data": "2027-01-15",
+   "label": "gennaio 2027",
+   "testo": "Riner in Guadalupa (annuncio del suo entourage a Ouest-France)"
+  },
+  {
    "data": "2027-01-16",
    "testo": "Secondo grande comizio di Le Pen, a Vannes"
   },
@@ -1399,11 +1436,6 @@
    "data": "2027-01-31",
    "label": "gennaio 2027",
    "testo": "Glucksmann presenta il programma completo"
-  },
-  {
-   "data": "2027-01-31",
-   "label": "fine gen–inizio feb 2027",
-   "testo": "Decisione attesa sull'eventuale anticipo del voto all'11 e 25 aprile, dopo la consultazione dei partiti del 15 dicembre al ministero dell'Interno"
   },
   {
    "data": "2027-01-31",
