@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-22",
- "aggiornato_ora": "06:36",
+ "aggiornato_ora": "06:37",
  "metodo": {
   "finestra_giorni": 45,
   "emivita_giorni": 14,
@@ -1496,6 +1496,10 @@
  ],
  "registro": [
   {
+   "data": "2026-12-22",
+   "testo": "Periodo coperto 19–22 dic.: aggiunto Toluna Harris Interactive per M6, RTL e L'Express (15–17 dic., 2.059 iscritti; ipotesi con Attal e Philippe, valori da Sondax e sondage-presidentielle.fr coerenti con le forchette AFP; rapporto e notice non raggiungibili), che sostituisce in media l'ondata del 2–3 dic.; duelli Harris Le Pen–Mélenchon (66–34) e Le Pen–Lisnard (50–50) aggiornati; media: Le Pen 30,6 (+0,1), Mélenchon 18,1 (+0,3), Lisnard 15,5 (+0,2), Glucksmann 11,1, Philippe 6,7 (−0,1), nessun movimento di almeno 1 punto; scarti da Sondax (Le Pen 31,3, Mélenchon 18,0, Lisnard 16,4) e Votons-2027 (Lisnard 13,9) sotto i 3 punti; primi 9 invariati (Villepin 2,1 nono, Dupont-Aignan 1,8 decimo); 8 notizie (sondaggio Harris, Philippe a Colmar, modello Le Grand Continent–BLUE, Nuñez sulle date, attentato sventato contro la sede LFI, rinuncia di Pigasse e Guedj su LCI, dubbi di Retailleau e replica di Lisnard a Bayrou, iniziative natalizie dei candidati secondo Il Post); calendario: decisione sulle date annunciata «nei prossimi giorni», Riner in Guadalupa a gennaio; scheda Glucksmann: proposte istituzionali dall'intervista a Le Grand Continent; solidità, potenziale e trasferimenti invariati (nessun dato nuovo leggibile); priorità lasciate alla vague di settembre: la vague di dicembre del Cevipof misura una domanda diversa (temi «determinanti o importanti», senza primo tema), non compatibile con l'impaginazione del blocco; ingerenze: nessun nuovo caso attribuito nel periodo (Viginum, fact-checking); da verificare: valori Harris sul rapporto Toluna, risposta di Lisnard a Bayrou (fonte unica non primaria), dichiarazione di 324 firme di Polony (solo titolo BFMTV); franceinfo, Le JDD, CNews, Slate e Toluna non raggiungibili, Wikipedia EN ferma a novembre. Nuovo editoriale («Lisnard e Mélenchon, un punto per il ballottaggio»)."
+  },
+  {
    "data": "2026-12-19",
    "testo": "Periodo coperto 16–19 dic.: aggiunti Ifop per LCI, Le Figaro e Sud Radio (14–16 dic., 1.605 iscritti; offerta allargata, letta sulla notice), che sostituisce in media quello del 7–9 dic., e YouGov per HuffPost (9–15 dic., 1.045; ipotesi principale dell'istituto, letta sul rapporto), che sostituisce quello di novembre; OpinionWay per CNews e Présitrack verificati sulle notices (campioni corretti in 1.001 e 944 iscritti, Arthaud da 1 a 0 nel primo); duelli Ifop e YouGov aggiornati; media: Le Pen 30,5 (+0,1), Mélenchon 17,8 (−0,3), Lisnard 15,3 (+0,3), Glucksmann 11,1 (+0,4), Philippe 6,8 (−0,5), nessun movimento di almeno 1 punto; scarti da Sondax e Votons-2027 sotto i 3 punti; primi 9 invariati (Villepin 2,1 nono, Dupont-Aignan 1,9 decimo); 8 notizie; QPC di Le Pen respinte il 16 dic. (chiude la voce da verificare del 16), voto de L'Après acquisito; calendario: lista dei candidati, decreto di convocazione, comizi di gennaio; schede Le Pen, Mélenchon, Glucksmann e Attal aggiornate; solidità lasciata a Elabe (dati Ifop disponibili ma testo della pagina legato a Elabe); potenziale aggiornato alla 10ª ondata Toluna Harris (27–29 ott., 989 iscritti; ora con Lisnard, 24), l'ultima completa; dell'ondata del 10 dic. noti solo Le Pen 40 e Lisnard 29 (Cannes Tendances); in index.html, su richiesta di Marco, la nota fissa sul potenziale è sostituita dal campo «nota» del blocco; ingerenze: nessun nuovo caso attribuito, NewsGuard (società privata) aggiorna il conteggio a 245 contenuti falsi; da verificare: esito della riunione del 15 dic. sulle date e posizione del RN (fonti discordanti); Wikipedia FR, franceinfo e CNews non raggiungibili. Nuovo editoriale («Ricorso Le Pen, la lista precede la sentenza»)."
   },
@@ -1570,13 +1574,67 @@
   {
    "data": "2026-11-25",
    "testo": "4 notizie (inchiesta di Le Havre su Philippe, Attal chiede un'alternativa alle primarie, voto AMF, nessun nuovo sondaggio); calendario: riunione Larcher; ricerche su analisi e ingerenze senza novità datate; primi 9 invariati; nuovo editoriale."
-  },
-  {
-   "data": "2026-11-23",
-   "testo": "Aggiunto Harris 18–19 nov. (Lisnard 11, Philippe 9); committenti Ifop 13–16 nov. confermati; notizie su Lisnard a BFMTV, Ruffin, Présitrack Ifop; nessun editoriale (ultimo del 22)."
   }
  ],
  "editoriali": [
+  {
+   "data": "2026-12-22",
+   "titolo": "Lisnard e Mélenchon, un punto per il ballottaggio",
+   "testo": [
+    "Lunedì 21 dicembre Toluna Harris Interactive ha pubblicato per M6, RTL e L'Express la dodicesima ondata del suo barometro, raccolta tra il 15 e il 17 dicembre su 2.059 iscritti alle liste. Nell'ipotesi con Gabriel Attal ed Édouard Philippe entrambi in corsa, Jean-Luc Mélenchon ottiene il 19 per cento e David Lisnard il 17; nelle altre configurazioni la distanza scende a un punto. Il margine d'errore dichiarato arriva a 2,3 punti. Dietro Marine Le Pen, ferma al 31, l'accesso al secondo turno è conteso da due candidati che i sondaggi non riescono a separare, e la contesa orienta ormai le mosse di quasi tutti gli altri protagonisti.",
+    "La media di questa pagina conferma l'ordine senza sciogliere il dubbio. Le Pen è al 30,6, Mélenchon al 18,1, Lisnard al 15,5: due punti e mezzo dividono il secondo dal terzo, una distanza paragonabile all'incertezza di ogni singola rilevazione. YouGov li dava appaiati al 15, OpinionWay li separava di un punto. Ciò che li distingue con nettezza è il secondo turno. Contro Le Pen, Toluna Harris misura un 50 a 50 per Lisnard e un 66 a 34 per Mélenchon. Gli altri istituti danno valori vicini: il sindaco di Cannes oscilla tra il 47 e il 53 per cento, il fondatore della France insoumise non supera mai il 36.",
+    "Su questa asimmetria si regge il voto utile. Jérôme Fourquet, direttore del dipartimento Opinione dell'Ifop, ha spiegato il 21 dicembre su BFMTV che molti elettori di destra e di centro sono «pétrifiés» all'idea di un ballottaggio tra Le Pen e Mélenchon, e scelgono Lisnard anche senza condividerne l'intero programma. L'Enquête électorale del Cevipof, rilevata tra fine novembre e inizio dicembre, mostra dove arrivano questi voti: a Lisnard va il 43 per cento di chi nel 2022 aveva scelto Valérie Pécresse e il 22 per cento degli elettori di Emmanuel Macron. Il modello di Le Grand Continent e BLUE, che simula ventimila elezioni tenendo conto degli errori storici dei sondaggi, registra lo stesso movimento. La probabilità di vittoria attribuita a Le Pen è scesa al 62,5 per cento, dall'80,2 del 17 novembre, mentre quella di Lisnard è triplicata da fine novembre.",
+    "Gli avversari hanno adeguato i bersagli. Il 15 dicembre, alla Riunione, Le Pen ha attaccato Lisnard per la prima volta, accusandolo di voler mettere l'Assurance maladie in concorrenza con assicuratori privati e paragonando la libertà che promette a quella della volpe nel pollaio. François Bayrou gli rimprovera aperture verso l'estrema destra. Bruno Retailleau, secondo L'Express, dubita in privato della durata della sua ascesa e osserva che il programma resta incompleto proprio sulla sicurezza sociale. Philippe, che le rilevazioni collocano tra il 6 e l'8 per cento, ha replicato da Colmar ricordando di essere stato rieletto a Le Havre contro le previsioni.",
+    "A sinistra la stessa aritmetica viene letta in due modi. Matthieu Pigasse, rinunciando il 20 dicembre a candidarsi, ha proposto una coalizione guidata da Mélenchon. Lo stesso giorno Jérôme Guedj, portavoce di Raphaël Glucksmann, ha auspicato su LCI un ballottaggio tra Glucksmann e Lisnard. Il candidato di Place publique resta però intorno all'11 per cento nella media, e il sostegno di Bernard Cazeneuve, annunciato il 18 dicembre, è successivo alle ultime rilevazioni. È plausibile che il campo insoumis usi il testa a testa con Lisnard per presentare il voto per Mélenchon come l'unico in grado di portare la sinistra al secondo turno.",
+    "Il calendario potrebbe accorciare i tempi per tutti. Il 20 dicembre il ministro dell'Interno Laurent Nuñez ha riferito che una maggioranza dei partiti chiede di anticipare il voto all'11 e al 25 aprile, e che Macron deciderà «dans les jours qui viennent». Con il primo turno all'11 aprile mancherebbero meno di sedici settimane, e il decreto di convocazione degli elettori dovrebbe uscire entro il 31 gennaio."
+   ],
+   "fonti": [
+    [
+     "AFP (Boursorama) – Barometro Toluna Harris, 12ª ondata",
+     "https://www.boursorama.com/actualite-economique/actualites/pesidentielle-2027-david-lisnard-et-jean-luc-melenchon-toujours-au-coude-a-coude-au-premier-tour-selon-un-sondage-2234df64f6afcf4c71ef38db9fd02e48"
+    ],
+    [
+     "Sondax – Valori dell'ipotesi principale",
+     "https://sondax.fr/"
+    ],
+    [
+     "21News (da BFMTV) – Jérôme Fourquet sul voto per Lisnard",
+     "https://www.21news.be/des-electeurs-petrifies-a-lidee-dun-duel-melenchon-le-pen-jerome-fourquet-decrypte-la-percee-de-david-lisnard/"
+    ],
+    [
+     "Cevipof – Enquête électorale, vague 4",
+     "https://www.sciencespo.fr/cevipof/sites/sciencespo.fr.cevipof/files/ENEF2026vague4_CEVIPOF_FJJ_LeMonde_IM_IpsosBvaCESI_dec26.pdf"
+    ],
+    [
+     "Le Grand Continent – Il modello con BLUE",
+     "https://legrandcontinent.eu/fr/2026/12/21/marine-le-pen-voit-ses-chances-de-victoire-reculer-pour-la-cinquieme-semaine-consecutive/"
+    ],
+    [
+     "La Gazette France (AFP) – Le Pen attacca Lisnard",
+     "https://www.lagazettefrance.fr/article/un-renard-dans-un-poulailler-le-pen-attaque-lisnard-et-sa-radicalite"
+    ],
+    [
+     "IntelliNews (da L'Express) – I dubbi di Retailleau",
+     "https://intelli.news/2026/12/19/presidentielle-2027-les-doutes-de-bruno-retailleau-sur-le-phenomene-lisnard/"
+    ],
+    [
+     "AFP (Boursorama) – Philippe a Colmar",
+     "https://www.boursorama.com/actualite-economique/actualites/presidentielle-des-sondages-decevants-ne-veulent-pas-dire-que-c-est-plie-estime-edouard-philippe-d44c354a611eb1047b338a74ab4f6d87"
+    ],
+    [
+     "Ouest-France – La rinuncia di Pigasse",
+     "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-a-gauche-autour-de-jean-luc-melenchon-83f0e4ac-fc5f-11f1-a606-fb5dc38b9a4b"
+    ],
+    [
+     "Politique Matin – Guedj su LCI",
+     "https://www.politiquematin.fr/jerome-guedj-lci-second-tour-lisnard-glucksmann-20-decembre-2026"
+    ],
+    [
+     "stephanelarue.com (da franceinfo) – Nuñez sulle date",
+     "https://stephanelarue.com/presidentielle-2027-nunez-voit-une-majorite-pour-voter-des-le-11-avril/"
+    ]
+   ]
+  },
   {
    "data": "2026-12-19",
    "titolo": "Ricorso Le Pen, la lista precede la sentenza",
