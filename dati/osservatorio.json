@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-22",
- "aggiornato_ora": "06:37",
+ "aggiornato": "2026-12-25",
+ "aggiornato_ora": "06:35",
  "metodo": {
   "finestra_giorni": 45,
   "emivita_giorni": 14,
@@ -1065,6 +1065,41 @@
  ],
  "notizie": [
   {
+   "data": "2026-12-24",
+   "tema": "Analisi",
+   "testo": "Le Grand Continent (rivista europeista) mette a confronto le risposte dei candidati sulle istituzioni: Mélenchon propone un'Assemblea costituente, Glucksmann la proporzionale e l'abolizione del 49.3, Le Pen il referendum d'iniziativa popolare; Le Pen e Mélenchon ritengono utilizzabile l'articolo 11 per rivedere la Costituzione, Philippe e Retailleau no. Nessuno propone l'uscita dall'Unione europea.",
+   "fonte": "Le Grand Continent",
+   "url": "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
+  },
+  {
+   "data": "2026-12-23",
+   "tema": "Contesto",
+   "testo": "Con un comunicato l'Eliseo anticipa di una settimana il voto: primo turno l'11 aprile, ballottaggio il 25, per evitare un secondo turno all'indomani dei cortei del 1° maggio. Firme e iscrizioni nelle liste vanno chiuse entro il 5 marzo, la campagna ufficiale corre dal 29 marzo al 9 aprile, il decreto di convocazione è atteso a fine gennaio.",
+   "fonte": "Sud Radio (AFP) · Le Journal de l'économie",
+   "url": "https://www.sudradio.fr/societe/les-dates-de-la-presidentielle-avancees-aux-11-et-25-avril-3"
+  },
+  {
+   "data": "2026-12-23",
+   "tema": "Candidature",
+   "testo": "Reazioni divise all'anticipo. Mélenchon lo giudica «insupportable» e chiede chi rimborserà le disdette delle sale; LFI chiede di alzare il tetto di spesa, richiesta respinta dal ministero secondo Ouest-France. Per il RN Yoann Gillet il governo mostra incompetenza; Tondelier e il PS lamentano il ballottaggio in piene vacanze scolastiche; Retailleau, lo staff di Philippe e quello di Glucksmann approvano o prendono atto.",
+   "fonte": "TRT Français · Sud Radio (AFP)",
+   "url": "https://www.trtfrancais.com/article/d713c2d56d74"
+  },
+  {
+   "data": "2026-12-23",
+   "tema": "Visto dall'estero",
+   "testo": "Il Post e la stampa internazionale registrano l'anticipo del voto: tutti i principali candidati tranne Mélenchon temevano un ballottaggio dopo le manifestazioni del 1° maggio, ma le nuove date cadono comunque nelle vacanze scolastiche, diverse per zona. La stampa economica anglosassone lo segnala per l'interesse degli investitori.",
+   "fonte": "Il Post · Investing.com",
+   "url": "https://www.ilpost.it/2026/12/23/nuove-date-elezioni-presidenziali-francia/"
+  },
+  {
+   "data": "2026-12-22",
+   "tema": "Contesto",
+   "testo": "AFP Factuel smentisce Cyril Hanouna, secondo cui chi raccoglie 500 firme incassa un milione di euro: lo Stato versa un anticipo forfettario di 200.000 euro dopo la pubblicazione della lista e rimborsa solo spese documentate, al massimo circa 800.000 euro, anticipo compreso, sotto il 5% dei voti.",
+   "fonte": "AFP Factuel (Yahoo Actualités)",
+   "url": "https://fr.news.yahoo.com/l%C3%A9tat-verse-million-deuros-%C3%A0-143136351.html"
+  },
+  {
    "data": "2026-12-21",
    "tema": "Sondaggi",
    "testo": "Toluna Harris Interactive per M6, RTL e L'Express (15–17 dicembre, 2.059 iscritti): nell'ipotesi con Attal e Philippe Le Pen 31, Mélenchon 19, Lisnard 17, Glucksmann 10, Philippe 6, Attal 5. Secondo AFP, a seconda delle ipotesi Mélenchon oscilla tra 18 e 19 e Lisnard tra 17 e 18, uno scarto dentro il margine d'errore; al secondo turno Lisnard–Le Pen resta 50–50, mentre Le Pen–Mélenchon passa da 69–31 a 66–34.",
@@ -1112,6 +1147,13 @@
    "testo": "Su Sud Radio l'imprenditore Matthieu Pigasse, proprietario di Radio Nova, rinuncia a candidarsi e propone una coalizione di sinistra guidata da Mélenchon, presentandosi come trait d'union con il mondo economico; giudica Glucksmann estraneo alla sinistra. Lo stesso giorno, su LCI, il portavoce di Glucksmann Jérôme Guedj dice di auspicare un secondo turno Glucksmann–Lisnard.",
    "fonte": "Ouest-France · Politique Matin",
    "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-a-gauche-autour-de-jean-luc-melenchon-83f0e4ac-fc5f-11f1-a606-fb5dc38b9a4b"
+  },
+  {
+   "data": "2026-12-19",
+   "tema": "Sondaggi",
+   "testo": "Ifop per Libération (11–16 dicembre, 3.000 intervistati, non è un sondaggio d'intenzioni di voto): il 34% indica la presidenziale come possibile motivo di lite al pranzo di Natale, davanti all'immigrazione (27%); il 46% degli elettori di Mélenchon intende convincere un parente a cambiare voto, contro l'8% di quelli di Le Pen.",
+   "fonte": "Ifop (analisi per Libération)",
+   "url": "https://www.ifopgroup.com/wp-content/uploads/2026/12/analyse_fk_ifop_liberation_noel_et_politique_2026.12.19.pdf"
   },
   {
    "data": "2026-12-19",
@@ -1232,48 +1274,6 @@
    "testo": "Elabe per BFMTV e La Tribune Dimanche (10–11 dicembre, 1.420 iscritti): a seconda delle ipotesi Le Pen oscilla tra 30 e 38,5%, Mélenchon tra 17 e 20, Lisnard tra 14,5 e 21, Glucksmann tra 11,5 e 17, Philippe tra 6,5 e 15,5. Al secondo turno Lisnard è dato al 50,5 contro Le Pen; più di quattro elettori su dieci dicono di poter cambiare idea, e gli elettorati di Le Pen e Mélenchon risultano i più sicuri della scelta.",
    "fonte": "Commission des sondages (notice Elabe) · La Télé (Keystone-ATS)",
    "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf"
-  },
-  {
-   "data": "2026-12-12",
-   "tema": "RN",
-   "testo": "Le Pen arriva a Mayotte, dove nel 2022 aveva ottenuto quasi il 43% al primo turno, per il secondo anniversario del ciclone Chido. Secondo il suo entourage annuncia la fine dello ius soli, la minaccia di sospendere gli aiuti allo sviluppo alle Comore e nessuna regolarizzazione degli irregolari; domenica è prevista una riunione pubblica.",
-   "fonte": "France-Guyane (AFP)",
-   "url": "https://www.franceguyane.fr/actualite/france/marine-le-pen-arrive-a-mayotte-et-remet-limmigration-en-premiere-ligne-1102819.php"
-  },
-  {
-   "data": "2026-12-10",
-   "tema": "Sondaggi",
-   "testo": "Ifop-Fiducial per LCI e Sud Radio (7–9 dicembre, 1.884 iscritti): nell'ipotesi più ampia Le Pen 31, Mélenchon 18, Lisnard 17, Glucksmann 10, Philippe 7. Con Lisnard unico candidato di destra e centro il sindaco di Cannes sale al 23 contro il 21 di Mélenchon; al secondo turno è alla pari con Le Pen (50–50). Si dice sicuro della scelta il 53% dei suoi elettori, contro l'86% di quelli di Le Pen.",
-   "fonte": "Commission des sondages (notice Ifop) · Sud Radio",
-   "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf"
-  },
-  {
-   "data": "2026-12-10",
-   "tema": "Sondaggi",
-   "testo": "Quinta ondata del Présitrack OpinionWay per Les Échos e Radio Classique (8–9 dicembre, 945 intervistati): Le Pen 34, Mélenchon 18, Lisnard 16, Glucksmann 12, Philippe 7 nella prima ipotesi. Rispetto a novembre Lisnard guadagna 5-6 punti e Philippe ne perde 3-4; il 62% degli elettori si dice interessato alla campagna.",
-   "fonte": "OpinionWay · Wikimonde",
-   "url": "https://www.opinion-way.com/fr/publications/presitrack-2027-vague-5-2026-25017/"
-  },
-  {
-   "data": "2026-12-10",
-   "tema": "Destra e centro",
-   "testo": "A «L'Heure de vérité» su France 2 Lisnard si presenta come il miglior argine contro gli estremi e conferma un taglio di 200 miliardi di spesa in cinque anni, una disindicizzazione parziale e temporanea delle pensioni sopra i 2.200 euro e un tetto di 100.000 permessi di soggiorno l'anno. Ribadisce che accetterà un dibattito con Philippe, Attal e Retailleau solo nell'ambito di primarie.",
-   "fonte": "DH (AFP)",
-   "url": "https://www.dhnet.be/dernieres-depeches/2026/12/10/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes-CWOOO44Z6VC3PLZAMNIKGGB6RY/"
-  },
-  {
-   "data": "2026-12-10",
-   "tema": "Sinistra",
-   "testo": "Mediapart documenta almeno sei post antisemiti o complottisti rilanciati tra giugno e settembre dalla pagina Facebook ufficiale e dal profilo personale di Mélenchon; LFI parla di errori di condivisione dei moderatori e di misure interne. Tondelier, mentre gli iscritti Ecologisti votano (10–13 dicembre, circa 12.000) sull'accordo con LFI, promette di essere «très exigeants»; il risultato è atteso domenica 13 alle 10.",
-   "fonte": "Euronews · La Libre (AFP)",
-   "url": "https://fr.euronews.com/2026/12/10/des-posts-antisemites-relayes-sur-les-comptes-de-jean-luc-melechon-lfi-plaide-des-erreurs-"
-  },
-  {
-   "data": "2026-12-10",
-   "tema": "Contesto",
-   "testo": "Macron chiede al ministro dell'Interno Nuñez nuove consultazioni sulle date del voto, oggi fissate al 18 aprile e 2 maggio, dopo le proteste per un secondo turno all'indomani del 1° maggio. L'unica alternativa indicata è l'11 e 25 aprile: favorevoli Glucksmann, Lisnard, Philippe e Retailleau, più restia LFI; un anticipo andrebbe deciso entro fine gennaio.",
-   "fonte": "LCP",
-   "url": "https://lcp.fr/actualites/presidentielle-2027-jusqu-a-quand-les-dates-de-l-election-peuvent-elles-etre-modifiees"
   }
  ],
  "calendario": [
@@ -1375,14 +1375,13 @@
    "testo": "Riunione pubblica di Philippe a Colmar (agenda Votons-2027)"
   },
   {
+   "data": "2026-12-23",
+   "testo": "Con un comunicato l'Eliseo anticipa il voto all'11 e 25 aprile 2027, dopo le consultazioni dei partiti condotte da Nuñez; secondo il ministro delegato Berger le date sono definitive"
+  },
+  {
    "data": "2026-12-24",
    "label": "entro Natale",
    "testo": "Termine che Attal aveva indicato per fissare le modalità di scelta del candidato unico; superato il 14 dicembre, quando ha preso atto che le primarie non si terranno"
-  },
-  {
-   "data": "2026-12-31",
-   "label": "fine dic 2026 – gen 2027",
-   "testo": "Decisione di Macron sull'eventuale anticipo del voto all'11 e 25 aprile: il 20 dicembre Nuñez la annuncia «dans les jours qui viennent»; con l'11 aprile, decreto di convocazione entro il 31 gennaio"
   },
   {
    "data": "2027-01-01",
@@ -1442,37 +1441,42 @@
    "testo": "Comizio nazionale di Glucksmann a Tolosa (agenda Votons-2027)"
   },
   {
+   "data": "2027-01-31",
+   "label": "fine gen 2027",
+   "testo": "Decreto di convocazione degli elettori: dal giorno successivo alla pubblicazione si apre la raccolta ufficiale delle firme"
+  },
+  {
    "data": "2027-02-05",
    "label": "fine gen–inizio feb 2027",
    "testo": "Hollande annuncia se sarà candidato"
-  },
-  {
-   "data": "2027-02-07",
-   "label": "entro il 7 feb 2027",
-   "testo": "Decreto di convocazione degli elettori, almeno dieci settimane prima del primo turno (secondo Repère 2027)"
   },
   {
    "data": "2027-03-04",
    "testo": "Udienza della Cassazione sul ricorso di Le Pen, che fino ad allora può ritirarlo"
   },
   {
-   "data": "2027-03-12",
-   "label": "12 mar 2027, 18:00",
-   "testo": "Termine per depositare al Consiglio costituzionale le 500 firme di eletti (almeno 30 dipartimenti)"
+   "data": "2027-03-05",
+   "label": "5 mar 2027",
+   "testo": "Termine per le 500 firme di eletti (almeno 30 dipartimenti) e per l'iscrizione nelle liste elettorali, anticipato dal 12 marzo"
   },
   {
    "data": "2027-03-16",
-   "testo": "Arcom: obbligo di equità di trattamento tra i candidati, esteso ai grandi creatori di contenuti"
+   "testo": "Arcom: obbligo di equità di trattamento tra i candidati, esteso ai grandi creatori di contenuti (data fissata prima dell'anticipo del voto, da verificare)"
   },
   {
-   "data": "2027-03-26",
-   "label": "entro il 26 mar 2027",
-   "testo": "Il Conseil constitutionnel pubblica la lista ufficiale dei candidati (entro il 19 marzo se il voto è anticipato all'11 e 25 aprile)"
+   "data": "2027-03-19",
+   "label": "intorno al 19 mar 2027",
+   "testo": "Il Conseil constitutionnel pubblica la lista ufficiale dei candidati (data indicata per il calendario anticipato, da confermare con il decreto)"
+  },
+  {
+   "data": "2027-03-29",
+   "label": "29 mar–9 apr 2027",
+   "testo": "Campagna ufficiale del primo turno, fino al 9 aprile a mezzanotte: parità dei tempi di parola tra i candidati (Arcom)"
   },
   {
    "data": "2027-03-31",
-   "label": "intorno al 1° apr 2027",
-   "testo": "Decisione attesa della Cassazione sul ricorso Le Pen: un rigetto renderebbe definitiva la condanna, gli effetti di un annullamento sull'eleggibilità sono discussi"
+   "label": "fine mar–inizio apr 2027",
+   "testo": "Decisione attesa della Cassazione sul ricorso Le Pen, ora a ridosso del primo turno dell'11 aprile: un rigetto renderebbe definitiva la condanna, gli effetti di un annullamento sull'eleggibilità sono discussi"
   },
   {
    "data": "2027-03-31",
@@ -1480,18 +1484,18 @@
    "testo": "Institut Montaigne: valutazione dei costi dei programmi dei candidati"
   },
   {
-   "data": "2027-04-05",
-   "testo": "Inizio della campagna ufficiale: parità dei tempi di parola tra i candidati (Arcom)"
+   "data": "2027-04-11",
+   "label": "11 apr 2027",
+   "testo": "Primo turno (anticipato dal 18 aprile; sabato 10 in Guadalupa, Martinica, Guyana e negli altri territori americani e del Pacifico)"
   },
   {
-   "data": "2027-04-18",
-   "label": "18 apr 2027",
-   "testo": "Primo turno"
+   "data": "2027-04-25",
+   "label": "25 apr 2027",
+   "testo": "Secondo turno (anticipato dal 2 maggio; sabato 24 negli stessi territori d'oltremare)"
   },
   {
-   "data": "2027-05-02",
-   "label": "2 mag 2027",
-   "testo": "Secondo turno"
+   "data": "2027-05-13",
+   "testo": "Fine del mandato di Macron, a mezzanotte: oltre dieci giorni tra l'elezione del successore e il passaggio di consegne, un intervallo senza precedenti secondo Nuñez"
   }
  ],
  "registro": [
@@ -2420,7 +2424,7 @@
  "parrainages": {
   "aggiornato": null,
   "soglia": 500,
-  "scadenza": "2027-03-12",
+  "scadenza": "2027-03-05",
   "url": "https://www.conseil-constitutionnel.fr/",
   "candidati": {}
  },
