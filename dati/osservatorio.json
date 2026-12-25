@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-25",
- "aggiornato_ora": "06:35",
+ "aggiornato_ora": "06:36",
  "metodo": {
   "finestra_giorni": 45,
   "emivita_giorni": 14,
@@ -1500,6 +1500,10 @@
  ],
  "registro": [
   {
+   "data": "2026-12-25",
+   "testo": "Periodo coperto 22–25 dic.: nessun nuovo sondaggio d'intenzioni di voto dopo Toluna Harris del 15–17 dic. (confermato da Sondax e Votons-2027); media invariata: Le Pen 30,6, Mélenchon 18,1, Lisnard 15,5, Glucksmann 11,1, Philippe 6,7, nessun movimento di almeno 1 punto; scarti da Sondax (Lisnard 16,4) e Votons-2027 (Lisnard 14,5) sotto i 3 punti; primi 9 invariati (Villepin 2,1 nono, Dupont-Aignan 1,8 decimo); 6 notizie (anticipo del voto all'11 e 25 aprile annunciato dall'Eliseo il 23 dic. e reazioni dei partiti, guida istituzionale di Le Grand Continent, AFP Factuel sui rimborsi elettorali, studio Ifop-Libération sulla politica a Natale, copertura estera); calendario riallineato: firme e iscrizioni entro il 5 marzo, campagna ufficiale 29 mar.–9 apr., lista ufficiale intorno al 19 mar. (da confermare), decreto a fine gennaio, fine del mandato il 13 maggio; scadenza dei parrainages portata al 5 marzo; schede, solidità, potenziale, trasferimenti e priorità invariati (nessun dato nuovo); ingerenze: nessun nuovo caso attribuito da istituzioni o fact-checker (il sospetto sollevato da Villepin sull'audience di Lisnard, ripreso da InCyber il 21 dic., resta un'accusa non verificata); da segnalare a Marco: index.html riporta ancora «18 aprile e 2 maggio» nell'intestazione e calcola i conti alla rovescia sul 18 aprile (righe 292, 492, 676), non modificato perché fuori dai file consentiti; da verificare: data della lista ufficiale e dell'obbligo di equità Arcom con il nuovo calendario; franceinfo non raggiungibile (robots). Nuovo editoriale («Una settimana in meno per firme e sale»)."
+  },
+  {
    "data": "2026-12-22",
    "testo": "Periodo coperto 19–22 dic.: aggiunto Toluna Harris Interactive per M6, RTL e L'Express (15–17 dic., 2.059 iscritti; ipotesi con Attal e Philippe, valori da Sondax e sondage-presidentielle.fr coerenti con le forchette AFP; rapporto e notice non raggiungibili), che sostituisce in media l'ondata del 2–3 dic.; duelli Harris Le Pen–Mélenchon (66–34) e Le Pen–Lisnard (50–50) aggiornati; media: Le Pen 30,6 (+0,1), Mélenchon 18,1 (+0,3), Lisnard 15,5 (+0,2), Glucksmann 11,1, Philippe 6,7 (−0,1), nessun movimento di almeno 1 punto; scarti da Sondax (Le Pen 31,3, Mélenchon 18,0, Lisnard 16,4) e Votons-2027 (Lisnard 13,9) sotto i 3 punti; primi 9 invariati (Villepin 2,1 nono, Dupont-Aignan 1,8 decimo); 8 notizie (sondaggio Harris, Philippe a Colmar, modello Le Grand Continent–BLUE, Nuñez sulle date, attentato sventato contro la sede LFI, rinuncia di Pigasse e Guedj su LCI, dubbi di Retailleau e replica di Lisnard a Bayrou, iniziative natalizie dei candidati secondo Il Post); calendario: decisione sulle date annunciata «nei prossimi giorni», Riner in Guadalupa a gennaio; scheda Glucksmann: proposte istituzionali dall'intervista a Le Grand Continent; solidità, potenziale e trasferimenti invariati (nessun dato nuovo leggibile); priorità lasciate alla vague di settembre: la vague di dicembre del Cevipof misura una domanda diversa (temi «determinanti o importanti», senza primo tema), non compatibile con l'impaginazione del blocco; ingerenze: nessun nuovo caso attribuito nel periodo (Viginum, fact-checking); da verificare: valori Harris sul rapporto Toluna, risposta di Lisnard a Bayrou (fonte unica non primaria), dichiarazione di 324 firme di Polony (solo titolo BFMTV); franceinfo, Le JDD, CNews, Slate e Toluna non raggiungibili, Wikipedia EN ferma a novembre. Nuovo editoriale («Lisnard e Mélenchon, un punto per il ballottaggio»)."
   },
@@ -1574,13 +1578,51 @@
   {
    "data": "2026-11-26",
    "testo": "5 notizie (rielezione di Lisnard all'AMF e reazioni, rinvio della riunione sulle primarie, guida Viginum, media Votons); committente YouGov 12–17 nov. (HuffPost) e discordanza su Mélenchon annotati; calendario: riunione Larcher a inizio dicembre; nessun nuovo sondaggio; editoriale non dovuto (ultimo del 25 nov.)."
-  },
-  {
-   "data": "2026-11-25",
-   "testo": "4 notizie (inchiesta di Le Havre su Philippe, Attal chiede un'alternativa alle primarie, voto AMF, nessun nuovo sondaggio); calendario: riunione Larcher; ricerche su analisi e ingerenze senza novità datate; primi 9 invariati; nuovo editoriale."
   }
  ],
  "editoriali": [
+  {
+   "data": "2026-12-25",
+   "titolo": "Una settimana in meno per firme e sale",
+   "testo": [
+    "Mercoledì 23 dicembre un comunicato dell'Eliseo ha spostato il primo turno all'11 aprile e il ballottaggio al 25, una settimana prima delle date fissate a luglio. La ragione dichiarata riguarda il secondo turno, che sarebbe caduto all'indomani dei cortei del 1° maggio, con il silenzio elettorale già in vigore dalla sera del 30 aprile. Sui rapporti di forza la modifica non pesa: Marine Le Pen resta intorno al 30,6 per cento nella media di questa pagina, mentre Jean-Luc Mélenchon e David Lisnard restano separati da meno di tre punti, dentro l'incertezza delle rilevazioni. Pesa invece sul calendario delle candidature più piccole, che perdono sette giorni per trasformare le promesse di firma in moduli depositati, e sui conti delle campagne che avevano già prenotato le sale.",
+    "Il termine per le 500 firme di eletti passa dal 12 al 5 marzo. La raccolta ufficiale si apre il giorno dopo la pubblicazione del decreto di convocazione, atteso a fine gennaio, e la finestra utile si riduce così a circa cinque settimane. Le stime diffuse dai candidati a fine novembre, raccolte da LCP, attribuivano a Le Pen circa 400 sostegni considerati sicuri, a Éric Zemmour 350 e a Dominique de Villepin più di 300 promesse, mentre Natacha Polony dichiarava di trovarsi a metà della soglia. Sono cifre di parte, non verificabili prima delle pubblicazioni del Conseil constitutionnel, e nel 2022 Le Pen e Zemmour superarono i 500 sostegni solo negli ultimi giorni utili. Dal 1° gennaio gli eletti potranno inviare la firma anche per via elettronica, con FranceConnect+. La procedura accorcia i tempi di trasmissione, mentre quelli necessari a convincere i sindaci restano gli stessi.",
+    "Il nuovo calendario stringe anche la vicenda giudiziaria di Le Pen. Il 4 marzo, giorno dell'udienza in Cassazione, scade la possibilità di ritirare il ricorso contro la condanna in appello, e l'indomani si chiude il deposito delle firme. La decisione della Corte è attesa tra fine marzo e inizio aprile, quindi dentro la campagna ufficiale, che si apre il 29 marzo e termina il 9 aprile a mezzanotte. Con il primo turno all'11 aprile, una sentenza di inizio mese arriverebbe a pochi giorni dal voto. Secondo l'AFP lo spostamento non modifica la candidatura di Le Pen, e il vicedirettore della sua campagna, Yoann Gillet, si è limitato ad accusare il governo di incompetenza.",
+    "La protesta più netta viene da La France insoumise, contraria all'anticipo insieme al PCF di Fabien Roussel. Mélenchon ha chiesto chi pagherà le penali per le sale già prenotate, Manuel Bompard un innalzamento del tetto di spesa del primo turno, fermo a 16,851 milioni di euro e mai rivalutato dal 2012 secondo LCP. Il ministero dell'Interno, riferisce Ouest-France, ha respinto la richiesta. La questione tocca una campagna costruita sui grandi comizi, da Saint-Denis alle tappe nelle Antille, che già a novembre il responsabile degli eventi del movimento descriveva esposta a rincari fino al 60 per cento su alcune prestazioni. È plausibile che una settimana in meno gravi soprattutto sui candidati che misurano la propria forza sulle piazze piene, dove i costi crescono con l'affluenza.",
+    "Marine Tondelier e il Partito socialista hanno contestato una conseguenza diversa: il ballottaggio del 25 aprile cade nelle vacanze scolastiche di primavera, distribuite per zone. A luglio il governo aveva scelto le date più tarde proprio per limitare l'effetto delle vacanze sulla partecipazione. L'articolo 7 della Costituzione lasciava però due soli calendari possibili, perché il primo turno deve tenersi tra 20 e 35 giorni prima della fine del mandato, fissata al 13 maggio a mezzanotte, con due settimane tra i turni. Ne deriva un'altra anomalia, segnalata dallo stesso ministro Laurent Nuñez: il presidente eletto attenderà più di dieci giorni prima di insediarsi all'Eliseo.",
+    "Il ministro delegato Jean-Didier Berger ha dichiarato definitive le nuove date. La prossima scadenza fissata è il decreto di convocazione di fine gennaio: dal giorno successivo le firme degli eletti cominceranno a contare per il Conseil constitutionnel."
+   ],
+   "fonti": [
+    [
+     "Sud Radio (AFP) – Le nuove date e le reazioni",
+     "https://www.sudradio.fr/societe/les-dates-de-la-presidentielle-avancees-aux-11-et-25-avril-3"
+    ],
+    [
+     "Le Journal de l'économie – Scadenze del nuovo calendario",
+     "https://www.journaldeleconomie.fr/presidentielle-2027-les-francais-voteront-finalement-les-11-et-25-avril/"
+    ],
+    [
+     "TRT Français – Reazioni dei partiti",
+     "https://www.trtfrancais.com/article/d713c2d56d74"
+    ],
+    [
+     "La Libre (AFP) – Ricorso Le Pen e fine del mandato",
+     "https://www.lalibre.be/dernieres-depeches/2026/12/23/les-dates-de-la-presidentielle-avancees-aux-11-et-25-avril-GPBLL5U66FCJBDKKLQN23QELHQ/"
+    ],
+    [
+     "LCP – Le firme dichiarate a fine novembre",
+     "https://lcp.fr/actualites/presidentielle-2027-ou-en-sont-les-candidats-dans-leur-recolte-des-500-parrainages"
+    ],
+    [
+     "LCP – I costi della campagna di LFI",
+     "https://lcp.fr/actualites/salles-pleines-et-inflation-les-insoumis-face-aux-consequences-financieres-de-la"
+    ],
+    [
+     "Investing.com – La scelta iniziale e le vacanze",
+     "https://www.investing.com/news/world-news/france-moves-2027-presidential-election-forward-to-april-11-and-25-5102640"
+    ]
+   ]
+  },
   {
    "data": "2026-12-22",
    "titolo": "Lisnard e Mélenchon, un punto per il ballottaggio",
