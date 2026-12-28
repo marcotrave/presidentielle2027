@@ -1,6 +1,6 @@
 {
  "aggiornato": "2026-12-28",
- "aggiornato_ora": "06:34",
+ "aggiornato_ora": "06:35",
  "metodo": {
   "finestra_giorni": 45,
   "emivita_giorni": 14,
@@ -1503,7 +1503,7 @@
  "registro": [
   {
    "data": "2026-12-28",
-   "testo": "Periodo coperto 25–28 dic.: nessun nuovo sondaggio d'intenzioni di voto dopo Toluna Harris del 15–17 dic. (confermato da Sondax, Votons-2027 e Wikipedia EN); media invariata (Le Pen 30,6, Mélenchon 18,1, Lisnard 15,5, Glucksmann 11,1, Philippe 6,7); 5 notizie; editoriale in preparazione."
+   "testo": "Periodo coperto 25–28 dic. (cadenza triennale): nessun nuovo sondaggio d'intenzioni di voto dopo Toluna Harris del 15–17 dic. (confermato da Sondax, Votons-2027 e Wikipedia EN, aggiornati al 27–28 dic.); media invariata: Le Pen 30,6, Mélenchon 18,1, Lisnard 15,5, Glucksmann 11,1, Philippe 6,7, nessun movimento di almeno 1 punto; scarti da Sondax (Lisnard 16,4) e Votons-2027 (Lisnard 14,7) sotto i 3 punti; primi 9 invariati (Villepin 2,1 nono, Dupont-Aignan 1,8 decimo); 5 notizie (appello di 120 firmatari per Villepin su La Tribune Dimanche, 550.000 parrainages citoyens rivendicati da Mélenchon, video IA rilanciato da Hollande, auguri natalizi dei candidati, due analisi di The Conversation su Lisnard del 21 e 23 dic., non registrate nel passaggio precedente); calendario, schede, duelli, solidità, potenziale, trasferimenti, priorità e firme invariati (nessun dato nuovo); ingerenze: nessun nuovo caso attribuito da Viginum o fact-checker nel periodo; da verificare: testo integrale dell'appello per Villepin (letto solo nella ripresa di Entrevue), articoli di The Conversation letti solo nel sommario; segnalazione ancora aperta per Marco: index.html riporta «18 aprile e 2 maggio» e calcola i conti alla rovescia sul 18 aprile (non modificato, fuori dai file consentiti); non raggiungibili: France 24 (récap del 25), Le JDD, ICI. Nuovo editoriale («Dopo Natale la corsa si sposta sulle firme»)."
   },
   {
    "data": "2026-12-25",
@@ -1583,6 +1583,60 @@
   }
  ],
  "editoriali": [
+  {
+   "data": "2026-12-28",
+   "titolo": "Dopo Natale la corsa si sposta sulle firme",
+   "testo": [
+    "Nella notte di Natale Jean-Luc Mélenchon ha annunciato su X di aver superato i 550.000 «parrainages citoyens», raccolti sulla piattaforma della sua campagna e attribuiti alle discussioni familiari delle feste. La cifra misura una mobilitazione militante e non ha alcun valore giuridico: per comparire sulla scheda servono 500 presentazioni di eletti, provenienti da almeno trenta dipartimenti, che il Conseil constitutionnel verifica una per una. La settimana delle feste, rimasta senza nuovi sondaggi, ha però riportato l'attenzione proprio sulle firme. Tra la fine di gennaio e il 5 marzo saranno loro la prima selezione effettiva della corsa.",
+    "Il calendario spiega la fretta. L'anticipo del voto all'11 aprile, annunciato dall'Eliseo il 23 dicembre, ha spostato dal 12 al 5 marzo il termine per depositare le presentazioni. La raccolta ufficiale si apre soltanto il giorno successivo alla pubblicazione del decreto di convocazione, atteso per fine gennaio; dal 1° gennaio gli eletti potranno comunque inviare i moduli anche per via elettronica. Restano così circa cinque settimane, una in meno rispetto alle date fissate in estate, per ottenere il sostegno di sindaci e consiglieri che in larga parte non appartengono ad alcun partito.",
+    "Per chi dispone di gruppi parlamentari o di una rete di amministratori locali il vincolo è leggero. Per i candidati che la media di questa pagina colloca intorno al 2 per cento pesa molto di più. Dominique de Villepin, nono con il 2,1 per cento e appena davanti a Nicolas Dupont-Aignan, dichiarava già a ottobre su BFMTV di aver superato le 300 firme. Domenica 27 La Tribune Dimanche ha pubblicato un appello in suo favore firmato da 120 persone, 63 delle quali eletti o responsabili politici; il testo, letto finora solo nelle riprese di Entrevue e BFMTV, insiste sull'esperienza di governo dell'ex primo ministro e su un risanamento dei conti ripartito con maggiore equità. Diverso il caso di David Lisnard, che presiede l'Associazione dei sindaci di Francia, dove è stato rieletto a novembre con circa il 72 per cento, e se ne metterà in riserva dal 15 gennaio fino al voto. I sindaci sono la categoria da cui proviene la grande maggioranza delle presentazioni.",
+    "Il caso di François Hollande si colloca sulla stessa scadenza. Il 25 dicembre l'ex presidente ha rilanciato su X un video generato con l'intelligenza artificiale, diffuso il giorno prima da un account con poche centinaia di seguaci, in cui raggiunge l'Eliseo al volante di una DeLorean; il messaggio di accompagnamento invitava a lavorare insieme nel 2027. Non si è dichiarato candidato. Il 16 dicembre, a Sarcelles, aveva indicato la fine di gennaio come il momento delle decisioni, e la sera stessa su BFMTV aveva assicurato che non avrebbe intralciato Raphaël Glucksmann se questi fosse in grado di arrivare al ballottaggio. Glucksmann è quarto con l'11,1 per cento, a quattro punti e mezzo da Lisnard. È plausibile che la scelta di Hollande dipenda dalle prime rilevazioni di gennaio, che misureranno quella distanza, più che dalla raccolta delle firme, per lui meno difficile.",
+    "Sui rapporti di forza la pausa non ha prodotto novità. L'ultimo sondaggio d'intenzioni di voto, di Toluna Harris Interactive, risale al 15-17 dicembre, e la media colloca Marine Le Pen al 30,6 per cento, Mélenchon al 18,1 e Lisnard al 15,5. Lo scarto fra secondo e terzo resta dentro un'incertezza dell'ordine di due o tre punti. Gli auguri natalizi hanno ripetuto posizionamenti già noti: Le Pen, Bruno Retailleau, Lisnard ed Éric Zemmour hanno presentato il Natale come tradizione da difendere, con accenti diversi, mentre Gabriel Attal ha puntato su cene con elettori di altri schieramenti e su un assistente digitale per le discussioni a tavola.",
+    "La prima occasione di confronto del nuovo anno è fissata al 12 gennaio, quando Attal, Édouard Philippe e Retailleau dovrebbero presentare i loro progetti davanti ai parlamentari di destra e centro che lo hanno chiesto; Lisnard non ha ancora risposto all'invito. Dopo la pubblicazione del decreto nel Journal officiel, il Conseil constitutionnel comincerà a rendere pubblici i nomi degli eletti e dei candidati sostenuti, come ha fatto nel 2017 e nel 2022, e le firme diventeranno un dato consultabile."
+   ],
+   "fonti": [
+    [
+     "Entrevue – Mélenchon e i 550.000 parrainages citoyens",
+     "https://entrevue.fr/politique/presidentielle-2027/melenchon-revendique-550-000-parrainages-citoyens-ce-que-ce-chiffre"
+    ],
+    [
+     "Connexion France – nuove date e termine del 5 marzo",
+     "https://www.connexionfrance.com/news/french-presidential-election-2027-new-dates-confirmed/837601"
+    ],
+    [
+     "Entrevue – appello per Villepin (La Tribune Dimanche)",
+     "https://entrevue.fr/presidentielle-2027/presidentielle-2027-120-personnalites-appellent-a-la-victoire-de-dominique"
+    ],
+    [
+     "LCP – Villepin oltre le 300 firme",
+     "https://www.lcp.fr/actualites/presidentielle-dominique-de-villepin-annonce-avoir-depasse-la-barre-des-300-signatures"
+    ],
+    [
+     "Sud Radio – il video di Hollande",
+     "https://www.sudradio.fr/sud-radio/francois-hollande-en-delorean-une-video-ia-relance-les-rumeurs-pour-2027"
+    ],
+    [
+     "20 Minutes (Yahoo) – Hollande a Sarcelles",
+     "https://fr.news.yahoo.com/sport/pr%C3%A9sidentielle-2027-aura-d%C3%A9cisions-%C3%A0-085444454.html"
+    ],
+    [
+     "Europe 1 (gruppo Bolloré) – gli auguri dei candidati",
+     "https://www.europe1.fr/politique/presidentielle-2027-a-moins-de-quatre-mois-du-scrutin-les-candidats-ont-mise-sur-noel-1263835"
+    ],
+    [
+     "21News – florilegio degli auguri",
+     "https://www.21news.be/voeux-de-noel-2026-de-francois-hollande-a-edouard-philippe-en-passant-par-david-lisnard-florilege-entre-delorean-sapin-et-arriere-pensees/"
+    ],
+    [
+     "Boulevard Voltaire (AFP) – dibattito del 12 gennaio",
+     "https://www.bvoltaire.fr/attal-philippe-et-retailleau-daccord-pour-un-debat-lisnard-na-pas-encore-repondu/"
+    ],
+    [
+     "Votons-2027 – sondaggi",
+     "https://votons-2027.fr/sondages"
+    ]
+   ]
+  },
   {
    "data": "2026-12-25",
    "titolo": "Una settimana in meno per firme e sale",
