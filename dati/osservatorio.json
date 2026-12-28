@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-25",
- "aggiornato_ora": "06:36",
+ "aggiornato": "2026-12-28",
+ "aggiornato_ora": "06:34",
  "metodo": {
   "finestra_giorni": 45,
   "emivita_giorni": 14,
@@ -1065,6 +1065,43 @@
  ],
  "notizie": [
   {
+   "data": "2026-12-27",
+   "tema": "Candidature",
+   "testo": "La Tribune Dimanche pubblica un appello di 120 firmatari, 63 eletti e responsabili politici e 57 esponenti della società civile, a sostegno della candidatura di Dominique de Villepin, di cui lodano l'esperienza di governo e chiedono un risanamento dei conti ripartito in modo più equo. Del testo è stata letta solo la ripresa di Entrevue, che cita BFMTV.",
+   "fonte": "Entrevue (da La Tribune Dimanche e BFMTV)",
+   "url": "https://entrevue.fr/presidentielle-2027/presidentielle-2027-120-personnalites-appellent-a-la-victoire-de-dominique",
+   "verifica": true
+  },
+  {
+   "data": "2026-12-26",
+   "tema": "Sinistra",
+   "testo": "Nella notte di Natale Mélenchon annuncia su X di aver superato i 550.000 «parrainages citoyens» raccolti sulla piattaforma della campagna e li attribuisce alle discussioni familiari delle feste. Sono un indicatore di mobilitazione militante e non sostituiscono le 500 firme di eletti verificate dal Conseil constitutionnel.",
+   "fonte": "Entrevue · 21News",
+   "url": "https://entrevue.fr/politique/presidentielle-2027/melenchon-revendique-550-000-parrainages-citoyens-ce-que-ce-chiffre"
+  },
+  {
+   "data": "2026-12-25",
+   "tema": "Candidature",
+   "testo": "Hollande rilancia su X un video generato con l'intelligenza artificiale, diffuso il 24 da un account poco noto e presentato dal suo entourage come il regalo di un amico, in cui guida una DeLorean fino all'Eliseo; il messaggio di accompagnamento invita a lavorare insieme «nel 2027». Non si è dichiarato candidato: la decisione resta attesa per fine gennaio.",
+   "fonte": "Sud Radio · 20 Minutes (Yahoo Actualités)",
+   "url": "https://www.sudradio.fr/sud-radio/francois-hollande-en-delorean-une-video-ia-relance-les-rumeurs-pour-2027"
+  },
+  {
+   "data": "2026-12-25",
+   "tema": "Contesto",
+   "testo": "Gli auguri di Natale diventano messaggi di campagna: Le Pen difende il Natale come «considerazione e amore del prossimo» e critica chi vuole rendere conflittuali i pranzi in famiglia, con un riferimento implicito a LFI; Retailleau e Lisnard insistono sulla tradizione, Zemmour sull'identità cristiana. Attal lancia cene con elettori di altri schieramenti e un assistente IA per le discussioni a tavola, mentre il breve video di Philippe con un albero di Natale raccoglie critiche sui social.",
+   "fonte": "Europe 1 (gruppo Bolloré) · 21News",
+   "url": "https://www.europe1.fr/politique/presidentielle-2027-a-moins-de-quatre-mois-du-scrutin-les-candidats-ont-mise-sur-noel-1263835"
+  },
+  {
+   "data": "2026-12-23",
+   "tema": "Analisi",
+   "testo": "Su The Conversation France Alma-Pierre Bonnet e Damien Tschantré (Università Lyon 3) accostano Lisnard a Nigel Farage per l'uso dell'ecologia come terreno di «guerra culturale»; il 21 Tommaso Germain (Sciences Po) aveva letto il suo programma come una riforma dello Stato sociale fondata su meno amministrazione e più mercato. Letto solo il sommario.",
+   "fonte": "The Conversation France",
+   "url": "https://theconversation.com/topics/presidentielle-2027-175598",
+   "verifica": true
+  },
+  {
    "data": "2026-12-24",
    "tema": "Analisi",
    "testo": "Le Grand Continent (rivista europeista) mette a confronto le risposte dei candidati sulle istituzioni: Mélenchon propone un'Assemblea costituente, Glucksmann la proporzionale e l'abolizione del 49.3, Le Pen il referendum d'iniziativa popolare; Le Pen e Mélenchon ritengono utilizzabile l'articolo 11 per rivedere la Costituzione, Philippe e Retailleau no. Nessuno propone l'uscita dall'Unione europea.",
@@ -1239,41 +1276,6 @@
    "testo": "Dopo Mayotte, dove a Bouéni ha promesso un referendum per abolire lo ius soli, una fregata davanti ad Anjouan e acqua potabile ovunque entro 18 mesi, Le Pen è alla Riunione. Gli imprenditori dell'isola le chiedono conto della tassa sull'assunzione di stranieri e della soppressione dell'octroi de mer, il dazio locale, per i beni francesi ed europei; la candidata propone anche un fondo sovrano.",
    "fonte": "Boursorama (AFP)",
    "url": "https://www.boursorama.com/actualite-economique/actualites/a-la-reunion-le-pen-en-approche-du-monde-economique-et-a-distance-de-ses-opposants-e8bd4edd04048845109fefd0655c6abf"
-  },
-  {
-   "data": "2026-12-14",
-   "tema": "Destra e centro",
-   "testo": "Attal prende atto sul Figaro che le primarie di destra e centro non si terranno, ne attribuisce la responsabilità a Philippe e conferma la candidatura, ritenendo decaduta l'intesa per un ritiro a febbraio a favore del meglio piazzato. Esclude di sostenere Lisnard. Il giorno prima Retailleau aveva definito Lisnard il candidato a lui più vicino, e per l'eurodeputato LR Bellamy i due non si sfideranno al primo turno (Le JDD, gruppo Bolloré).",
-   "fonte": "Boursorama (AFP) · LCP · Le JDD",
-   "url": "https://www.boursorama.com/actualite-economique/actualites/presidentielle-attal-prend-acte-de-l-absence-de-primaire-et-entend-maintenir-sa-candidature-04accabce7be9456e4e4c225d7beb133"
-  },
-  {
-   "data": "2026-12-13",
-   "tema": "Sinistra",
-   "testo": "Gli iscritti Ecologisti approvano con il 67% dei voti, e una partecipazione del 75%, l'accordo di coalizione con LFI: Tondelier rinuncia alla candidatura a favore di Mélenchon, al partito andrebbero 95 circoscrizioni alle legislative. Il 14 dicembre circa 70 eletti e militanti, nessun parlamentare, annunciano su Libération il passaggio a Écologistes et Démocrates, il partito di Jadot.",
-   "fonte": "Public Sénat",
-   "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon"
-  },
-  {
-   "data": "2026-12-13",
-   "tema": "Destra e centro",
-   "testo": "Primo grande comizio di Lisnard a Eurexpo (Lione), con circa 15.000 presenti secondo gli organizzatori. Annuncia tre punti di CSG in meno sui salari, 80 miliardi di tagli alla spesa dal 2028, uscita dalle 35 ore, pensione in parte a capitalizzazione, riforme per ordinanza nei primi 200 giorni e immigrazione per quote. Lo stesso giorno, dalla Martinica, Mélenchon lo accusa di voler «tout détruire autour de lui».",
-   "fonte": "LyonMag · Entrevue",
-   "url": "https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027"
-  },
-  {
-   "data": "2026-12-13",
-   "tema": "Analisi",
-   "testo": "Per il politologo Luc Rouban (CNRS e Cevipof, ambito universitario) l'ascesa di Lisnard non si riduce a una bolla dei social: unisce liberismo economico e autorità dello Stato e attinge a ex elettori di Macron, Pécresse, Zemmour e Le Pen. Rouban segnala però imprecisioni del programma, soprattutto sulla politica estera e sulla riduzione di 400.000 posti pubblici.",
-   "fonte": "La Libre Belgique",
-   "url": "https://www.lalibre.be/international/2026/12/13/presidentielle-2027-david-lisnard-cest-lhomme-de-la-convergence-Z5K7HQT54BEPNAZFTJSMCVDP5Y/"
-  },
-  {
-   "data": "2026-12-12",
-   "tema": "Sondaggi",
-   "testo": "Elabe per BFMTV e La Tribune Dimanche (10–11 dicembre, 1.420 iscritti): a seconda delle ipotesi Le Pen oscilla tra 30 e 38,5%, Mélenchon tra 17 e 20, Lisnard tra 14,5 e 21, Glucksmann tra 11,5 e 17, Philippe tra 6,5 e 15,5. Al secondo turno Lisnard è dato al 50,5 contro Le Pen; più di quattro elettori su dieci dicono di poter cambiare idea, e gli elettorati di Le Pen e Mélenchon risultano i più sicuri della scelta.",
-   "fonte": "Commission des sondages (notice Elabe) · La Télé (Keystone-ATS)",
-   "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf"
   }
  ],
  "calendario": [
@@ -1500,6 +1502,10 @@
  ],
  "registro": [
   {
+   "data": "2026-12-28",
+   "testo": "Periodo coperto 25–28 dic.: nessun nuovo sondaggio d'intenzioni di voto dopo Toluna Harris del 15–17 dic. (confermato da Sondax, Votons-2027 e Wikipedia EN); media invariata (Le Pen 30,6, Mélenchon 18,1, Lisnard 15,5, Glucksmann 11,1, Philippe 6,7); 5 notizie; editoriale in preparazione."
+  },
+  {
    "data": "2026-12-25",
    "testo": "Periodo coperto 22–25 dic.: nessun nuovo sondaggio d'intenzioni di voto dopo Toluna Harris del 15–17 dic. (confermato da Sondax e Votons-2027); media invariata: Le Pen 30,6, Mélenchon 18,1, Lisnard 15,5, Glucksmann 11,1, Philippe 6,7, nessun movimento di almeno 1 punto; scarti da Sondax (Lisnard 16,4) e Votons-2027 (Lisnard 14,5) sotto i 3 punti; primi 9 invariati (Villepin 2,1 nono, Dupont-Aignan 1,8 decimo); 6 notizie (anticipo del voto all'11 e 25 aprile annunciato dall'Eliseo il 23 dic. e reazioni dei partiti, guida istituzionale di Le Grand Continent, AFP Factuel sui rimborsi elettorali, studio Ifop-Libération sulla politica a Natale, copertura estera); calendario riallineato: firme e iscrizioni entro il 5 marzo, campagna ufficiale 29 mar.–9 apr., lista ufficiale intorno al 19 mar. (da confermare), decreto a fine gennaio, fine del mandato il 13 maggio; scadenza dei parrainages portata al 5 marzo; schede, solidità, potenziale, trasferimenti e priorità invariati (nessun dato nuovo); ingerenze: nessun nuovo caso attribuito da istituzioni o fact-checker (il sospetto sollevato da Villepin sull'audience di Lisnard, ripreso da InCyber il 21 dic., resta un'accusa non verificata); da segnalare a Marco: index.html riporta ancora «18 aprile e 2 maggio» nell'intestazione e calcola i conti alla rovescia sul 18 aprile (righe 292, 492, 676), non modificato perché fuori dai file consentiti; da verificare: data della lista ufficiale e dell'obbligo di equità Arcom con il nuovo calendario; franceinfo non raggiungibile (robots). Nuovo editoriale («Una settimana in meno per firme e sale»)."
   },
@@ -1574,10 +1580,6 @@
   {
    "data": "2026-11-27",
    "testo": "Aggiunto OpinionWay 25–26 nov. (Lisnard 12, Philippe 8; committente CNews da verificare); 3 notizie (sondaggio, media Votons, «Conseil des territoires» di Glucksmann); ricerche su analisi e ingerenze senza novità datate; primi 9 invariati; editoriale non dovuto (ultimo del 25 nov.)."
-  },
-  {
-   "data": "2026-11-26",
-   "testo": "5 notizie (rielezione di Lisnard all'AMF e reazioni, rinvio della riunione sulle primarie, guida Viginum, media Votons); committente YouGov 12–17 nov. (HuffPost) e discordanza su Mélenchon annotati; calendario: riunione Larcher a inizio dicembre; nessun nuovo sondaggio; editoriale non dovuto (ultimo del 25 nov.)."
   }
  ],
  "editoriali": [
