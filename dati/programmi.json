@@ -124,8 +124,8 @@
   "stato": "Programma tematico sul sito di Nouvelle Énergie (aggiornato in ottobre); altre misure annunciate a Lione il 13 dicembre",
   "statoClass": "warn",
   "bio": "Sindaco di Cannes dal 2014, presidente dell'Associazione dei sindaci di Francia (rieletto il 25 novembre 2026 con circa il 72%; si mette in riserva dal 15 gennaio). Lascia LR il 31 marzo 2026 e si candida. In crescita nei sondaggi da ottobre, terzo nella media.",
-  "interna": "Riforme per ordinanza e referendum nei primi 200 giorni; articolo 11 esteso a immigrazione, giustizia minorile e organizzazione territoriale. Soppressione della carta scolastica e fondi pubblici che seguono la scelta dei genitori. Soppressione delle agenzie regionali di sanità. Immigrazione per quote, decadenza della nazionalità estesa, 20.000 nuovi posti in carcere.",
-  "estera": "Nuovo trattato europeo che rafforzi Consiglio europeo e Parlamento rispetto a Commissione, Corte di giustizia e BCE; referendum nazionale in caso di blocco dovuto a norme sovranazionali. Sull'Ucraina, pace negoziata che non sia una capitolazione. Abrogazione dell'accordo franco-algerino del 1968. Posizione sulla NATO non documentata da fonte affidabile.",
+  "interna": "Riforme per ordinanza (dall'estate 2027) e referendum nei primi 200 giorni; articolo 11 esteso a ogni legge ordinaria e referendum d'iniziativa popolare con quorum della metà degli elettori; ritorno al settennato rinnovabile una volta; carta dell'immigrazione nel Preambolo della Costituzione; scioglimento del Syndicat de la magistrature (intervista a Le Grand Continent, 28 dicembre). Soppressione della carta scolastica e fondi pubblici che seguono la scelta dei genitori. Soppressione delle agenzie regionali di sanità. Immigrazione per quote, decadenza della nazionalità estesa, 20.000 nuovi posti in carcere.",
+  "estera": "Nuovo trattato europeo che rafforzi Consiglio europeo e Parlamento rispetto a Commissione, Corte di giustizia e BCE; referendum nazionale in caso di blocco dovuto a norme sovranazionali; opt-out su asilo e immigrazione sul modello danese e reciprocità commerciale (Le Grand Continent, 28 dicembre). Sull'Ucraina, pace negoziata che non sia una capitolazione. Abrogazione dell'accordo franco-algerino del 1968. Posizione sulla NATO non documentata da fonte affidabile.",
   "economia": "Taglio della spesa di 200 miliardi in cinque anni, di cui 80 nel primo anno di applicazione (dal 2028, secondo il discorso di Lione): 120 ai salari netti, 40 alle imposte di produzione, 40 al debito, secondo il sito del movimento. CSG sul lavoro dal 9,2 al 6,2%, uscita dalle 35 ore. Pensione legale a 65 anni, con una quota obbligatoria a capitalizzazione; disindicizzazione parziale e temporanea delle pensioni sopra i 2.200 euro. Cifre del candidato, senza stima indipendente letta.",
   "fonti": [
    [
@@ -151,6 +151,10 @@
    [
     "Repère 2027",
     "https://repere2027.fr/programmes/david-lisnard/"
+   ],
+   [
+    "Le Grand Continent, 28 dic. 2026",
+    "https://legrandcontinent.eu/fr/wp-json/wp/v2/posts/376435"
    ]
   ]
  },

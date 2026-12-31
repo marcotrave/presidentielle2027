@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28",
+ "aggiornato": "2026-12-31",
  "aggiornato_ora": "06:35",
  "metodo": {
   "finestra_giorni": 45,
@@ -1065,6 +1065,50 @@
  ],
  "notizie": [
   {
+   "data": "2026-12-30",
+   "tema": "Sinistra",
+   "testo": "Su TF1 il deputato LFI Antoine Léaument rivendica circa 4.000 nuove firme raccolte sul sito della campagna di Mélenchon dal 24 dicembre, per un totale vicino a 554.000. Il dato è del movimento e non ha valore ai fini dei 500 parrainages di eletti.",
+   "fonte": "i24NEWS (da TF1)",
+   "url": "https://www.i24news.tv/fr/actu/france/artc-presidentielle-2027-lfi-revendique-4-000-soutiens-de-plus-pour-melenchon-depuis-le-reveillon-de-noel"
+  },
+  {
+   "data": "2026-12-30",
+   "tema": "RN",
+   "testo": "Le Pen definisce «scandalosa» la contribuzione sui contratti di assicurazione casa e auto destinata a coprire i danni delle sommosse (fino all'1,5% dei premi, attesa dal 1° gennaio 2027) e promette di abolirla in caso di vittoria. Lo stesso giorno, su RTL, il deputato RN Franck Allisio sostiene che il «momento Lisnard» sia già passato.",
+   "fonte": "Le JDD (gruppo Bolloré, via Titrespresse) · CNews (gruppo Bolloré) · Public Sénat · Beloud (da RTL)",
+   "url": "https://www.titrespresse.com/34626192603/pen-scandale-marine",
+   "verifica": true
+  },
+  {
+   "data": "2026-12-29",
+   "tema": "Ingerenze",
+   "testo": "Secondo un sito d'informazione politica, Viginum avrebbe censito dal 24 luglio 297 operazioni d'ingerenza digitale straniera contro la presidenziale e diversi candidati, per circa l'85% legate a reti filorusse (legame che non prova una committenza del Cremlino), con una minaccia valutata «debole». Le cifre non risultano nelle riprese AFP lette: dato da confermare su fonte istituzionale.",
+   "fonte": "Politique Matin",
+   "url": "https://www.politiquematin.fr/presidentielle-2027-ingerences-viginum-alerte",
+   "verifica": true
+  },
+  {
+   "data": "2026-12-29",
+   "tema": "Contesto",
+   "testo": "Matignon mantiene fino alla presidenziale il piano Vigipirate al livello «vigilanza rafforzata» e il piano di difesa e sicurezza nazionale al livello 4, con un'attenzione particolare dichiarata al contrasto delle ingerenze straniere.",
+   "fonte": "Europe 1 (gruppo Bolloré) · Entrevue (da AFP)",
+   "url": "https://www.europe1.fr/politique/plan-vigipirate-sebastien-lecornu-maintient-les-niveaux-dalerte-jusqua-la-presidentielle-1265182"
+  },
+  {
+   "data": "2026-12-29",
+   "tema": "Analisi",
+   "testo": "Su Sud Radio François Kraus (Ifop, istituto demoscopico) giudica Lisnard arrivato al suo tetto e si chiede se la sua ascesa somigli a quella di Macron nel 2016 o di Zemmour nel 2021; attribuisce a Mélenchon un margine di crescita da gennaio ad aprile e vede Glucksmann come il candidato di sinistra meglio piazzato contro Le Pen.",
+   "fonte": "Sud Radio",
+   "url": "https://www.sudradio.fr/politique/presidentielle-2027-lisnard-cest-macron-2016-ou-zemmour-2021"
+  },
+  {
+   "data": "2026-12-28",
+   "tema": "Programmi",
+   "testo": "In un'intervista a Le Grand Continent (rivista europeista), condotta dal costituzionalista Benjamin Morel, Lisnard propone il ritorno al settennato rinnovabile una volta, riforme per ordinanza dall'estate 2027, l'articolo 11 esteso a ogni legge ordinaria e un opt-out europeo su asilo e immigrazione sul modello danese; chiede anche lo scioglimento del Syndicat de la magistrature.",
+   "fonte": "Le Grand Continent · The Connexion",
+   "url": "https://www.connexionfrance.com/politics/david-lisnard-proposes-return-to-seven-year-presidential-term-in-france/838249"
+  },
+  {
    "data": "2026-12-27",
    "tema": "Candidature",
    "testo": "La Tribune Dimanche pubblica un appello di 120 firmatari, 63 eletti e responsabili politici e 57 esponenti della società civile, a sostegno della candidatura di Dominique de Villepin, di cui lodano l'esperienza di governo e chiedono un risanamento dei conti ripartito in modo più equo. Del testo è stata letta solo la ripresa di Entrevue, che cita BFMTV.",
@@ -1094,19 +1138,19 @@
    "url": "https://www.europe1.fr/politique/presidentielle-2027-a-moins-de-quatre-mois-du-scrutin-les-candidats-ont-mise-sur-noel-1263835"
   },
   {
+   "data": "2026-12-24",
+   "tema": "Analisi",
+   "testo": "Le Grand Continent (rivista europeista) mette a confronto le risposte dei candidati sulle istituzioni: Mélenchon propone un'Assemblea costituente, Glucksmann la proporzionale e l'abolizione del 49.3, Le Pen il referendum d'iniziativa popolare; Le Pen e Mélenchon ritengono utilizzabile l'articolo 11 per rivedere la Costituzione, Philippe e Retailleau no. Nessuno propone l'uscita dall'Unione europea.",
+   "fonte": "Le Grand Continent",
+   "url": "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
+  },
+  {
    "data": "2026-12-23",
    "tema": "Analisi",
    "testo": "Su The Conversation France Alma-Pierre Bonnet e Damien Tschantré (Università Lyon 3) accostano Lisnard a Nigel Farage per l'uso dell'ecologia come terreno di «guerra culturale»; il 21 Tommaso Germain (Sciences Po) aveva letto il suo programma come una riforma dello Stato sociale fondata su meno amministrazione e più mercato. Letto solo il sommario.",
    "fonte": "The Conversation France",
    "url": "https://theconversation.com/topics/presidentielle-2027-175598",
    "verifica": true
-  },
-  {
-   "data": "2026-12-24",
-   "tema": "Analisi",
-   "testo": "Le Grand Continent (rivista europeista) mette a confronto le risposte dei candidati sulle istituzioni: Mélenchon propone un'Assemblea costituente, Glucksmann la proporzionale e l'abolizione del 49.3, Le Pen il referendum d'iniziativa popolare; Le Pen e Mélenchon ritengono utilizzabile l'articolo 11 per rivedere la Costituzione, Philippe e Retailleau no. Nessuno propone l'uscita dall'Unione europea.",
-   "fonte": "Le Grand Continent",
-   "url": "https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/"
   },
   {
    "data": "2026-12-23",
@@ -1234,48 +1278,6 @@
    "testo": "Su La Grande Conversation (rivista di Terra Nova, centro-sinistra) Jean-Daniel Lévy, di Toluna Harris Interactive, sostiene che l'ascesa di Lisnard non indichi un'adesione dei francesi al liberismo: un gruppo di «conservatori liberali», circa il 14% della popolazione, si è concentrato su di lui (48% a inizio dicembre), mentre Philippe vi scende dal 34 al 13%. L'autore giudica ancora incerta la stabilità di questo voto.",
    "fonte": "La Grande Conversation",
    "url": "https://www.lagrandeconversation.com/politique/les-conservateurs-liberaux-electorat-pivot-de-la-percee-de-david-lisnard/"
-  },
-  {
-   "data": "2026-12-17",
-   "tema": "Sondaggi",
-   "testo": "Due nuove rilevazioni. Ifop per LCI, Le Figaro e Sud Radio (14–16 dicembre, 1.605 iscritti): Le Pen 31,5, Mélenchon 19, Lisnard 17, Glucksmann 11,5, Philippe 6. YouGov per HuffPost (9–15 dicembre, 1.045 iscritti): Le Pen 31, Mélenchon e Lisnard 15, Glucksmann 12, Philippe 5. Al secondo turno Lisnard è al 49 contro Le Pen per Ifop (50 una settimana prima) e al 47 per YouGov: scarti vicini al margine d'errore.",
-   "fonte": "Commission des sondages (notice Ifop) · YouGov",
-   "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf"
-  },
-  {
-   "data": "2026-12-17",
-   "tema": "Sinistra",
-   "testo": "Gli iscritti de L'Après, il movimento di Autain e di altri ex insoumis, scelgono con il 67,2% (partecipazione 63,3%) di sostenere Mélenchon, «sans taire nos critiques», benché LFI abbia rifiutato di negoziare una coalizione con loro. Lo stesso giorno, dalla Guadalupa, Mélenchon denuncia un rischio di «chaos» per le date del voto ancora in discussione e per la sentenza su Le Pen attesa a pochi giorni dal primo turno.",
-   "fonte": "Boursorama (AFP) · Bourse Direct (AFP)",
-   "url": "https://www.boursorama.com/actualite-economique/actualites/les-anciens-insoumis-de-l-apres-appellent-a-voter-melenchon-pour-la-presidentielle-3d64c18227ccb18206a30a542168f621"
-  },
-  {
-   "data": "2026-12-16",
-   "tema": "Destra e centro",
-   "testo": "Lisnard dice a RTL che lui e Retailleau hanno «vocation à gouverner ensemble»; Retailleau risponde che continua la campagna. Secondo AFP, nel suo entourage Lisnard è visto come una via d'uscita insperata per un candidato sotto il 5% nei sondaggi, e chi lavora alla campagna indica che in caso di ritiro il sostegno andrebbe a lui; un esponente del centro non prevede mosse prima di febbraio.",
-   "fonte": "La Gazette France (AFP)",
-   "url": "https://www.lagazettefrance.fr/article/presidentielle-david-lisnard-une-porte-de-sortie-inesperee-pour-retailleau"
-  },
-  {
-   "data": "2026-12-15",
-   "tema": "Sondaggi",
-   "testo": "OpinionWay per CNews (gruppo Bolloré), rilevazione del 14–15 dicembre: Le Pen 32, Mélenchon 19, Lisnard 18, Glucksmann 12, Philippe 7. Rispetto al 26 novembre Lisnard guadagna 6 punti e Mélenchon 3. Al secondo turno Lisnard è al 51 contro Le Pen, scarto inferiore al margine d'errore e con il 36% degli intervistati senza un'intenzione di voto. Notice non ancora trovata.",
-   "fonte": "Le JDD · Europe 1 (gruppo Bolloré)",
-   "url": "https://www.lejdd.fr/politique/presidentielle-2027-david-lisnard-talonne-melenchon-et-devance-le-pen-au-second-tour-191482"
-  },
-  {
-   "data": "2026-12-15",
-   "tema": "Contesto",
-   "testo": "Il ministro dell'Interno Nuñez riceve i partiti sulle date del voto. PS, RN e Horizons sono favorevoli all'anticipo di una settimana, all'11 e 25 aprile, e LR contesta il 2 maggio; LFI è contraria a cambiare le regole a campagna iniziata. La decisione è attesa tra fine gennaio e inizio febbraio; l'esito della riunione non era ancora noto alla chiusura di questo aggiornamento.",
-   "fonte": "Euronews",
-   "url": "https://fr.euronews.com/2026/12/15/presidentielle-2027-pourquoi-les-dates-de-lelection-pourraient-etre-avancees"
-  },
-  {
-   "data": "2026-12-15",
-   "tema": "RN",
-   "testo": "Dopo Mayotte, dove a Bouéni ha promesso un referendum per abolire lo ius soli, una fregata davanti ad Anjouan e acqua potabile ovunque entro 18 mesi, Le Pen è alla Riunione. Gli imprenditori dell'isola le chiedono conto della tassa sull'assunzione di stranieri e della soppressione dell'octroi de mer, il dazio locale, per i beni francesi ed europei; la candidata propone anche un fondo sovrano.",
-   "fonte": "Boursorama (AFP)",
-   "url": "https://www.boursorama.com/actualite-economique/actualites/a-la-reunion-le-pen-en-approche-du-monde-economique-et-a-distance-de-ses-opposants-e8bd4edd04048845109fefd0655c6abf"
   }
  ],
  "calendario": [
