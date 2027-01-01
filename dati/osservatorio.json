@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-31",
- "aggiornato_ora": "06:35",
+ "aggiornato": "2027-01-01",
+ "aggiornato_ora": "06:34",
  "metodo": {
   "finestra_giorni": 45,
   "emivita_giorni": 14,
@@ -1065,6 +1065,49 @@
  ],
  "notizie": [
   {
+   "data": "2026-12-31",
+   "tema": "Contesto",
+   "testo": "Negli ultimi auguri di fine anno, circa undici minuti dall'Eliseo, Macron ammette di non essere riuscito in tutto in dieci anni, definisce il voto di aprile «un atto di resistenza» e si impegna a esserne garante contro ingerenze e manipolazioni. Il sostegno militare e finanziario all'Ucraina è letto dall'AFP come una presa di distanza da Le Pen e Mélenchon; non esclude un ritorno nel 2032.",
+   "fonte": "AFP (Imaz Press) · Ouest-France · blue News",
+   "url": "https://imazpress.com/france-monde/voeux-d-emmanuel-macron"
+  },
+  {
+   "data": "2026-12-31",
+   "tema": "Sinistra",
+   "testo": "Le reazioni agli auguri presidenziali riportate dall'AFP: Mélenchon annuncia che fra tre mesi «si cambia storia», Roussel (PCF) li liquida su X come già visti e già sentiti, mentre il primo ministro Lecornu difende il presidente. Nessuna reazione di RN, LR o Lisnard nel dispaccio.",
+   "fonte": "AFP (Imaz Press)",
+   "url": "https://imazpress.com/france-monde/voeux-d-emmanuel-macron"
+  },
+  {
+   "data": "2026-12-31",
+   "tema": "RN",
+   "testo": "Nel suo messaggio televisivo di auguri Le Pen descrive una Francia paralizzata dal dubbio, afferma che «il momento delle scelte arriva» e chiama i sostenitori a prepararsi al voto dell'11 e 25 aprile; Bardella, nel proprio messaggio, conta cento giorni al primo turno e indica come priorità ordine e sicurezza.",
+   "fonte": "La Provence (via Head Topics) · Sud Radio",
+   "url": "https://fr.headtopics.com/news/marine-le-pen-appelle-a-se-preparer-pour-la-presidentielle-91178381"
+  },
+  {
+   "data": "2026-12-31",
+   "tema": "Candidature",
+   "testo": "Gli auguri degli altri pretendenti raccolti da Sud Radio: Philippe riassume il suo programma in «l'ordine e il progresso» su immagini di campagna, Mélenchon pubblica un montaggio del 2026 chiedendo se si ha fretta del 2027, Hollande, non candidato dichiarato, evoca il posto che gli spetterà nella corsa, Polony accompagna gli auguri con un invito alle donazioni.",
+   "fonte": "Sud Radio",
+   "url": "https://www.sudradio.fr/sud-radio/hate-de-2027-avec-melenchon-hollande-dans-la-place-les-voeux-des-candidats-en-vue-de-la-presidentielle"
+  },
+  {
+   "data": "2026-12-30",
+   "tema": "Candidature",
+   "testo": "LCP aggiorna il conto delle promesse di firma dichiarate dalle campagne (non firme convalidate): oltre 1.000 per Glucksmann (secondo Le Parisien) e per Retailleau, 400 sostenitori «sicuri» per Le Pen, 350 per Zemmour con rischio reale ammesso da un collaboratore, 324 per Polony, 200-250 per Olivier Becht; scadenza il 5 marzo.",
+   "fonte": "LCP",
+   "url": "https://lcp.fr/index%2Ephp/actualites/presidentielle-2027-ou-en-sont-les-candidats-dans-leur-recolte-des-500-parrainages"
+  },
+  {
+   "data": "2026-12-30",
+   "tema": "Ingerenze",
+   "testo": "La ministra delegata alle Forze armate Alice Rufo, su France Inter dall'Estonia, avverte che la presidenziale può essere oggetto di interferenze di attori stranieri, senza attribuire alcuna operazione a un paese e richiamando il lavoro di Viginum. Avvertimento istituzionale generico, non un caso accertato; letta solo una ripresa dell'intervista.",
+   "fonte": "France Inter (ripresa da stephanelarue.com)",
+   "url": "https://stephanelarue.com/alice-rufo-la-presidentielle-2027-peut-subir-des-interferences-etrangeres/",
+   "verifica": true
+  },
+  {
    "data": "2026-12-30",
    "tema": "Sinistra",
    "testo": "Su TF1 il deputato LFI Antoine Léaument rivendica circa 4.000 nuove firme raccolte sul sito della campagna di Mélenchon dal 24 dicembre, per un totale vicino a 554.000. Il dato è del movimento e non ha valore ai fini dei 500 parrainages di eletti.",
@@ -1235,49 +1278,6 @@
    "testo": "Ifop per Libération (11–16 dicembre, 3.000 intervistati, non è un sondaggio d'intenzioni di voto): il 34% indica la presidenziale come possibile motivo di lite al pranzo di Natale, davanti all'immigrazione (27%); il 46% degli elettori di Mélenchon intende convincere un parente a cambiare voto, contro l'8% di quelli di Le Pen.",
    "fonte": "Ifop (analisi per Libération)",
    "url": "https://www.ifopgroup.com/wp-content/uploads/2026/12/analyse_fk_ifop_liberation_noel_et_politique_2026.12.19.pdf"
-  },
-  {
-   "data": "2026-12-19",
-   "tema": "Destra e centro",
-   "testo": "Secondo L'Express, Retailleau dubita in privato della tenuta dell'ascesa di Lisnard, che giudica a tratti improvvisato, e osserva che il suo programma non è ancora definito, per esempio sulla sicurezza sociale. Lo stesso giorno Lisnard replica per iscritto a Bayrou, che lo aveva accusato di aprire all'estrema destra, con la formula «il faut partir maintenant».",
-   "fonte": "L'Express (via IntelliNews) · Europe 1 (gruppo Bolloré)",
-   "url": "https://intelli.news/2026/12/19/presidentielle-2027-les-doutes-de-bruno-retailleau-sur-le-phenomene-lisnard/",
-   "verifica": true
-  },
-  {
-   "data": "2026-12-18",
-   "tema": "Giustizia",
-   "testo": "Dall'Alsazia Le Pen dice di non vedere «aucune raison pour l'instant» per ritirare il ricorso in Cassazione; i suoi avvocati chiederanno alla Corte di chiarire gli effetti di un eventuale annullamento. Due giorni prima la Corte aveva respinto le undici questioni di costituzionalità: l'udienza resta al 4 marzo, la sentenza è attesa intorno a inizio aprile. Secondo una fonte vicina alla Corte citata da AFP, un annullamento farebbe tornare in vigore i cinque anni di ineleggibilità del primo grado; su questo punto i giuristi sono divisi.",
-   "fonte": "Sud Radio (AFP) · LCP",
-   "url": "https://www.sudradio.fr/societe/marine-le-pen-ne-voit-aucune-raison-pour-linstant-de-retirer-son-pourvoi-en-cassation"
-  },
-  {
-   "data": "2026-12-18",
-   "tema": "Sinistra",
-   "testo": "L'ex primo ministro Bernard Cazeneuve annuncia il sostegno a Glucksmann e lo invita a un raggruppamento che vada dalla sinistra riformista alla destra moderata; lo avverte anche che rinnegare il bilancio dell'ultimo governo socialista renderebbe difficile convincere gli elettori. Glucksmann auspica che si unisca anche Hollande. Per Bompard (LFI) l'appoggio colloca la candidatura nella continuità di quel quinquennio.",
-   "fonte": "Boursorama (AFP) · LCP",
-   "url": "https://www.boursorama.com/actualite-economique/actualites/presidentielle-cazeneuve-rejoint-glucksmann-sur-une-ligne-de-rassemblement-large-b96c5ae4d9da5c8bd7906a52dd983c48"
-  },
-  {
-   "data": "2026-12-18",
-   "tema": "Contesto",
-   "testo": "I bilanci 2027 dello Stato e della sicurezza sociale sono adottati in via definitiva dopo il rigetto delle ultime mozioni di censura: la più votata, del socialista Vallaud, raccoglie 149 voti sui 288 necessari. Il RN non vota la censura, dopo aver ottenuto la rivalutazione delle pensioni all'inflazione. L'obiettivo di deficit è il 5% del PIL, contro il 5,4% atteso nel 2026.",
-   "fonte": "Ouest-France",
-   "url": "https://www.ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-survit-aux-ultimes-motions-de-censure-rejetees-par-lassemblee-les-textes-definitivement-adoptes-4cddbe4a-1755-4e1c-977a-b703602b34c5"
-  },
-  {
-   "data": "2026-12-18",
-   "tema": "Destra e centro",
-   "testo": "Attal è in Ucraina fino al 20 dicembre, quinta visita in due anni. Da Kiev sostiene che Putin desidera l'elezione di Le Pen perché porrebbe fine al sostegno francese, e propone di ampliare gli aiuti usando i circa 210 miliardi di beni russi congelati nell'Unione europea, ipotesi alla quale si oppongono alcuni Stati, tra cui il Belgio.",
-   "fonte": "La Gazette France (AFP)",
-   "url": "https://www.lagazettefrance.fr/article/presidentielle-le-souhait-de-poutine-est-que-le-pen-soit-elue-selon-attal"
-  },
-  {
-   "data": "2026-12-18",
-   "tema": "Analisi",
-   "testo": "Su La Grande Conversation (rivista di Terra Nova, centro-sinistra) Jean-Daniel Lévy, di Toluna Harris Interactive, sostiene che l'ascesa di Lisnard non indichi un'adesione dei francesi al liberismo: un gruppo di «conservatori liberali», circa il 14% della popolazione, si è concentrato su di lui (48% a inizio dicembre), mentre Philippe vi scende dal 34 al 13%. L'autore giudica ancora incerta la stabilità di questo voto.",
-   "fonte": "La Grande Conversation",
-   "url": "https://www.lagrandeconversation.com/politique/les-conservateurs-liberaux-electorat-pivot-de-la-percee-de-david-lisnard/"
   }
  ],
  "calendario": [
@@ -1504,6 +1504,10 @@
  ],
  "registro": [
   {
+   "data": "2027-01-01",
+   "testo": "Periodo coperto 31 dic.–1° gen. (cadenza triennale; passaggio ravvicinato dopo quello del 31 dic.): nessun nuovo sondaggio d'intenzioni di voto dopo Toluna Harris del 15–17 dic. (confermato da Sondax e Votons-2027 al 31 dic.); media invariata: Le Pen 30,6, Mélenchon 18,1, Lisnard 15,5, Glucksmann 11,1, Philippe 6,7, nessun movimento di almeno 1 punto; scarti da Sondax (Le Pen 31,3, Lisnard 16,4) e Votons-2027 (Le Pen 30,8, Lisnard 14,9) sotto i 3 punti; primi 9 invariati (Villepin 2,1 nono); 6 notizie (ultimi auguri di Macron e reazioni di Mélenchon, Roussel e Lecornu; auguri di Le Pen e Bardella; auguri di Philippe, Hollande, Mélenchon e Polony; promesse di firma dichiarate secondo LCP; avvertimento della ministra Rufo sulle interferenze); calendario, schede, duelli, solidità, potenziale, trasferimenti, priorità e firme invariati (nessun dato nuovo; il Conseil constitutionnel non pubblica ancora firme); ingerenze: solo un avvertimento istituzionale generico, nessun caso attribuito; editoriale non scritto (l'ultimo è del 31 dic.); da verificare: intervista di Rufo (letta solo in una ripresa), messaggi di Le Pen e Bardella (franceinfo e CNews non raggiungibili, letti in riprese di La Provence e Sud Radio); analisi di Luc Rouban (Cevipof) su The Conversation del 21 dic. sulla convergenza liberale-autoritaria degli elettorati di destra e RN, trovata ora ma fuori finestra, non inserita. Segnalazione ancora aperta per Marco: index.html riporta «18 aprile e 2 maggio» e calcola i conti alla rovescia sul 18 aprile (non modificato)."
+  },
+  {
    "data": "2026-12-31",
    "testo": "Periodo coperto 28–31 dic. (cadenza triennale): nessun nuovo sondaggio d'intenzioni di voto dopo Toluna Harris del 15–17 dic. (confermato da Sondax e Votons-2027 al 30 dic. e da Wikipedia EN); media invariata: Le Pen 30,6, Mélenchon 18,1, Lisnard 15,5, Glucksmann 11,1, Philippe 6,7, nessun movimento di almeno 1 punto; scarti da Sondax (Le Pen 31,3, Lisnard 16,4) e Votons-2027 (Lisnard 14,8) sotto i 3 punti; primi 9 invariati (Villepin 2,1 nono, Tondelier 1,8 e Dupont-Aignan 1,8 fuori); 6 notizie (intervista di Lisnard a Le Grand Continent su settennato, ordinanze e articolo 11; Kraus/Ifop su Sud Radio; Vigipirate e PDSN mantenuti fino al voto; cifre Viginum riportate da Politique Matin; Le Pen contro il contributo assicurativo sulle sommosse e Allisio su Lisnard; 554.000 firme rivendicate da LFI); scheda Lisnard aggiornata (istituzioni ed Europa dall'intervista del 28 dic.); calendario, duelli, solidità, potenziale, trasferimenti, priorità e firme invariati (nessun dato nuovo); ingerenze: 297 operazioni e 85% filorusse dal 24 luglio attribuite a Viginum da una sola fonte non istituzionale (verifica), nessun caso nominativo; da verificare: dichiarazione di Le Pen sul contributo (letti solo titolo e sintesi JDD/CNews), cifre Viginum; non raggiungibili: CNews, Le JDD, franceinfo, Epoch Times, Frontières (robots o errore). Segnalazione ancora aperta per Marco: index.html riporta «18 aprile e 2 maggio» e calcola i conti alla rovescia sul 18 aprile (non modificato). Nuovo editoriale («Lisnard propone settennato e governo per ordinanze»)."
   },
@@ -1578,10 +1582,6 @@
   {
    "data": "2026-11-29",
    "testo": "3 notizie (media Votons al 28 nov., nessuna sanzione LR agli otto deputati pro-Lisnard, titoli franceinfo su Glucksmann–Hollande e Le Pen, da verificare); committente OpinionWay 25–26 nov. (CNews) confermato; nessun nuovo sondaggio; ricerche su analisi e ingerenze senza novità datate; primi 9 invariati; editoriale non dovuto (ultimo del 28 nov.)."
-  },
-  {
-   "data": "2026-11-28",
-   "testo": "3 notizie (otto deputati LR con Lisnard, Le Fur su BFMTV, media Votons al 27 nov.); calendario: riunione Larcher fissata al 30 nov.; nessun nuovo sondaggio; ricerche su analisi e ingerenze senza novità datate; primi 9 invariati (Glucksmann, Philippe e Lisnard entro mezzo punto); nuovo editoriale."
   }
  ],
  "editoriali": [
