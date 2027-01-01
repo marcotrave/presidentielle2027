@@ -289,7 +289,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 50px;colo
 
 <main class="wrap" id="top">
   <div class="hero"><div>
-    <div class="eyebrow">Elezione presidenziale francese · 18 aprile e 2 maggio 2027</div>
+    <div class="eyebrow">Elezione presidenziale francese · 11 e 25 aprile 2027</div>
     <h1>La corsa all'Eliseo, giorno per giorno</h1>
     <p class="lede">Media dei sondaggi, rassegna quotidiana, editoriale ogni tre giorni e programmi dei candidati a confronto. Ogni dato rimanda alla fonte; dove le fonti divergono, la pagina lo dice.</p>
     <div class="meta-row" id="meta"></div>
@@ -489,7 +489,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 50px;colo
 
   function render(){
     // testata
-    const toVote = Math.round((dt('2027-04-18') - ref)/DAY);
+    const toVote = Math.round((dt('2027-04-11') - ref)/DAY);
     document.getElementById('countdown').innerHTML = `<b>${toVote}</b> giorni al voto`;
     document.getElementById('meta').innerHTML =
       `<span class="pill"><span class="dot"></span>Aggiornato il <b>${dt(D.aggiornato).toLocaleDateString('it-IT',{day:'numeric',month:'long'})}</b> alle ${esc(D.aggiornato_ora)}</span>` +
@@ -673,7 +673,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 50px;colo
   // ---- precedenti storici
   function drawStorico(){
     const H = D.storico; if (!H) return;
-    const today = Math.round((dt('2027-04-18') - ref)/DAY);
+    const today = Math.round((dt('2027-04-11') - ref)/DAY);
     ['2022','2017'].forEach(y => {
       const svg = document.getElementById('h'+y), S = H[y].serie;
       const W=520, Ht=300, L=34, R=118, T=12, B=28, xmax=170, ymax=35;
